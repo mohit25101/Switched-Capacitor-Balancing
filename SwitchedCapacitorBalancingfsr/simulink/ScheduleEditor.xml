@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<sltp_editor version="1.1" packageUris="http://schema.mathworks.com/mf0/DiagramEditor/R2019a_20181107 http://schema.mathworks.com/mf0/SltpSyntax/R2025a_202406271400">
+  <diagram.editor.model.Diagram type="diagram.editor.model.Diagram" uuid="367f549b-d05c-4aac-84a8-fff345b34eaa">
+    <entities type="diagram.editor.model.Entity" uuid="398cd2e1-31e1-471e-a120-60ea7381846f">
+      <position>0,0</position>
+      <size>0,0,0,0</size>
+      <syntaxElement type="sltp.mm.syntax.Node" uuid="fef9ca9b-b990-47a9-9140-de17b140b49d"/>
+      <title>Cont</title>
+      <type>base</type>
+      <subDiagram type="diagram.editor.model.Diagram" uuid="27a479f9-3827-4ec0-bc2a-def03b517dc4">
+        <position>0,0</position>
+        <syntaxElement type="sltp.mm.syntax.Graph" uuid="89e949e7-caad-4ed2-b40a-3939722ea444"/>
+        <title>Cont</title>
+        <type>graph.Graph</type>
+      </subDiagram>
+    </entities>
+    <position>0,0</position>
+    <size>0,0,0,0</size>
+    <syntaxElement type="sltp.mm.syntax.Graph" uuid="7c8cd79b-1ea4-42e1-8c60-b33705ef8480"/>
+    <title>Default</title>
+    <type>graph.Graph</type>
+  </diagram.editor.model.Diagram>
+  <sltp.mm.syntax.Context type="sltp.mm.syntax.Context" uuid="4903148c-cd5b-4209-b93e-c9cadd777d74">
+    <rootGraph type="sltp.mm.syntax.Graph" uuid="7c8cd79b-1ea4-42e1-8c60-b33705ef8480">
+      <children type="sltp.mm.syntax.Node" uuid="fef9ca9b-b990-47a9-9140-de17b140b49d">
+        <priority>40</priority>
+        <rates type="sltp.mm.syntax.RateData">
+          <color>#000000</color>
+          <hasBlocks>true</hasBlocks>
+          <rate>0</rate>
+          <title>Cont</title>
+        </rates>
+        <rates type="sltp.mm.syntax.RateData">
+          <color>#ff453a</color>
+          <hasBlocks>true</hasBlocks>
+          <rate>0.003</rate>
+          <title>D1</title>
+        </rates>
+        <rates type="sltp.mm.syntax.RateData">
+          <color>#3ac831</color>
+          <hasBlocks>true</hasBlocks>
+          <rate>1.2</rate>
+          <title>D2</title>
+        </rates>
+        <title>Cont</title>
+        <type>base</type>
+        <diagramElement type="diagram.editor.model.Entity" uuid="398cd2e1-31e1-471e-a120-60ea7381846f"/>
+        <subgraph type="sltp.mm.syntax.Graph" uuid="89e949e7-caad-4ed2-b40a-3939722ea444">
+          <title>Cont</title>
+          <diagramElement type="diagram.editor.model.Diagram" uuid="27a479f9-3827-4ec0-bc2a-def03b517dc4"/>
+        </subgraph>
+      </children>
+      <title>Default</title>
+      <diagramElement type="diagram.editor.model.Diagram" uuid="367f549b-d05c-4aac-84a8-fff345b34eaa"/>
+    </rootGraph>
+  </sltp.mm.syntax.Context>
+</sltp_editor>

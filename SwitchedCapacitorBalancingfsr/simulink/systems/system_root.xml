@@ -1,0 +1,3829 @@
+<?xml version="1.0" encoding="utf-8"?>
+<System>
+  <P Name="Location">[0, 0, 1294, 645]</P>
+  <P Name="Open">on</P>
+  <P Name="ZoomFactor">60</P>
+  <P Name="ReportName">simulink-default.rpt</P>
+  <P Name="SIDHighWatermark">1568</P>
+  <Block BlockType="Reference" Name="Battery CC-CV" SID="1433">
+    <PortCounts in="4" out="1"/>
+    <P Name="Position">[1030, 150, 1160, 245]</P>
+    <P Name="ZOrder">12016</P>
+    <P Name="BlockMirror">on</P>
+    <P Name="HideAutomaticName">off</P>
+    <P Name="LibrarySourceBlock">batt_sl_lib/Current Management/Battery CC-CV</P>
+    <P Name="LibraryVersion">14.0</P>
+    <P Name="SourceBlock">BatteryCurrentManagement/Battery CC-CV</P>
+    <P Name="SourceType">Battery CC-CV</P>
+    <InstanceData>
+      <P Name="RTWMemSecFuncInitTerm">Inherit from model</P>
+      <P Name="RTWMemSecFuncExecute">Inherit from model</P>
+      <P Name="RTWMemSecDataConstants">Inherit from model</P>
+      <P Name="RTWMemSecDataInternal">Inherit from model</P>
+      <P Name="RTWMemSecDataParameters">Inherit from model</P>
+      <P Name="ContentPreviewEnabled">on</P>
+      <P Name="MinMaxFlag">off</P>
+      <P Name="MaxCellVoltage">vMax</P>
+      <P Name="Kp">100</P>
+      <P Name="Ki">10</P>
+      <P Name="Kaw">1</P>
+      <P Name="Kt">1</P>
+      <P Name="Ts">Tper*200</P>
+    </InstanceData>
+  </Block>
+  <Block BlockType="Reference" Name="Capacitor" SID="1566">
+    <PortCounts lconn="1" rconn="1"/>
+    <P Name="Position">[590, 500, 630, 540]</P>
+    <P Name="ZOrder">12134</P>
+    <P Name="BackgroundColor">automatic</P>
+    <P Name="LibraryVersion">26001000.2</P>
+    <P Name="SourceBlock">fl_lib/Electrical/Electrical Elements/Capacitor</P>
+    <P Name="SourceType">Capacitor</P>
+    <InstanceData>
+      <P Name="LogSimulationData">off</P>
+      <P Name="SimscapeInstrumentationLogging">off</P>
+      <P Name="SimscapeInstrumentationVariables" Ref="bdmxdata:SimscapeInstrumentationVariables_1566"/>
+      <P Name="SourceFile">foundation.electrical.elements.capacitor</P>
+      <P Name="SscBlockScalableBuild">off</P>
+      <P Name="ComponentPath">foundation.electrical.elements.capacitor</P>
+      <P Name="ComponentVariants">[&quot;foundation.electrical.elements.capacitor&quot;]</P>
+      <P Name="ComponentVariantNames">[&quot;capacitor&quot;]</P>
+      <P Name="ClassName">capacitor</P>
+      <P Name="SchemaVersion">1</P>
+      <P Name="c">1e-6</P>
+      <P Name="c_unit">F</P>
+      <P Name="c_conf">compiletime</P>
+      <P Name="r">1e-6</P>
+      <P Name="r_unit">Ohm</P>
+      <P Name="r_conf">compiletime</P>
+      <P Name="g">0</P>
+      <P Name="g_unit">1/Ohm</P>
+      <P Name="g_conf">compiletime</P>
+      <P Name="i_specify">off</P>
+      <P Name="i_priority">None</P>
+      <P Name="i">0</P>
+      <P Name="i_unit">A</P>
+      <P Name="i_nominal_specify">off</P>
+      <P Name="i_nominal_value">1</P>
+      <P Name="i_nominal_unit">A</P>
+      <P Name="v_specify">off</P>
+      <P Name="v_priority">None</P>
+      <P Name="v">0</P>
+      <P Name="v_unit">V</P>
+      <P Name="v_nominal_specify">off</P>
+      <P Name="v_nominal_value">1</P>
+      <P Name="v_nominal_unit">V</P>
+      <P Name="vc_specify">off</P>
+      <P Name="vc_priority">High</P>
+      <P Name="vc">0</P>
+      <P Name="vc_unit">V</P>
+      <P Name="vc_nominal_specify">off</P>
+      <P Name="vc_nominal_value">1</P>
+      <P Name="vc_nominal_unit">V</P>
+    </InstanceData>
+    <PortProperties>
+      <Port Type="lconn" Index="1">
+        <P Name="PortId">p</P>
+      </Port>
+      <Port Type="rconn" Index="1">
+        <P Name="PortId">n</P>
+      </Port>
+    </PortProperties>
+  </Block>
+  <Block BlockType="Reference" Name="Capacitor1" SID="1532">
+    <PortCounts lconn="1" rconn="1"/>
+    <P Name="Position">[570, 162, 615, 208]</P>
+    <P Name="ZOrder">12100</P>
+    <P Name="BackgroundColor">automatic</P>
+    <P Name="LibraryVersion">26001000.2</P>
+    <P Name="SourceBlock">fl_lib/Electrical/Electrical Elements/Capacitor</P>
+    <P Name="SourceType">Capacitor</P>
+    <InstanceData>
+      <P Name="LogSimulationData">off</P>
+      <P Name="SimscapeInstrumentationLogging">off</P>
+      <P Name="SimscapeInstrumentationVariables" Ref="bdmxdata:SimscapeInstrumentationVariables_1532"/>
+      <P Name="SourceFile">foundation.electrical.elements.capacitor</P>
+      <P Name="SscBlockScalableBuild">off</P>
+      <P Name="ComponentPath">foundation.electrical.elements.capacitor</P>
+      <P Name="ComponentVariants">[&quot;foundation.electrical.elements.capacitor&quot;]</P>
+      <P Name="ComponentVariantNames">[&quot;capacitor&quot;]</P>
+      <P Name="ClassName">capacitor</P>
+      <P Name="SchemaVersion">1</P>
+      <P Name="c">1e-6</P>
+      <P Name="c_unit">F</P>
+      <P Name="c_conf">compiletime</P>
+      <P Name="r">1e-6</P>
+      <P Name="r_unit">Ohm</P>
+      <P Name="r_conf">compiletime</P>
+      <P Name="g">0</P>
+      <P Name="g_unit">1/Ohm</P>
+      <P Name="g_conf">compiletime</P>
+      <P Name="i_specify">off</P>
+      <P Name="i_priority">None</P>
+      <P Name="i">0</P>
+      <P Name="i_unit">A</P>
+      <P Name="i_nominal_specify">off</P>
+      <P Name="i_nominal_value">1</P>
+      <P Name="i_nominal_unit">A</P>
+      <P Name="v_specify">off</P>
+      <P Name="v_priority">None</P>
+      <P Name="v">0</P>
+      <P Name="v_unit">V</P>
+      <P Name="v_nominal_specify">off</P>
+      <P Name="v_nominal_value">1</P>
+      <P Name="v_nominal_unit">V</P>
+      <P Name="vc_specify">off</P>
+      <P Name="vc_priority">High</P>
+      <P Name="vc">0</P>
+      <P Name="vc_unit">V</P>
+      <P Name="vc_nominal_specify">off</P>
+      <P Name="vc_nominal_value">1</P>
+      <P Name="vc_nominal_unit">V</P>
+    </InstanceData>
+    <PortProperties>
+      <Port Type="lconn" Index="1">
+        <P Name="PortId">p</P>
+      </Port>
+      <Port Type="rconn" Index="1">
+        <P Name="PortId">n</P>
+      </Port>
+    </PortProperties>
+  </Block>
+  <Block BlockType="Reference" Name="Capacitor2" SID="1567">
+    <PortCounts lconn="1" rconn="1"/>
+    <P Name="Position">[600, 830, 640, 870]</P>
+    <P Name="ZOrder">12135</P>
+    <P Name="BackgroundColor">automatic</P>
+    <P Name="LibraryVersion">26001000.2</P>
+    <P Name="SourceBlock">fl_lib/Electrical/Electrical Elements/Capacitor</P>
+    <P Name="SourceType">Capacitor</P>
+    <InstanceData>
+      <P Name="LogSimulationData">off</P>
+      <P Name="SimscapeInstrumentationLogging">off</P>
+      <P Name="SimscapeInstrumentationVariables" Ref="bdmxdata:SimscapeInstrumentationVariables_1567"/>
+      <P Name="SourceFile">foundation.electrical.elements.capacitor</P>
+      <P Name="SscBlockScalableBuild">off</P>
+      <P Name="ComponentPath">foundation.electrical.elements.capacitor</P>
+      <P Name="ComponentVariants">[&quot;foundation.electrical.elements.capacitor&quot;]</P>
+      <P Name="ComponentVariantNames">[&quot;capacitor&quot;]</P>
+      <P Name="ClassName">capacitor</P>
+      <P Name="SchemaVersion">1</P>
+      <P Name="c">1e-6</P>
+      <P Name="c_unit">F</P>
+      <P Name="c_conf">compiletime</P>
+      <P Name="r">1e-6</P>
+      <P Name="r_unit">Ohm</P>
+      <P Name="r_conf">compiletime</P>
+      <P Name="g">0</P>
+      <P Name="g_unit">1/Ohm</P>
+      <P Name="g_conf">compiletime</P>
+      <P Name="i_specify">off</P>
+      <P Name="i_priority">None</P>
+      <P Name="i">0</P>
+      <P Name="i_unit">A</P>
+      <P Name="i_nominal_specify">off</P>
+      <P Name="i_nominal_value">1</P>
+      <P Name="i_nominal_unit">A</P>
+      <P Name="v_specify">off</P>
+      <P Name="v_priority">None</P>
+      <P Name="v">0</P>
+      <P Name="v_unit">V</P>
+      <P Name="v_nominal_specify">off</P>
+      <P Name="v_nominal_value">1</P>
+      <P Name="v_nominal_unit">V</P>
+      <P Name="vc_specify">off</P>
+      <P Name="vc_priority">High</P>
+      <P Name="vc">0</P>
+      <P Name="vc_unit">V</P>
+      <P Name="vc_nominal_specify">off</P>
+      <P Name="vc_nominal_value">1</P>
+      <P Name="vc_nominal_unit">V</P>
+    </InstanceData>
+    <PortProperties>
+      <Port Type="lconn" Index="1">
+        <P Name="PortId">p</P>
+      </Port>
+      <Port Type="rconn" Index="1">
+        <P Name="PortId">n</P>
+      </Port>
+    </PortProperties>
+  </Block>
+  <Block BlockType="Reference" Name="Cell 1" SID="1436">
+    <PortCounts lconn="2" rconn="1"/>
+    <P Name="Position">[365, 185, 405, 225]</P>
+    <P Name="ZOrder">12031</P>
+    <P Name="BlockRotation">90</P>
+    <P Name="NameLocation">left</P>
+    <P Name="LibraryVersion">26001000.1</P>
+    <P Name="SourceBlock">batteryecm_lib/Battery
+(Table-Based)</P>
+    <P Name="SourceType">Battery
+(Table-Based)</P>
+    <InstanceData>
+      <P Name="LogSimulationData">off</P>
+      <P Name="SimscapeInstrumentationLogging">off</P>
+      <P Name="SimscapeInstrumentationVariables" Ref="bdmxdata:SimscapeInstrumentationVariables_1436"/>
+      <P Name="SourceFile">batteryecm.table_battery</P>
+      <P Name="SscBlockScalableBuild">off</P>
+      <P Name="ComponentPath">batteryecm.table_battery</P>
+      <P Name="ComponentVariants">[&quot;batteryecm.table_battery&quot;]</P>
+      <P Name="ComponentVariantNames">[&quot;table_battery&quot;]</P>
+      <P Name="ClassName">table_battery</P>
+      <P Name="SchemaVersion">1</P>
+      <P Name="SOC_vec">SOC_vec</P>
+      <P Name="SOC_vec_unit">1</P>
+      <P Name="SOC_vec_conf">compiletime</P>
+      <P Name="T_dependence">simscape.enum.tablebattery.temperature_dependence.yes</P>
+      <P Name="T_dependence_unit">1</P>
+      <P Name="T_dependence_conf">compiletime</P>
+      <P Name="prm_dir">simscape.enum.tablebattery.prm_dir.noCurrentDirectionality</P>
+      <P Name="prm_dir_unit">1</P>
+      <P Name="prm_dir_conf">compiletime</P>
+      <P Name="T_vec">T_vec</P>
+      <P Name="T_vec_unit">K</P>
+      <P Name="T_vec_conf">compiletime</P>
+      <P Name="V0_mat">V0_mat</P>
+      <P Name="V0_mat_unit">V</P>
+      <P Name="V0_mat_conf">compiletime</P>
+      <P Name="V0_vec">[3.5057, 3.566, 3.6337, 3.7127, 3.9259, 4.0777, 4.1928]</P>
+      <P Name="V0_vec_unit">V</P>
+      <P Name="V0_vec_conf">compiletime</P>
+      <P Name="V_range">[0, inf]</P>
+      <P Name="V_range_unit">V</P>
+      <P Name="V_range_conf">compiletime</P>
+      <P Name="R0_mat">R0_mat</P>
+      <P Name="R0_mat_unit">Ohm</P>
+      <P Name="R0_mat_conf">compiletime</P>
+      <P Name="R0_vec">[.0085, .0085, .0087, .0082, .0083, .0085, .0085]</P>
+      <P Name="R0_vec_unit">Ohm</P>
+      <P Name="R0_vec_conf">compiletime</P>
+      <P Name="R0_dis_mat">[.0117, .0085, .009; .011, .0085, .009; .0114, .0087, .0092; .0107, .0082, .0088; .0107, .0083, .0091; .0113, .0085, .0089; .0116, .0085, .0089]</P>
+      <P Name="R0_dis_mat_unit">Ohm</P>
+      <P Name="R0_dis_mat_conf">compiletime</P>
+      <P Name="R0_dis_vec">[.0085, .0085, .0087, .0082, .0083, .0085, .0085]</P>
+      <P Name="R0_dis_vec_unit">Ohm</P>
+      <P Name="R0_dis_vec_conf">compiletime</P>
+      <P Name="R0_ch_mat">[.0117, .0085, .009; .011, .0085, .009; .0114, .0087, .0092; .0107, .0082, .0088; .0107, .0083, .0091; .0113, .0085, .0089; .0116, .0085, .0089]</P>
+      <P Name="R0_ch_mat_unit">Ohm</P>
+      <P Name="R0_ch_mat_conf">compiletime</P>
+      <P Name="R0_ch_vec">[.0085, .0085, .0087, .0082, .0083, .0085, .0085]</P>
+      <P Name="R0_ch_vec_unit">Ohm</P>
+      <P Name="R0_ch_vec_conf">compiletime</P>
+      <P Name="AH">AH</P>
+      <P Name="AH_unit">A*hr</P>
+      <P Name="AH_conf">compiletime</P>
+      <P Name="prm_leak">simscape.enum.tablebattery.prm_leak.disabled</P>
+      <P Name="prm_leak_unit">1</P>
+      <P Name="prm_leak_conf">compiletime</P>
+      <P Name="Rleak_vec">[8000, 7000, 6000]</P>
+      <P Name="Rleak_vec_unit">Ohm</P>
+      <P Name="Rleak_vec_conf">compiletime</P>
+      <P Name="Rleak">7e3</P>
+      <P Name="Rleak_unit">Ohm</P>
+      <P Name="Rleak_conf">compiletime</P>
+      <P Name="extrapolation_option">simscape.enum.extrapolation.nearest</P>
+      <P Name="extrapolation_option_unit">1</P>
+      <P Name="extrapolation_option_conf">compiletime</P>
+      <P Name="SOC_port">simscape.enum.tablebattery.enable.yes</P>
+      <P Name="SOC_port_unit">1</P>
+      <P Name="SOC_port_conf">compiletime</P>
+      <P Name="prm_dyn">simscape.enum.tablebattery.prm_dyn.rc1</P>
+      <P Name="prm_dyn_unit">1</P>
+      <P Name="prm_dyn_conf">compiletime</P>
+      <P Name="R1_mat">R1_mat</P>
+      <P Name="R1_mat_unit">Ohm</P>
+      <P Name="R1_mat_conf">compiletime</P>
+      <P Name="R1_vec">[.0029, .0024, .0026, .0016, .0023, .0018, .0017]</P>
+      <P Name="R1_vec_unit">Ohm</P>
+      <P Name="R1_vec_conf">compiletime</P>
+      <P Name="tau1_mat">tau1_mat</P>
+      <P Name="tau1_mat_unit">s</P>
+      <P Name="tau1_mat_conf">compiletime</P>
+      <P Name="tau1_vec">[36, 45, 105, 29, 77, 33, 39]</P>
+      <P Name="tau1_vec_unit">s</P>
+      <P Name="tau1_vec_conf">compiletime</P>
+      <P Name="R2_mat">[.0109, .0029, .0013; .0069, .0024, .0012; .0047, .0026, .0013; .0034, .0016, .001; .0033, .0023, .0014; .0033, .0018, .0011; .0028, .0017, .0011]</P>
+      <P Name="R2_mat_unit">Ohm</P>
+      <P Name="R2_mat_conf">compiletime</P>
+      <P Name="R2_vec">[.0029, .0024, .0026, .0016, .0023, .0018, .0017]</P>
+      <P Name="R2_vec_unit">Ohm</P>
+      <P Name="R2_vec_conf">compiletime</P>
+      <P Name="tau2_mat">[20, 36, 39; 31, 45, 39; 109, 105, 61; 36, 29, 26; 59, 77, 67; 40, 33, 29; 25, 39, 33]</P>
+      <P Name="tau2_mat_unit">s</P>
+      <P Name="tau2_mat_conf">compiletime</P>
+      <P Name="tau2_vec">[36, 45, 105, 29, 77, 33, 39]</P>
+      <P Name="tau2_vec_unit">s</P>
+      <P Name="tau2_vec_conf">compiletime</P>
+      <P Name="R3_mat">[.0109, .0029, .0013; .0069, .0024, .0012; .0047, .0026, .0013; .0034, .0016, .001; .0033, .0023, .0014; .0033, .0018, .0011; .0028, .0017, .0011]</P>
+      <P Name="R3_mat_unit">Ohm</P>
+      <P Name="R3_mat_conf">compiletime</P>
+      <P Name="R3_vec">[.0029, .0024, .0026, .0016, .0023, .0018, .0017]</P>
+      <P Name="R3_vec_unit">Ohm</P>
+      <P Name="R3_vec_conf">compiletime</P>
+      <P Name="tau3_mat">[20, 36, 39; 31, 45, 39; 109, 105, 61; 36, 29, 26; 59, 77, 67; 40, 33, 29; 25, 39, 33]</P>
+      <P Name="tau3_mat_unit">s</P>
+      <P Name="tau3_mat_conf">compiletime</P>
+      <P Name="tau3_vec">[36, 45, 105, 29, 77, 33, 39]</P>
+      <P Name="tau3_vec_unit">s</P>
+      <P Name="tau3_vec_conf">compiletime</P>
+      <P Name="R4_mat">[.0109, .0029, .0013; .0069, .0024, .0012; .0047, .0026, .0013; .0034, .0016, .001; .0033, .0023, .0014; .0033, .0018, .0011; .0028, .0017, .0011]</P>
+      <P Name="R4_mat_unit">Ohm</P>
+      <P Name="R4_mat_conf">compiletime</P>
+      <P Name="R4_vec">[.0029, .0024, .0026, .0016, .0023, .0018, .0017]</P>
+      <P Name="R4_vec_unit">Ohm</P>
+      <P Name="R4_vec_conf">compiletime</P>
+      <P Name="tau4_mat">[20, 36, 39; 31, 45, 39; 109, 105, 61; 36, 29, 26; 59, 77, 67; 40, 33, 29; 25, 39, 33]</P>
+      <P Name="tau4_mat_unit">s</P>
+      <P Name="tau4_mat_conf">compiletime</P>
+      <P Name="tau4_vec">[36, 45, 105, 29, 77, 33, 39]</P>
+      <P Name="tau4_vec_unit">s</P>
+      <P Name="tau4_vec_conf">compiletime</P>
+      <P Name="R5_mat">[.0109, .0029, .0013; .0069, .0024, .0012; .0047, .0026, .0013; .0034, .0016, .001; .0033, .0023, .0014; .0033, .0018, .0011; .0028, .0017, .0011]</P>
+      <P Name="R5_mat_unit">Ohm</P>
+      <P Name="R5_mat_conf">compiletime</P>
+      <P Name="R5_vec">[.0029, .0024, .0026, .0016, .0023, .0018, .0017]</P>
+      <P Name="R5_vec_unit">Ohm</P>
+      <P Name="R5_vec_conf">compiletime</P>
+      <P Name="tau5_mat">[20, 36, 39; 31, 45, 39; 109, 105, 61; 36, 29, 26; 59, 77, 67; 40, 33, 29; 25, 39, 33]</P>
+      <P Name="tau5_mat_unit">s</P>
+      <P Name="tau5_mat_conf">compiletime</P>
+      <P Name="tau5_vec">[36, 45, 105, 29, 77, 33, 39]</P>
+      <P Name="tau5_vec_unit">s</P>
+      <P Name="tau5_vec_conf">compiletime</P>
+      <P Name="prm_fade">simscape.enum.tablebattery.prm_fade.disabled</P>
+      <P Name="prm_fade_unit">1</P>
+      <P Name="prm_fade_conf">compiletime</P>
+      <P Name="N0">10</P>
+      <P Name="N0_unit">1</P>
+      <P Name="N0_conf">compiletime</P>
+      <P Name="dV0">0</P>
+      <P Name="dV0_unit">1</P>
+      <P Name="dV0_conf">compiletime</P>
+      <P Name="dR0">500</P>
+      <P Name="dR0_unit">1</P>
+      <P Name="dR0_conf">compiletime</P>
+      <P Name="dAH">0</P>
+      <P Name="dAH_unit">1</P>
+      <P Name="dAH_conf">compiletime</P>
+      <P Name="dRleak">0</P>
+      <P Name="dRleak_unit">1</P>
+      <P Name="dRleak_conf">compiletime</P>
+      <P Name="dR1">0</P>
+      <P Name="dR1_unit">1</P>
+      <P Name="dR1_conf">compiletime</P>
+      <P Name="dR2">0</P>
+      <P Name="dR2_unit">1</P>
+      <P Name="dR2_conf">compiletime</P>
+      <P Name="dR3">0</P>
+      <P Name="dR3_unit">1</P>
+      <P Name="dR3_conf">compiletime</P>
+      <P Name="dR4">0</P>
+      <P Name="dR4_unit">1</P>
+      <P Name="dR4_conf">compiletime</P>
+      <P Name="dR5">0</P>
+      <P Name="dR5_unit">1</P>
+      <P Name="dR5_conf">compiletime</P>
+      <P Name="N0vec">[100, 200, 300]</P>
+      <P Name="N0vec_unit">1</P>
+      <P Name="N0vec_conf">compiletime</P>
+      <P Name="Tfadevec">[298.15, 323.15]</P>
+      <P Name="Tfadevec_unit">K</P>
+      <P Name="Tfadevec_conf">compiletime</P>
+      <P Name="dV0vec">[0, 0, 0]</P>
+      <P Name="dV0vec_unit">1</P>
+      <P Name="dV0vec_conf">compiletime</P>
+      <P Name="dR0vec">[0, 0, 0]</P>
+      <P Name="dR0vec_unit">1</P>
+      <P Name="dR0vec_conf">compiletime</P>
+      <P Name="dAHvec">[0, 0, 0]</P>
+      <P Name="dAHvec_unit">1</P>
+      <P Name="dAHvec_conf">compiletime</P>
+      <P Name="dRleakvec">[0, 0, 0]</P>
+      <P Name="dRleakvec_unit">1</P>
+      <P Name="dRleakvec_conf">compiletime</P>
+      <P Name="dR1vec">[0, 0, 0]</P>
+      <P Name="dR1vec_unit">1</P>
+      <P Name="dR1vec_conf">compiletime</P>
+      <P Name="dR2vec">[0, 0, 0]</P>
+      <P Name="dR2vec_unit">1</P>
+      <P Name="dR2vec_conf">compiletime</P>
+      <P Name="dR3vec">[0, 0, 0]</P>
+      <P Name="dR3vec_unit">1</P>
+      <P Name="dR3vec_conf">compiletime</P>
+      <P Name="dR4vec">[0, 0, 0]</P>
+      <P Name="dR4vec_unit">1</P>
+      <P Name="dR4vec_conf">compiletime</P>
+      <P Name="dR5vec">[0, 0, 0]</P>
+      <P Name="dR5vec_unit">1</P>
+      <P Name="dR5vec_conf">compiletime</P>
+      <P Name="dV0mat">[0, 0; 0, 0; 0, 0]</P>
+      <P Name="dV0mat_unit">1</P>
+      <P Name="dV0mat_conf">compiletime</P>
+      <P Name="dR0mat">[0, 0; 0, 0; 0, 0]</P>
+      <P Name="dR0mat_unit">1</P>
+      <P Name="dR0mat_conf">compiletime</P>
+      <P Name="dAHmat">[0, 0; 0, 0; 0, 0]</P>
+      <P Name="dAHmat_unit">1</P>
+      <P Name="dAHmat_conf">compiletime</P>
+      <P Name="dRleakmat">[0, 0; 0, 0; 0, 0]</P>
+      <P Name="dRleakmat_unit">1</P>
+      <P Name="dRleakmat_conf">compiletime</P>
+      <P Name="dR1mat">[0, 0; 0, 0; 0, 0]</P>
+      <P Name="dR1mat_unit">1</P>
+      <P Name="dR1mat_conf">compiletime</P>
+      <P Name="dR2mat">[0, 0; 0, 0; 0, 0]</P>
+      <P Name="dR2mat_unit">1</P>
+      <P Name="dR2mat_conf">compiletime</P>
+      <P Name="dR3mat">[0, 0; 0, 0; 0, 0]</P>
+      <P Name="dR3mat_unit">1</P>
+      <P Name="dR3mat_conf">compiletime</P>
+      <P Name="dR4mat">[0, 0; 0, 0; 0, 0]</P>
+      <P Name="dR4mat_unit">1</P>
+      <P Name="dR4mat_conf">compiletime</P>
+      <P Name="dR5mat">[0, 0; 0, 0; 0, 0]</P>
+      <P Name="dR5mat_unit">1</P>
+      <P Name="dR5mat_conf">compiletime</P>
+      <P Name="prm_age_modeling">simscape.enum.tablebattery.prm_age_modeling.equation</P>
+      <P Name="prm_age_modeling_unit">1</P>
+      <P Name="prm_age_modeling_conf">compiletime</P>
+      <P Name="storage_dt_age_vec">[0]</P>
+      <P Name="storage_dt_age_vec_unit">d</P>
+      <P Name="storage_dt_age_vec_conf">compiletime</P>
+      <P Name="storage_T_age_vec">[273]</P>
+      <P Name="storage_T_age_vec_unit">K</P>
+      <P Name="storage_T_age_vec_conf">compiletime</P>
+      <P Name="prm_age_OCV">simscape.enum.tablebattery.prm_age_OCV.OCV</P>
+      <P Name="prm_age_OCV_unit">1</P>
+      <P Name="prm_age_OCV_conf">compiletime</P>
+      <P Name="OCV_age">0.9</P>
+      <P Name="OCV_age_unit">1</P>
+      <P Name="OCV_age_conf">compiletime</P>
+      <P Name="SOC_age">0.6</P>
+      <P Name="SOC_age_unit">1</P>
+      <P Name="SOC_age_conf">compiletime</P>
+      <P Name="prm_age_resistance">simscape.enum.tablebattery.prm_age.disabled</P>
+      <P Name="prm_age_resistance_unit">1</P>
+      <P Name="prm_age_resistance_conf">compiletime</P>
+      <P Name="OCV_scaling_age_resistance">2.2134e6</P>
+      <P Name="OCV_scaling_age_resistance_unit">1</P>
+      <P Name="OCV_scaling_age_resistance_conf">compiletime</P>
+      <P Name="OCV_offset_age_resistance">1.632e6</P>
+      <P Name="OCV_offset_age_resistance_unit">1</P>
+      <P Name="OCV_offset_age_resistance_conf">compiletime</P>
+      <P Name="temp_exp_age_resistance">0.515833569</P>
+      <P Name="temp_exp_age_resistance_unit">V</P>
+      <P Name="temp_exp_age_resistance_conf">compiletime</P>
+      <P Name="t_exp_age_resistance">0.75</P>
+      <P Name="t_exp_age_resistance_unit">1</P>
+      <P Name="t_exp_age_resistance_conf">compiletime</P>
+      <P Name="T_age_vec_resistance">[273.15, 298.15, 323.15]</P>
+      <P Name="T_age_vec_resistance_unit">K</P>
+      <P Name="T_age_vec_resistance_conf">compiletime</P>
+      <P Name="dt_age_vec_resistance">[90, 180, 270, 360]</P>
+      <P Name="dt_age_vec_resistance_unit">d</P>
+      <P Name="dt_age_vec_resistance_conf">compiletime</P>
+      <P Name="dR0_age_vec">[0, 0, 0]</P>
+      <P Name="dR0_age_vec_unit">1</P>
+      <P Name="dR0_age_vec_conf">compiletime</P>
+      <P Name="t_meas_dR0_age">100</P>
+      <P Name="t_meas_dR0_age_unit">d</P>
+      <P Name="t_meas_dR0_age_conf">compiletime</P>
+      <P Name="dR0_age_mat">[0, 0, 0; 0, 0, 0; 0, 0, 0; 0, 0, 0]</P>
+      <P Name="dR0_age_mat_unit">1</P>
+      <P Name="dR0_age_mat_conf">compiletime</P>
+      <P Name="prm_age_capacity">simscape.enum.tablebattery.prm_age.disabled</P>
+      <P Name="prm_age_capacity_unit">1</P>
+      <P Name="prm_age_capacity_conf">compiletime</P>
+      <P Name="OCV_scaling_age_capacity">1.5097e07</P>
+      <P Name="OCV_scaling_age_capacity_unit">1</P>
+      <P Name="OCV_scaling_age_capacity_conf">compiletime</P>
+      <P Name="OCV_offset_age_capacity">8.3625e06</P>
+      <P Name="OCV_offset_age_capacity_unit">1</P>
+      <P Name="OCV_offset_age_capacity_conf">compiletime</P>
+      <P Name="temp_exp_age_capacity">0.6011</P>
+      <P Name="temp_exp_age_capacity_unit">V</P>
+      <P Name="temp_exp_age_capacity_conf">compiletime</P>
+      <P Name="t_exp_age_capacity">0.75</P>
+      <P Name="t_exp_age_capacity_unit">1</P>
+      <P Name="t_exp_age_capacity_conf">compiletime</P>
+      <P Name="T_age_vec_capacity">[273.15, 298.15, 323.15]</P>
+      <P Name="T_age_vec_capacity_unit">K</P>
+      <P Name="T_age_vec_capacity_conf">compiletime</P>
+      <P Name="dt_age_vec_capacity">[90, 180, 270, 360]</P>
+      <P Name="dt_age_vec_capacity_unit">d</P>
+      <P Name="dt_age_vec_capacity_conf">compiletime</P>
+      <P Name="dAH_age_vec">[0, 0, 0]</P>
+      <P Name="dAH_age_vec_unit">1</P>
+      <P Name="dAH_age_vec_conf">compiletime</P>
+      <P Name="t_meas_dAH_age">100</P>
+      <P Name="t_meas_dAH_age_unit">d</P>
+      <P Name="t_meas_dAH_age_conf">compiletime</P>
+      <P Name="dAH_age_mat">[0, 0, 0; 0, 0, 0; 0, 0, 0; 0, 0, 0]</P>
+      <P Name="dAH_age_mat_unit">1</P>
+      <P Name="dAH_age_mat_conf">compiletime</P>
+      <P Name="thermal_port">simscape.enum.thermaleffects.omit</P>
+      <P Name="thermal_port_unit">1</P>
+      <P Name="thermal_port_conf">compiletime</P>
+      <P Name="temperature">298.15</P>
+      <P Name="temperature_unit">K</P>
+      <P Name="temperature_conf">compiletime</P>
+      <P Name="thermal_mass">100</P>
+      <P Name="thermal_mass_unit">J/K</P>
+      <P Name="thermal_mass_conf">compiletime</P>
+      <P Name="i_specify">off</P>
+      <P Name="i_priority">None</P>
+      <P Name="i">0</P>
+      <P Name="i_unit">A</P>
+      <P Name="i_nominal_specify">off</P>
+      <P Name="i_nominal_value">1</P>
+      <P Name="i_nominal_unit">A</P>
+      <P Name="v_specify">off</P>
+      <P Name="v_priority">None</P>
+      <P Name="v">0</P>
+      <P Name="v_unit">V</P>
+      <P Name="v_nominal_specify">off</P>
+      <P Name="v_nominal_value">1</P>
+      <P Name="v_nominal_unit">V</P>
+      <P Name="stateOfCharge_specify">on</P>
+      <P Name="stateOfCharge_priority">High</P>
+      <P Name="stateOfCharge">initialSOC1</P>
+      <P Name="stateOfCharge_unit">1</P>
+      <P Name="stateOfCharge_nominal_specify">off</P>
+      <P Name="stateOfCharge_nominal_value">1</P>
+      <P Name="stateOfCharge_nominal_unit">1</P>
+      <P Name="num_cycles_specify">off</P>
+      <P Name="num_cycles_priority">High</P>
+      <P Name="num_cycles">0</P>
+      <P Name="num_cycles_unit">1</P>
+      <P Name="num_cycles_nominal_specify">off</P>
+      <P Name="num_cycles_nominal_value">1</P>
+      <P Name="num_cycles_nominal_unit">1</P>
+      <P Name="cell_temperature_specify">off</P>
+      <P Name="cell_temperature_priority">High</P>
+      <P Name="cell_temperature">293.15</P>
+      <P Name="cell_temperature_unit">K</P>
+      <P Name="cell_temperature_nominal_specify">off</P>
+      <P Name="cell_temperature_nominal_value">1</P>
+      <P Name="cell_temperature_nominal_unit">K</P>
+    </InstanceData>
+    <PortProperties>
+      <Port Type="lconn" Index="1">
+        <P Name="PortId">p</P>
+      </Port>
+      <Port Type="lconn" Index="2">
+        <P Name="PortId">soc</P>
+      </Port>
+      <Port Type="rconn" Index="1">
+        <P Name="PortId">n</P>
+      </Port>
+    </PortProperties>
+  </Block>
+  <Block BlockType="Reference" Name="Cell 2" SID="1437">
+    <PortCounts lconn="2" rconn="1"/>
+    <P Name="Position">[355, 335, 395, 375]</P>
+    <P Name="ZOrder">12032</P>
+    <P Name="BlockRotation">90</P>
+    <P Name="NameLocation">left</P>
+    <P Name="LibraryVersion">26001000.1</P>
+    <P Name="SourceBlock">batteryecm_lib/Battery
+(Table-Based)</P>
+    <P Name="SourceType">Battery
+(Table-Based)</P>
+    <InstanceData>
+      <P Name="LogSimulationData">off</P>
+      <P Name="SimscapeInstrumentationLogging">off</P>
+      <P Name="SimscapeInstrumentationVariables" Ref="bdmxdata:SimscapeInstrumentationVariables_1437"/>
+      <P Name="SourceFile">batteryecm.table_battery</P>
+      <P Name="SscBlockScalableBuild">off</P>
+      <P Name="ComponentPath">batteryecm.table_battery</P>
+      <P Name="ComponentVariants">[&quot;batteryecm.table_battery&quot;]</P>
+      <P Name="ComponentVariantNames">[&quot;table_battery&quot;]</P>
+      <P Name="ClassName">table_battery</P>
+      <P Name="SchemaVersion">1</P>
+      <P Name="SOC_vec">SOC_vec</P>
+      <P Name="SOC_vec_unit">1</P>
+      <P Name="SOC_vec_conf">compiletime</P>
+      <P Name="T_dependence">simscape.enum.tablebattery.temperature_dependence.yes</P>
+      <P Name="T_dependence_unit">1</P>
+      <P Name="T_dependence_conf">compiletime</P>
+      <P Name="prm_dir">simscape.enum.tablebattery.prm_dir.noCurrentDirectionality</P>
+      <P Name="prm_dir_unit">1</P>
+      <P Name="prm_dir_conf">compiletime</P>
+      <P Name="T_vec">T_vec</P>
+      <P Name="T_vec_unit">K</P>
+      <P Name="T_vec_conf">compiletime</P>
+      <P Name="V0_mat">V0_mat</P>
+      <P Name="V0_mat_unit">V</P>
+      <P Name="V0_mat_conf">compiletime</P>
+      <P Name="V0_vec">[3.5057, 3.566, 3.6337, 3.7127, 3.9259, 4.0777, 4.1928]</P>
+      <P Name="V0_vec_unit">V</P>
+      <P Name="V0_vec_conf">compiletime</P>
+      <P Name="V_range">[0, inf]</P>
+      <P Name="V_range_unit">V</P>
+      <P Name="V_range_conf">compiletime</P>
+      <P Name="R0_mat">R0_mat</P>
+      <P Name="R0_mat_unit">Ohm</P>
+      <P Name="R0_mat_conf">compiletime</P>
+      <P Name="R0_vec">[.0085, .0085, .0087, .0082, .0083, .0085, .0085]</P>
+      <P Name="R0_vec_unit">Ohm</P>
+      <P Name="R0_vec_conf">compiletime</P>
+      <P Name="R0_dis_mat">[.0117, .0085, .009; .011, .0085, .009; .0114, .0087, .0092; .0107, .0082, .0088; .0107, .0083, .0091; .0113, .0085, .0089; .0116, .0085, .0089]</P>
+      <P Name="R0_dis_mat_unit">Ohm</P>
+      <P Name="R0_dis_mat_conf">compiletime</P>
+      <P Name="R0_dis_vec">[.0085, .0085, .0087, .0082, .0083, .0085, .0085]</P>
+      <P Name="R0_dis_vec_unit">Ohm</P>
+      <P Name="R0_dis_vec_conf">compiletime</P>
+      <P Name="R0_ch_mat">[.0117, .0085, .009; .011, .0085, .009; .0114, .0087, .0092; .0107, .0082, .0088; .0107, .0083, .0091; .0113, .0085, .0089; .0116, .0085, .0089]</P>
+      <P Name="R0_ch_mat_unit">Ohm</P>
+      <P Name="R0_ch_mat_conf">compiletime</P>
+      <P Name="R0_ch_vec">[.0085, .0085, .0087, .0082, .0083, .0085, .0085]</P>
+      <P Name="R0_ch_vec_unit">Ohm</P>
+      <P Name="R0_ch_vec_conf">compiletime</P>
+      <P Name="AH">AH</P>
+      <P Name="AH_unit">A*hr</P>
+      <P Name="AH_conf">compiletime</P>
+      <P Name="prm_leak">simscape.enum.tablebattery.prm_leak.disabled</P>
+      <P Name="prm_leak_unit">1</P>
+      <P Name="prm_leak_conf">compiletime</P>
+      <P Name="Rleak_vec">[8000, 7000, 6000]</P>
+      <P Name="Rleak_vec_unit">Ohm</P>
+      <P Name="Rleak_vec_conf">compiletime</P>
+      <P Name="Rleak">7e3</P>
+      <P Name="Rleak_unit">Ohm</P>
+      <P Name="Rleak_conf">compiletime</P>
+      <P Name="extrapolation_option">simscape.enum.extrapolation.nearest</P>
+      <P Name="extrapolation_option_unit">1</P>
+      <P Name="extrapolation_option_conf">compiletime</P>
+      <P Name="SOC_port">simscape.enum.tablebattery.enable.yes</P>
+      <P Name="SOC_port_unit">1</P>
+      <P Name="SOC_port_conf">compiletime</P>
+      <P Name="prm_dyn">simscape.enum.tablebattery.prm_dyn.rc1</P>
+      <P Name="prm_dyn_unit">1</P>
+      <P Name="prm_dyn_conf">compiletime</P>
+      <P Name="R1_mat">R1_mat</P>
+      <P Name="R1_mat_unit">Ohm</P>
+      <P Name="R1_mat_conf">compiletime</P>
+      <P Name="R1_vec">[.0029, .0024, .0026, .0016, .0023, .0018, .0017]</P>
+      <P Name="R1_vec_unit">Ohm</P>
+      <P Name="R1_vec_conf">compiletime</P>
+      <P Name="tau1_mat">tau1_mat</P>
+      <P Name="tau1_mat_unit">s</P>
+      <P Name="tau1_mat_conf">compiletime</P>
+      <P Name="tau1_vec">[36, 45, 105, 29, 77, 33, 39]</P>
+      <P Name="tau1_vec_unit">s</P>
+      <P Name="tau1_vec_conf">compiletime</P>
+      <P Name="R2_mat">[.0109, .0029, .0013; .0069, .0024, .0012; .0047, .0026, .0013; .0034, .0016, .001; .0033, .0023, .0014; .0033, .0018, .0011; .0028, .0017, .0011]</P>
+      <P Name="R2_mat_unit">Ohm</P>
+      <P Name="R2_mat_conf">compiletime</P>
+      <P Name="R2_vec">[.0029, .0024, .0026, .0016, .0023, .0018, .0017]</P>
+      <P Name="R2_vec_unit">Ohm</P>
+      <P Name="R2_vec_conf">compiletime</P>
+      <P Name="tau2_mat">[20, 36, 39; 31, 45, 39; 109, 105, 61; 36, 29, 26; 59, 77, 67; 40, 33, 29; 25, 39, 33]</P>
+      <P Name="tau2_mat_unit">s</P>
+      <P Name="tau2_mat_conf">compiletime</P>
+      <P Name="tau2_vec">[36, 45, 105, 29, 77, 33, 39]</P>
+      <P Name="tau2_vec_unit">s</P>
+      <P Name="tau2_vec_conf">compiletime</P>
+      <P Name="R3_mat">[.0109, .0029, .0013; .0069, .0024, .0012; .0047, .0026, .0013; .0034, .0016, .001; .0033, .0023, .0014; .0033, .0018, .0011; .0028, .0017, .0011]</P>
+      <P Name="R3_mat_unit">Ohm</P>
+      <P Name="R3_mat_conf">compiletime</P>
+      <P Name="R3_vec">[.0029, .0024, .0026, .0016, .0023, .0018, .0017]</P>
+      <P Name="R3_vec_unit">Ohm</P>
+      <P Name="R3_vec_conf">compiletime</P>
+      <P Name="tau3_mat">[20, 36, 39; 31, 45, 39; 109, 105, 61; 36, 29, 26; 59, 77, 67; 40, 33, 29; 25, 39, 33]</P>
+      <P Name="tau3_mat_unit">s</P>
+      <P Name="tau3_mat_conf">compiletime</P>
+      <P Name="tau3_vec">[36, 45, 105, 29, 77, 33, 39]</P>
+      <P Name="tau3_vec_unit">s</P>
+      <P Name="tau3_vec_conf">compiletime</P>
+      <P Name="R4_mat">[.0109, .0029, .0013; .0069, .0024, .0012; .0047, .0026, .0013; .0034, .0016, .001; .0033, .0023, .0014; .0033, .0018, .0011; .0028, .0017, .0011]</P>
+      <P Name="R4_mat_unit">Ohm</P>
+      <P Name="R4_mat_conf">compiletime</P>
+      <P Name="R4_vec">[.0029, .0024, .0026, .0016, .0023, .0018, .0017]</P>
+      <P Name="R4_vec_unit">Ohm</P>
+      <P Name="R4_vec_conf">compiletime</P>
+      <P Name="tau4_mat">[20, 36, 39; 31, 45, 39; 109, 105, 61; 36, 29, 26; 59, 77, 67; 40, 33, 29; 25, 39, 33]</P>
+      <P Name="tau4_mat_unit">s</P>
+      <P Name="tau4_mat_conf">compiletime</P>
+      <P Name="tau4_vec">[36, 45, 105, 29, 77, 33, 39]</P>
+      <P Name="tau4_vec_unit">s</P>
+      <P Name="tau4_vec_conf">compiletime</P>
+      <P Name="R5_mat">[.0109, .0029, .0013; .0069, .0024, .0012; .0047, .0026, .0013; .0034, .0016, .001; .0033, .0023, .0014; .0033, .0018, .0011; .0028, .0017, .0011]</P>
+      <P Name="R5_mat_unit">Ohm</P>
+      <P Name="R5_mat_conf">compiletime</P>
+      <P Name="R5_vec">[.0029, .0024, .0026, .0016, .0023, .0018, .0017]</P>
+      <P Name="R5_vec_unit">Ohm</P>
+      <P Name="R5_vec_conf">compiletime</P>
+      <P Name="tau5_mat">[20, 36, 39; 31, 45, 39; 109, 105, 61; 36, 29, 26; 59, 77, 67; 40, 33, 29; 25, 39, 33]</P>
+      <P Name="tau5_mat_unit">s</P>
+      <P Name="tau5_mat_conf">compiletime</P>
+      <P Name="tau5_vec">[36, 45, 105, 29, 77, 33, 39]</P>
+      <P Name="tau5_vec_unit">s</P>
+      <P Name="tau5_vec_conf">compiletime</P>
+      <P Name="prm_fade">simscape.enum.tablebattery.prm_fade.disabled</P>
+      <P Name="prm_fade_unit">1</P>
+      <P Name="prm_fade_conf">compiletime</P>
+      <P Name="N0">10</P>
+      <P Name="N0_unit">1</P>
+      <P Name="N0_conf">compiletime</P>
+      <P Name="dV0">0</P>
+      <P Name="dV0_unit">1</P>
+      <P Name="dV0_conf">compiletime</P>
+      <P Name="dR0">500</P>
+      <P Name="dR0_unit">1</P>
+      <P Name="dR0_conf">compiletime</P>
+      <P Name="dAH">0</P>
+      <P Name="dAH_unit">1</P>
+      <P Name="dAH_conf">compiletime</P>
+      <P Name="dRleak">0</P>
+      <P Name="dRleak_unit">1</P>
+      <P Name="dRleak_conf">compiletime</P>
+      <P Name="dR1">0</P>
+      <P Name="dR1_unit">1</P>
+      <P Name="dR1_conf">compiletime</P>
+      <P Name="dR2">0</P>
+      <P Name="dR2_unit">1</P>
+      <P Name="dR2_conf">compiletime</P>
+      <P Name="dR3">0</P>
+      <P Name="dR3_unit">1</P>
+      <P Name="dR3_conf">compiletime</P>
+      <P Name="dR4">0</P>
+      <P Name="dR4_unit">1</P>
+      <P Name="dR4_conf">compiletime</P>
+      <P Name="dR5">0</P>
+      <P Name="dR5_unit">1</P>
+      <P Name="dR5_conf">compiletime</P>
+      <P Name="N0vec">[100, 200, 300]</P>
+      <P Name="N0vec_unit">1</P>
+      <P Name="N0vec_conf">compiletime</P>
+      <P Name="Tfadevec">[298.15, 323.15]</P>
+      <P Name="Tfadevec_unit">K</P>
+      <P Name="Tfadevec_conf">compiletime</P>
+      <P Name="dV0vec">[0, 0, 0]</P>
+      <P Name="dV0vec_unit">1</P>
+      <P Name="dV0vec_conf">compiletime</P>
+      <P Name="dR0vec">[0, 0, 0]</P>
+      <P Name="dR0vec_unit">1</P>
+      <P Name="dR0vec_conf">compiletime</P>
+      <P Name="dAHvec">[0, 0, 0]</P>
+      <P Name="dAHvec_unit">1</P>
+      <P Name="dAHvec_conf">compiletime</P>
+      <P Name="dRleakvec">[0, 0, 0]</P>
+      <P Name="dRleakvec_unit">1</P>
+      <P Name="dRleakvec_conf">compiletime</P>
+      <P Name="dR1vec">[0, 0, 0]</P>
+      <P Name="dR1vec_unit">1</P>
+      <P Name="dR1vec_conf">compiletime</P>
+      <P Name="dR2vec">[0, 0, 0]</P>
+      <P Name="dR2vec_unit">1</P>
+      <P Name="dR2vec_conf">compiletime</P>
+      <P Name="dR3vec">[0, 0, 0]</P>
+      <P Name="dR3vec_unit">1</P>
+      <P Name="dR3vec_conf">compiletime</P>
+      <P Name="dR4vec">[0, 0, 0]</P>
+      <P Name="dR4vec_unit">1</P>
+      <P Name="dR4vec_conf">compiletime</P>
+      <P Name="dR5vec">[0, 0, 0]</P>
+      <P Name="dR5vec_unit">1</P>
+      <P Name="dR5vec_conf">compiletime</P>
+      <P Name="dV0mat">[0, 0; 0, 0; 0, 0]</P>
+      <P Name="dV0mat_unit">1</P>
+      <P Name="dV0mat_conf">compiletime</P>
+      <P Name="dR0mat">[0, 0; 0, 0; 0, 0]</P>
+      <P Name="dR0mat_unit">1</P>
+      <P Name="dR0mat_conf">compiletime</P>
+      <P Name="dAHmat">[0, 0; 0, 0; 0, 0]</P>
+      <P Name="dAHmat_unit">1</P>
+      <P Name="dAHmat_conf">compiletime</P>
+      <P Name="dRleakmat">[0, 0; 0, 0; 0, 0]</P>
+      <P Name="dRleakmat_unit">1</P>
+      <P Name="dRleakmat_conf">compiletime</P>
+      <P Name="dR1mat">[0, 0; 0, 0; 0, 0]</P>
+      <P Name="dR1mat_unit">1</P>
+      <P Name="dR1mat_conf">compiletime</P>
+      <P Name="dR2mat">[0, 0; 0, 0; 0, 0]</P>
+      <P Name="dR2mat_unit">1</P>
+      <P Name="dR2mat_conf">compiletime</P>
+      <P Name="dR3mat">[0, 0; 0, 0; 0, 0]</P>
+      <P Name="dR3mat_unit">1</P>
+      <P Name="dR3mat_conf">compiletime</P>
+      <P Name="dR4mat">[0, 0; 0, 0; 0, 0]</P>
+      <P Name="dR4mat_unit">1</P>
+      <P Name="dR4mat_conf">compiletime</P>
+      <P Name="dR5mat">[0, 0; 0, 0; 0, 0]</P>
+      <P Name="dR5mat_unit">1</P>
+      <P Name="dR5mat_conf">compiletime</P>
+      <P Name="prm_age_modeling">simscape.enum.tablebattery.prm_age_modeling.equation</P>
+      <P Name="prm_age_modeling_unit">1</P>
+      <P Name="prm_age_modeling_conf">compiletime</P>
+      <P Name="storage_dt_age_vec">[0]</P>
+      <P Name="storage_dt_age_vec_unit">d</P>
+      <P Name="storage_dt_age_vec_conf">compiletime</P>
+      <P Name="storage_T_age_vec">[273]</P>
+      <P Name="storage_T_age_vec_unit">K</P>
+      <P Name="storage_T_age_vec_conf">compiletime</P>
+      <P Name="prm_age_OCV">simscape.enum.tablebattery.prm_age_OCV.OCV</P>
+      <P Name="prm_age_OCV_unit">1</P>
+      <P Name="prm_age_OCV_conf">compiletime</P>
+      <P Name="OCV_age">0.9</P>
+      <P Name="OCV_age_unit">1</P>
+      <P Name="OCV_age_conf">compiletime</P>
+      <P Name="SOC_age">0.6</P>
+      <P Name="SOC_age_unit">1</P>
+      <P Name="SOC_age_conf">compiletime</P>
+      <P Name="prm_age_resistance">simscape.enum.tablebattery.prm_age.disabled</P>
+      <P Name="prm_age_resistance_unit">1</P>
+      <P Name="prm_age_resistance_conf">compiletime</P>
+      <P Name="OCV_scaling_age_resistance">2.2134e6</P>
+      <P Name="OCV_scaling_age_resistance_unit">1</P>
+      <P Name="OCV_scaling_age_resistance_conf">compiletime</P>
+      <P Name="OCV_offset_age_resistance">1.632e6</P>
+      <P Name="OCV_offset_age_resistance_unit">1</P>
+      <P Name="OCV_offset_age_resistance_conf">compiletime</P>
+      <P Name="temp_exp_age_resistance">0.515833569</P>
+      <P Name="temp_exp_age_resistance_unit">V</P>
+      <P Name="temp_exp_age_resistance_conf">compiletime</P>
+      <P Name="t_exp_age_resistance">0.75</P>
+      <P Name="t_exp_age_resistance_unit">1</P>
+      <P Name="t_exp_age_resistance_conf">compiletime</P>
+      <P Name="T_age_vec_resistance">[273.15, 298.15, 323.15]</P>
+      <P Name="T_age_vec_resistance_unit">K</P>
+      <P Name="T_age_vec_resistance_conf">compiletime</P>
+      <P Name="dt_age_vec_resistance">[90, 180, 270, 360]</P>
+      <P Name="dt_age_vec_resistance_unit">d</P>
+      <P Name="dt_age_vec_resistance_conf">compiletime</P>
+      <P Name="dR0_age_vec">[0, 0, 0]</P>
+      <P Name="dR0_age_vec_unit">1</P>
+      <P Name="dR0_age_vec_conf">compiletime</P>
+      <P Name="t_meas_dR0_age">100</P>
+      <P Name="t_meas_dR0_age_unit">d</P>
+      <P Name="t_meas_dR0_age_conf">compiletime</P>
+      <P Name="dR0_age_mat">[0, 0, 0; 0, 0, 0; 0, 0, 0; 0, 0, 0]</P>
+      <P Name="dR0_age_mat_unit">1</P>
+      <P Name="dR0_age_mat_conf">compiletime</P>
+      <P Name="prm_age_capacity">simscape.enum.tablebattery.prm_age.disabled</P>
+      <P Name="prm_age_capacity_unit">1</P>
+      <P Name="prm_age_capacity_conf">compiletime</P>
+      <P Name="OCV_scaling_age_capacity">1.5097e07</P>
+      <P Name="OCV_scaling_age_capacity_unit">1</P>
+      <P Name="OCV_scaling_age_capacity_conf">compiletime</P>
+      <P Name="OCV_offset_age_capacity">8.3625e06</P>
+      <P Name="OCV_offset_age_capacity_unit">1</P>
+      <P Name="OCV_offset_age_capacity_conf">compiletime</P>
+      <P Name="temp_exp_age_capacity">0.6011</P>
+      <P Name="temp_exp_age_capacity_unit">V</P>
+      <P Name="temp_exp_age_capacity_conf">compiletime</P>
+      <P Name="t_exp_age_capacity">0.75</P>
+      <P Name="t_exp_age_capacity_unit">1</P>
+      <P Name="t_exp_age_capacity_conf">compiletime</P>
+      <P Name="T_age_vec_capacity">[273.15, 298.15, 323.15]</P>
+      <P Name="T_age_vec_capacity_unit">K</P>
+      <P Name="T_age_vec_capacity_conf">compiletime</P>
+      <P Name="dt_age_vec_capacity">[90, 180, 270, 360]</P>
+      <P Name="dt_age_vec_capacity_unit">d</P>
+      <P Name="dt_age_vec_capacity_conf">compiletime</P>
+      <P Name="dAH_age_vec">[0, 0, 0]</P>
+      <P Name="dAH_age_vec_unit">1</P>
+      <P Name="dAH_age_vec_conf">compiletime</P>
+      <P Name="t_meas_dAH_age">100</P>
+      <P Name="t_meas_dAH_age_unit">d</P>
+      <P Name="t_meas_dAH_age_conf">compiletime</P>
+      <P Name="dAH_age_mat">[0, 0, 0; 0, 0, 0; 0, 0, 0; 0, 0, 0]</P>
+      <P Name="dAH_age_mat_unit">1</P>
+      <P Name="dAH_age_mat_conf">compiletime</P>
+      <P Name="thermal_port">simscape.enum.thermaleffects.omit</P>
+      <P Name="thermal_port_unit">1</P>
+      <P Name="thermal_port_conf">compiletime</P>
+      <P Name="temperature">298.15</P>
+      <P Name="temperature_unit">K</P>
+      <P Name="temperature_conf">compiletime</P>
+      <P Name="thermal_mass">100</P>
+      <P Name="thermal_mass_unit">J/K</P>
+      <P Name="thermal_mass_conf">compiletime</P>
+      <P Name="i_specify">off</P>
+      <P Name="i_priority">None</P>
+      <P Name="i">0</P>
+      <P Name="i_unit">A</P>
+      <P Name="i_nominal_specify">off</P>
+      <P Name="i_nominal_value">1</P>
+      <P Name="i_nominal_unit">A</P>
+      <P Name="v_specify">off</P>
+      <P Name="v_priority">None</P>
+      <P Name="v">0</P>
+      <P Name="v_unit">V</P>
+      <P Name="v_nominal_specify">off</P>
+      <P Name="v_nominal_value">1</P>
+      <P Name="v_nominal_unit">V</P>
+      <P Name="stateOfCharge_specify">on</P>
+      <P Name="stateOfCharge_priority">High</P>
+      <P Name="stateOfCharge">initialSOC2</P>
+      <P Name="stateOfCharge_unit">1</P>
+      <P Name="stateOfCharge_nominal_specify">off</P>
+      <P Name="stateOfCharge_nominal_value">1</P>
+      <P Name="stateOfCharge_nominal_unit">1</P>
+      <P Name="num_cycles_specify">off</P>
+      <P Name="num_cycles_priority">High</P>
+      <P Name="num_cycles">0</P>
+      <P Name="num_cycles_unit">1</P>
+      <P Name="num_cycles_nominal_specify">off</P>
+      <P Name="num_cycles_nominal_value">1</P>
+      <P Name="num_cycles_nominal_unit">1</P>
+      <P Name="cell_temperature_specify">off</P>
+      <P Name="cell_temperature_priority">High</P>
+      <P Name="cell_temperature">293.15</P>
+      <P Name="cell_temperature_unit">K</P>
+      <P Name="cell_temperature_nominal_specify">off</P>
+      <P Name="cell_temperature_nominal_value">1</P>
+      <P Name="cell_temperature_nominal_unit">K</P>
+    </InstanceData>
+    <PortProperties>
+      <Port Type="lconn" Index="1">
+        <P Name="PortId">p</P>
+      </Port>
+      <Port Type="lconn" Index="2">
+        <P Name="PortId">soc</P>
+      </Port>
+      <Port Type="rconn" Index="1">
+        <P Name="PortId">n</P>
+      </Port>
+    </PortProperties>
+  </Block>
+  <Block BlockType="Reference" Name="Cell 3" SID="1524">
+    <PortCounts lconn="2" rconn="1"/>
+    <P Name="Position">[355, 610, 395, 650]</P>
+    <P Name="ZOrder">12091</P>
+    <P Name="BlockRotation">90</P>
+    <P Name="NameLocation">left</P>
+    <P Name="LibraryVersion">26001000.1</P>
+    <P Name="SourceBlock">batteryecm_lib/Battery
+(Table-Based)</P>
+    <P Name="SourceType">Battery
+(Table-Based)</P>
+    <InstanceData>
+      <P Name="LogSimulationData">off</P>
+      <P Name="SimscapeInstrumentationLogging">off</P>
+      <P Name="SimscapeInstrumentationVariables" Ref="bdmxdata:SimscapeInstrumentationVariables_1524"/>
+      <P Name="SourceFile">batteryecm.table_battery</P>
+      <P Name="SscBlockScalableBuild">off</P>
+      <P Name="ComponentPath">batteryecm.table_battery</P>
+      <P Name="ComponentVariants">[&quot;batteryecm.table_battery&quot;]</P>
+      <P Name="ComponentVariantNames">[&quot;table_battery&quot;]</P>
+      <P Name="ClassName">table_battery</P>
+      <P Name="SchemaVersion">1</P>
+      <P Name="SOC_vec">SOC_vec</P>
+      <P Name="SOC_vec_unit">1</P>
+      <P Name="SOC_vec_conf">compiletime</P>
+      <P Name="T_dependence">simscape.enum.tablebattery.temperature_dependence.yes</P>
+      <P Name="T_dependence_unit">1</P>
+      <P Name="T_dependence_conf">compiletime</P>
+      <P Name="prm_dir">simscape.enum.tablebattery.prm_dir.noCurrentDirectionality</P>
+      <P Name="prm_dir_unit">1</P>
+      <P Name="prm_dir_conf">compiletime</P>
+      <P Name="T_vec">T_vec</P>
+      <P Name="T_vec_unit">K</P>
+      <P Name="T_vec_conf">compiletime</P>
+      <P Name="V0_mat">V0_mat</P>
+      <P Name="V0_mat_unit">V</P>
+      <P Name="V0_mat_conf">compiletime</P>
+      <P Name="V0_vec">[3.5057, 3.566, 3.6337, 3.7127, 3.9259, 4.0777, 4.1928]</P>
+      <P Name="V0_vec_unit">V</P>
+      <P Name="V0_vec_conf">compiletime</P>
+      <P Name="V_range">[0, inf]</P>
+      <P Name="V_range_unit">V</P>
+      <P Name="V_range_conf">compiletime</P>
+      <P Name="R0_mat">R0_mat</P>
+      <P Name="R0_mat_unit">Ohm</P>
+      <P Name="R0_mat_conf">compiletime</P>
+      <P Name="R0_vec">[.0085, .0085, .0087, .0082, .0083, .0085, .0085]</P>
+      <P Name="R0_vec_unit">Ohm</P>
+      <P Name="R0_vec_conf">compiletime</P>
+      <P Name="R0_dis_mat">[.0117, .0085, .009; .011, .0085, .009; .0114, .0087, .0092; .0107, .0082, .0088; .0107, .0083, .0091; .0113, .0085, .0089; .0116, .0085, .0089]</P>
+      <P Name="R0_dis_mat_unit">Ohm</P>
+      <P Name="R0_dis_mat_conf">compiletime</P>
+      <P Name="R0_dis_vec">[.0085, .0085, .0087, .0082, .0083, .0085, .0085]</P>
+      <P Name="R0_dis_vec_unit">Ohm</P>
+      <P Name="R0_dis_vec_conf">compiletime</P>
+      <P Name="R0_ch_mat">[.0117, .0085, .009; .011, .0085, .009; .0114, .0087, .0092; .0107, .0082, .0088; .0107, .0083, .0091; .0113, .0085, .0089; .0116, .0085, .0089]</P>
+      <P Name="R0_ch_mat_unit">Ohm</P>
+      <P Name="R0_ch_mat_conf">compiletime</P>
+      <P Name="R0_ch_vec">[.0085, .0085, .0087, .0082, .0083, .0085, .0085]</P>
+      <P Name="R0_ch_vec_unit">Ohm</P>
+      <P Name="R0_ch_vec_conf">compiletime</P>
+      <P Name="AH">AH</P>
+      <P Name="AH_unit">A*hr</P>
+      <P Name="AH_conf">compiletime</P>
+      <P Name="prm_leak">simscape.enum.tablebattery.prm_leak.disabled</P>
+      <P Name="prm_leak_unit">1</P>
+      <P Name="prm_leak_conf">compiletime</P>
+      <P Name="Rleak_vec">[8000, 7000, 6000]</P>
+      <P Name="Rleak_vec_unit">Ohm</P>
+      <P Name="Rleak_vec_conf">compiletime</P>
+      <P Name="Rleak">7e3</P>
+      <P Name="Rleak_unit">Ohm</P>
+      <P Name="Rleak_conf">compiletime</P>
+      <P Name="extrapolation_option">simscape.enum.extrapolation.nearest</P>
+      <P Name="extrapolation_option_unit">1</P>
+      <P Name="extrapolation_option_conf">compiletime</P>
+      <P Name="SOC_port">simscape.enum.tablebattery.enable.yes</P>
+      <P Name="SOC_port_unit">1</P>
+      <P Name="SOC_port_conf">compiletime</P>
+      <P Name="prm_dyn">simscape.enum.tablebattery.prm_dyn.rc1</P>
+      <P Name="prm_dyn_unit">1</P>
+      <P Name="prm_dyn_conf">compiletime</P>
+      <P Name="R1_mat">R1_mat</P>
+      <P Name="R1_mat_unit">Ohm</P>
+      <P Name="R1_mat_conf">compiletime</P>
+      <P Name="R1_vec">[.0029, .0024, .0026, .0016, .0023, .0018, .0017]</P>
+      <P Name="R1_vec_unit">Ohm</P>
+      <P Name="R1_vec_conf">compiletime</P>
+      <P Name="tau1_mat">tau1_mat</P>
+      <P Name="tau1_mat_unit">s</P>
+      <P Name="tau1_mat_conf">compiletime</P>
+      <P Name="tau1_vec">[36, 45, 105, 29, 77, 33, 39]</P>
+      <P Name="tau1_vec_unit">s</P>
+      <P Name="tau1_vec_conf">compiletime</P>
+      <P Name="R2_mat">[.0109, .0029, .0013; .0069, .0024, .0012; .0047, .0026, .0013; .0034, .0016, .001; .0033, .0023, .0014; .0033, .0018, .0011; .0028, .0017, .0011]</P>
+      <P Name="R2_mat_unit">Ohm</P>
+      <P Name="R2_mat_conf">compiletime</P>
+      <P Name="R2_vec">[.0029, .0024, .0026, .0016, .0023, .0018, .0017]</P>
+      <P Name="R2_vec_unit">Ohm</P>
+      <P Name="R2_vec_conf">compiletime</P>
+      <P Name="tau2_mat">[20, 36, 39; 31, 45, 39; 109, 105, 61; 36, 29, 26; 59, 77, 67; 40, 33, 29; 25, 39, 33]</P>
+      <P Name="tau2_mat_unit">s</P>
+      <P Name="tau2_mat_conf">compiletime</P>
+      <P Name="tau2_vec">[36, 45, 105, 29, 77, 33, 39]</P>
+      <P Name="tau2_vec_unit">s</P>
+      <P Name="tau2_vec_conf">compiletime</P>
+      <P Name="R3_mat">[.0109, .0029, .0013; .0069, .0024, .0012; .0047, .0026, .0013; .0034, .0016, .001; .0033, .0023, .0014; .0033, .0018, .0011; .0028, .0017, .0011]</P>
+      <P Name="R3_mat_unit">Ohm</P>
+      <P Name="R3_mat_conf">compiletime</P>
+      <P Name="R3_vec">[.0029, .0024, .0026, .0016, .0023, .0018, .0017]</P>
+      <P Name="R3_vec_unit">Ohm</P>
+      <P Name="R3_vec_conf">compiletime</P>
+      <P Name="tau3_mat">[20, 36, 39; 31, 45, 39; 109, 105, 61; 36, 29, 26; 59, 77, 67; 40, 33, 29; 25, 39, 33]</P>
+      <P Name="tau3_mat_unit">s</P>
+      <P Name="tau3_mat_conf">compiletime</P>
+      <P Name="tau3_vec">[36, 45, 105, 29, 77, 33, 39]</P>
+      <P Name="tau3_vec_unit">s</P>
+      <P Name="tau3_vec_conf">compiletime</P>
+      <P Name="R4_mat">[.0109, .0029, .0013; .0069, .0024, .0012; .0047, .0026, .0013; .0034, .0016, .001; .0033, .0023, .0014; .0033, .0018, .0011; .0028, .0017, .0011]</P>
+      <P Name="R4_mat_unit">Ohm</P>
+      <P Name="R4_mat_conf">compiletime</P>
+      <P Name="R4_vec">[.0029, .0024, .0026, .0016, .0023, .0018, .0017]</P>
+      <P Name="R4_vec_unit">Ohm</P>
+      <P Name="R4_vec_conf">compiletime</P>
+      <P Name="tau4_mat">[20, 36, 39; 31, 45, 39; 109, 105, 61; 36, 29, 26; 59, 77, 67; 40, 33, 29; 25, 39, 33]</P>
+      <P Name="tau4_mat_unit">s</P>
+      <P Name="tau4_mat_conf">compiletime</P>
+      <P Name="tau4_vec">[36, 45, 105, 29, 77, 33, 39]</P>
+      <P Name="tau4_vec_unit">s</P>
+      <P Name="tau4_vec_conf">compiletime</P>
+      <P Name="R5_mat">[.0109, .0029, .0013; .0069, .0024, .0012; .0047, .0026, .0013; .0034, .0016, .001; .0033, .0023, .0014; .0033, .0018, .0011; .0028, .0017, .0011]</P>
+      <P Name="R5_mat_unit">Ohm</P>
+      <P Name="R5_mat_conf">compiletime</P>
+      <P Name="R5_vec">[.0029, .0024, .0026, .0016, .0023, .0018, .0017]</P>
+      <P Name="R5_vec_unit">Ohm</P>
+      <P Name="R5_vec_conf">compiletime</P>
+      <P Name="tau5_mat">[20, 36, 39; 31, 45, 39; 109, 105, 61; 36, 29, 26; 59, 77, 67; 40, 33, 29; 25, 39, 33]</P>
+      <P Name="tau5_mat_unit">s</P>
+      <P Name="tau5_mat_conf">compiletime</P>
+      <P Name="tau5_vec">[36, 45, 105, 29, 77, 33, 39]</P>
+      <P Name="tau5_vec_unit">s</P>
+      <P Name="tau5_vec_conf">compiletime</P>
+      <P Name="prm_fade">simscape.enum.tablebattery.prm_fade.disabled</P>
+      <P Name="prm_fade_unit">1</P>
+      <P Name="prm_fade_conf">compiletime</P>
+      <P Name="N0">10</P>
+      <P Name="N0_unit">1</P>
+      <P Name="N0_conf">compiletime</P>
+      <P Name="dV0">0</P>
+      <P Name="dV0_unit">1</P>
+      <P Name="dV0_conf">compiletime</P>
+      <P Name="dR0">500</P>
+      <P Name="dR0_unit">1</P>
+      <P Name="dR0_conf">compiletime</P>
+      <P Name="dAH">0</P>
+      <P Name="dAH_unit">1</P>
+      <P Name="dAH_conf">compiletime</P>
+      <P Name="dRleak">0</P>
+      <P Name="dRleak_unit">1</P>
+      <P Name="dRleak_conf">compiletime</P>
+      <P Name="dR1">0</P>
+      <P Name="dR1_unit">1</P>
+      <P Name="dR1_conf">compiletime</P>
+      <P Name="dR2">0</P>
+      <P Name="dR2_unit">1</P>
+      <P Name="dR2_conf">compiletime</P>
+      <P Name="dR3">0</P>
+      <P Name="dR3_unit">1</P>
+      <P Name="dR3_conf">compiletime</P>
+      <P Name="dR4">0</P>
+      <P Name="dR4_unit">1</P>
+      <P Name="dR4_conf">compiletime</P>
+      <P Name="dR5">0</P>
+      <P Name="dR5_unit">1</P>
+      <P Name="dR5_conf">compiletime</P>
+      <P Name="N0vec">[100, 200, 300]</P>
+      <P Name="N0vec_unit">1</P>
+      <P Name="N0vec_conf">compiletime</P>
+      <P Name="Tfadevec">[298.15, 323.15]</P>
+      <P Name="Tfadevec_unit">K</P>
+      <P Name="Tfadevec_conf">compiletime</P>
+      <P Name="dV0vec">[0, 0, 0]</P>
+      <P Name="dV0vec_unit">1</P>
+      <P Name="dV0vec_conf">compiletime</P>
+      <P Name="dR0vec">[0, 0, 0]</P>
+      <P Name="dR0vec_unit">1</P>
+      <P Name="dR0vec_conf">compiletime</P>
+      <P Name="dAHvec">[0, 0, 0]</P>
+      <P Name="dAHvec_unit">1</P>
+      <P Name="dAHvec_conf">compiletime</P>
+      <P Name="dRleakvec">[0, 0, 0]</P>
+      <P Name="dRleakvec_unit">1</P>
+      <P Name="dRleakvec_conf">compiletime</P>
+      <P Name="dR1vec">[0, 0, 0]</P>
+      <P Name="dR1vec_unit">1</P>
+      <P Name="dR1vec_conf">compiletime</P>
+      <P Name="dR2vec">[0, 0, 0]</P>
+      <P Name="dR2vec_unit">1</P>
+      <P Name="dR2vec_conf">compiletime</P>
+      <P Name="dR3vec">[0, 0, 0]</P>
+      <P Name="dR3vec_unit">1</P>
+      <P Name="dR3vec_conf">compiletime</P>
+      <P Name="dR4vec">[0, 0, 0]</P>
+      <P Name="dR4vec_unit">1</P>
+      <P Name="dR4vec_conf">compiletime</P>
+      <P Name="dR5vec">[0, 0, 0]</P>
+      <P Name="dR5vec_unit">1</P>
+      <P Name="dR5vec_conf">compiletime</P>
+      <P Name="dV0mat">[0, 0; 0, 0; 0, 0]</P>
+      <P Name="dV0mat_unit">1</P>
+      <P Name="dV0mat_conf">compiletime</P>
+      <P Name="dR0mat">[0, 0; 0, 0; 0, 0]</P>
+      <P Name="dR0mat_unit">1</P>
+      <P Name="dR0mat_conf">compiletime</P>
+      <P Name="dAHmat">[0, 0; 0, 0; 0, 0]</P>
+      <P Name="dAHmat_unit">1</P>
+      <P Name="dAHmat_conf">compiletime</P>
+      <P Name="dRleakmat">[0, 0; 0, 0; 0, 0]</P>
+      <P Name="dRleakmat_unit">1</P>
+      <P Name="dRleakmat_conf">compiletime</P>
+      <P Name="dR1mat">[0, 0; 0, 0; 0, 0]</P>
+      <P Name="dR1mat_unit">1</P>
+      <P Name="dR1mat_conf">compiletime</P>
+      <P Name="dR2mat">[0, 0; 0, 0; 0, 0]</P>
+      <P Name="dR2mat_unit">1</P>
+      <P Name="dR2mat_conf">compiletime</P>
+      <P Name="dR3mat">[0, 0; 0, 0; 0, 0]</P>
+      <P Name="dR3mat_unit">1</P>
+      <P Name="dR3mat_conf">compiletime</P>
+      <P Name="dR4mat">[0, 0; 0, 0; 0, 0]</P>
+      <P Name="dR4mat_unit">1</P>
+      <P Name="dR4mat_conf">compiletime</P>
+      <P Name="dR5mat">[0, 0; 0, 0; 0, 0]</P>
+      <P Name="dR5mat_unit">1</P>
+      <P Name="dR5mat_conf">compiletime</P>
+      <P Name="prm_age_modeling">simscape.enum.tablebattery.prm_age_modeling.equation</P>
+      <P Name="prm_age_modeling_unit">1</P>
+      <P Name="prm_age_modeling_conf">compiletime</P>
+      <P Name="storage_dt_age_vec">[0]</P>
+      <P Name="storage_dt_age_vec_unit">d</P>
+      <P Name="storage_dt_age_vec_conf">compiletime</P>
+      <P Name="storage_T_age_vec">[273]</P>
+      <P Name="storage_T_age_vec_unit">K</P>
+      <P Name="storage_T_age_vec_conf">compiletime</P>
+      <P Name="prm_age_OCV">simscape.enum.tablebattery.prm_age_OCV.OCV</P>
+      <P Name="prm_age_OCV_unit">1</P>
+      <P Name="prm_age_OCV_conf">compiletime</P>
+      <P Name="OCV_age">0.9</P>
+      <P Name="OCV_age_unit">1</P>
+      <P Name="OCV_age_conf">compiletime</P>
+      <P Name="SOC_age">0.6</P>
+      <P Name="SOC_age_unit">1</P>
+      <P Name="SOC_age_conf">compiletime</P>
+      <P Name="prm_age_resistance">simscape.enum.tablebattery.prm_age.disabled</P>
+      <P Name="prm_age_resistance_unit">1</P>
+      <P Name="prm_age_resistance_conf">compiletime</P>
+      <P Name="OCV_scaling_age_resistance">2.2134e6</P>
+      <P Name="OCV_scaling_age_resistance_unit">1</P>
+      <P Name="OCV_scaling_age_resistance_conf">compiletime</P>
+      <P Name="OCV_offset_age_resistance">1.632e6</P>
+      <P Name="OCV_offset_age_resistance_unit">1</P>
+      <P Name="OCV_offset_age_resistance_conf">compiletime</P>
+      <P Name="temp_exp_age_resistance">0.515833569</P>
+      <P Name="temp_exp_age_resistance_unit">V</P>
+      <P Name="temp_exp_age_resistance_conf">compiletime</P>
+      <P Name="t_exp_age_resistance">0.75</P>
+      <P Name="t_exp_age_resistance_unit">1</P>
+      <P Name="t_exp_age_resistance_conf">compiletime</P>
+      <P Name="T_age_vec_resistance">[273.15, 298.15, 323.15]</P>
+      <P Name="T_age_vec_resistance_unit">K</P>
+      <P Name="T_age_vec_resistance_conf">compiletime</P>
+      <P Name="dt_age_vec_resistance">[90, 180, 270, 360]</P>
+      <P Name="dt_age_vec_resistance_unit">d</P>
+      <P Name="dt_age_vec_resistance_conf">compiletime</P>
+      <P Name="dR0_age_vec">[0, 0, 0]</P>
+      <P Name="dR0_age_vec_unit">1</P>
+      <P Name="dR0_age_vec_conf">compiletime</P>
+      <P Name="t_meas_dR0_age">100</P>
+      <P Name="t_meas_dR0_age_unit">d</P>
+      <P Name="t_meas_dR0_age_conf">compiletime</P>
+      <P Name="dR0_age_mat">[0, 0, 0; 0, 0, 0; 0, 0, 0; 0, 0, 0]</P>
+      <P Name="dR0_age_mat_unit">1</P>
+      <P Name="dR0_age_mat_conf">compiletime</P>
+      <P Name="prm_age_capacity">simscape.enum.tablebattery.prm_age.disabled</P>
+      <P Name="prm_age_capacity_unit">1</P>
+      <P Name="prm_age_capacity_conf">compiletime</P>
+      <P Name="OCV_scaling_age_capacity">1.5097e07</P>
+      <P Name="OCV_scaling_age_capacity_unit">1</P>
+      <P Name="OCV_scaling_age_capacity_conf">compiletime</P>
+      <P Name="OCV_offset_age_capacity">8.3625e06</P>
+      <P Name="OCV_offset_age_capacity_unit">1</P>
+      <P Name="OCV_offset_age_capacity_conf">compiletime</P>
+      <P Name="temp_exp_age_capacity">0.6011</P>
+      <P Name="temp_exp_age_capacity_unit">V</P>
+      <P Name="temp_exp_age_capacity_conf">compiletime</P>
+      <P Name="t_exp_age_capacity">0.75</P>
+      <P Name="t_exp_age_capacity_unit">1</P>
+      <P Name="t_exp_age_capacity_conf">compiletime</P>
+      <P Name="T_age_vec_capacity">[273.15, 298.15, 323.15]</P>
+      <P Name="T_age_vec_capacity_unit">K</P>
+      <P Name="T_age_vec_capacity_conf">compiletime</P>
+      <P Name="dt_age_vec_capacity">[90, 180, 270, 360]</P>
+      <P Name="dt_age_vec_capacity_unit">d</P>
+      <P Name="dt_age_vec_capacity_conf">compiletime</P>
+      <P Name="dAH_age_vec">[0, 0, 0]</P>
+      <P Name="dAH_age_vec_unit">1</P>
+      <P Name="dAH_age_vec_conf">compiletime</P>
+      <P Name="t_meas_dAH_age">100</P>
+      <P Name="t_meas_dAH_age_unit">d</P>
+      <P Name="t_meas_dAH_age_conf">compiletime</P>
+      <P Name="dAH_age_mat">[0, 0, 0; 0, 0, 0; 0, 0, 0; 0, 0, 0]</P>
+      <P Name="dAH_age_mat_unit">1</P>
+      <P Name="dAH_age_mat_conf">compiletime</P>
+      <P Name="thermal_port">simscape.enum.thermaleffects.omit</P>
+      <P Name="thermal_port_unit">1</P>
+      <P Name="thermal_port_conf">compiletime</P>
+      <P Name="temperature">298.15</P>
+      <P Name="temperature_unit">K</P>
+      <P Name="temperature_conf">compiletime</P>
+      <P Name="thermal_mass">100</P>
+      <P Name="thermal_mass_unit">J/K</P>
+      <P Name="thermal_mass_conf">compiletime</P>
+      <P Name="i_specify">off</P>
+      <P Name="i_priority">None</P>
+      <P Name="i">0</P>
+      <P Name="i_unit">A</P>
+      <P Name="i_nominal_specify">off</P>
+      <P Name="i_nominal_value">1</P>
+      <P Name="i_nominal_unit">A</P>
+      <P Name="v_specify">off</P>
+      <P Name="v_priority">None</P>
+      <P Name="v">0</P>
+      <P Name="v_unit">V</P>
+      <P Name="v_nominal_specify">off</P>
+      <P Name="v_nominal_value">1</P>
+      <P Name="v_nominal_unit">V</P>
+      <P Name="stateOfCharge_specify">on</P>
+      <P Name="stateOfCharge_priority">High</P>
+      <P Name="stateOfCharge">initialSOC2</P>
+      <P Name="stateOfCharge_unit">1</P>
+      <P Name="stateOfCharge_nominal_specify">off</P>
+      <P Name="stateOfCharge_nominal_value">1</P>
+      <P Name="stateOfCharge_nominal_unit">1</P>
+      <P Name="num_cycles_specify">off</P>
+      <P Name="num_cycles_priority">High</P>
+      <P Name="num_cycles">0</P>
+      <P Name="num_cycles_unit">1</P>
+      <P Name="num_cycles_nominal_specify">off</P>
+      <P Name="num_cycles_nominal_value">1</P>
+      <P Name="num_cycles_nominal_unit">1</P>
+      <P Name="cell_temperature_specify">off</P>
+      <P Name="cell_temperature_priority">High</P>
+      <P Name="cell_temperature">293.15</P>
+      <P Name="cell_temperature_unit">K</P>
+      <P Name="cell_temperature_nominal_specify">off</P>
+      <P Name="cell_temperature_nominal_value">1</P>
+      <P Name="cell_temperature_nominal_unit">K</P>
+    </InstanceData>
+    <PortProperties>
+      <Port Type="lconn" Index="1">
+        <P Name="PortId">p</P>
+      </Port>
+      <Port Type="lconn" Index="2">
+        <P Name="PortId">soc</P>
+      </Port>
+      <Port Type="rconn" Index="1">
+        <P Name="PortId">n</P>
+      </Port>
+    </PortProperties>
+  </Block>
+  <Block BlockType="Reference" Name="Cell 4" SID="1525">
+    <PortCounts lconn="2" rconn="1"/>
+    <P Name="Position">[340, 980, 380, 1020]</P>
+    <P Name="ZOrder">12093</P>
+    <P Name="BlockRotation">90</P>
+    <P Name="NameLocation">left</P>
+    <P Name="LibraryVersion">26001000.1</P>
+    <P Name="SourceBlock">batteryecm_lib/Battery
+(Table-Based)</P>
+    <P Name="SourceType">Battery
+(Table-Based)</P>
+    <InstanceData>
+      <P Name="LogSimulationData">off</P>
+      <P Name="SimscapeInstrumentationLogging">off</P>
+      <P Name="SimscapeInstrumentationVariables" Ref="bdmxdata:SimscapeInstrumentationVariables_1525"/>
+      <P Name="SourceFile">batteryecm.table_battery</P>
+      <P Name="SscBlockScalableBuild">off</P>
+      <P Name="ComponentPath">batteryecm.table_battery</P>
+      <P Name="ComponentVariants">[&quot;batteryecm.table_battery&quot;]</P>
+      <P Name="ComponentVariantNames">[&quot;table_battery&quot;]</P>
+      <P Name="ClassName">table_battery</P>
+      <P Name="SchemaVersion">1</P>
+      <P Name="SOC_vec">SOC_vec</P>
+      <P Name="SOC_vec_unit">1</P>
+      <P Name="SOC_vec_conf">compiletime</P>
+      <P Name="T_dependence">simscape.enum.tablebattery.temperature_dependence.yes</P>
+      <P Name="T_dependence_unit">1</P>
+      <P Name="T_dependence_conf">compiletime</P>
+      <P Name="prm_dir">simscape.enum.tablebattery.prm_dir.noCurrentDirectionality</P>
+      <P Name="prm_dir_unit">1</P>
+      <P Name="prm_dir_conf">compiletime</P>
+      <P Name="T_vec">T_vec</P>
+      <P Name="T_vec_unit">K</P>
+      <P Name="T_vec_conf">compiletime</P>
+      <P Name="V0_mat">V0_mat</P>
+      <P Name="V0_mat_unit">V</P>
+      <P Name="V0_mat_conf">compiletime</P>
+      <P Name="V0_vec">[3.5057, 3.566, 3.6337, 3.7127, 3.9259, 4.0777, 4.1928]</P>
+      <P Name="V0_vec_unit">V</P>
+      <P Name="V0_vec_conf">compiletime</P>
+      <P Name="V_range">[0, inf]</P>
+      <P Name="V_range_unit">V</P>
+      <P Name="V_range_conf">compiletime</P>
+      <P Name="R0_mat">R0_mat</P>
+      <P Name="R0_mat_unit">Ohm</P>
+      <P Name="R0_mat_conf">compiletime</P>
+      <P Name="R0_vec">[.0085, .0085, .0087, .0082, .0083, .0085, .0085]</P>
+      <P Name="R0_vec_unit">Ohm</P>
+      <P Name="R0_vec_conf">compiletime</P>
+      <P Name="R0_dis_mat">[.0117, .0085, .009; .011, .0085, .009; .0114, .0087, .0092; .0107, .0082, .0088; .0107, .0083, .0091; .0113, .0085, .0089; .0116, .0085, .0089]</P>
+      <P Name="R0_dis_mat_unit">Ohm</P>
+      <P Name="R0_dis_mat_conf">compiletime</P>
+      <P Name="R0_dis_vec">[.0085, .0085, .0087, .0082, .0083, .0085, .0085]</P>
+      <P Name="R0_dis_vec_unit">Ohm</P>
+      <P Name="R0_dis_vec_conf">compiletime</P>
+      <P Name="R0_ch_mat">[.0117, .0085, .009; .011, .0085, .009; .0114, .0087, .0092; .0107, .0082, .0088; .0107, .0083, .0091; .0113, .0085, .0089; .0116, .0085, .0089]</P>
+      <P Name="R0_ch_mat_unit">Ohm</P>
+      <P Name="R0_ch_mat_conf">compiletime</P>
+      <P Name="R0_ch_vec">[.0085, .0085, .0087, .0082, .0083, .0085, .0085]</P>
+      <P Name="R0_ch_vec_unit">Ohm</P>
+      <P Name="R0_ch_vec_conf">compiletime</P>
+      <P Name="AH">AH</P>
+      <P Name="AH_unit">A*hr</P>
+      <P Name="AH_conf">compiletime</P>
+      <P Name="prm_leak">simscape.enum.tablebattery.prm_leak.disabled</P>
+      <P Name="prm_leak_unit">1</P>
+      <P Name="prm_leak_conf">compiletime</P>
+      <P Name="Rleak_vec">[8000, 7000, 6000]</P>
+      <P Name="Rleak_vec_unit">Ohm</P>
+      <P Name="Rleak_vec_conf">compiletime</P>
+      <P Name="Rleak">7e3</P>
+      <P Name="Rleak_unit">Ohm</P>
+      <P Name="Rleak_conf">compiletime</P>
+      <P Name="extrapolation_option">simscape.enum.extrapolation.nearest</P>
+      <P Name="extrapolation_option_unit">1</P>
+      <P Name="extrapolation_option_conf">compiletime</P>
+      <P Name="SOC_port">simscape.enum.tablebattery.enable.yes</P>
+      <P Name="SOC_port_unit">1</P>
+      <P Name="SOC_port_conf">compiletime</P>
+      <P Name="prm_dyn">simscape.enum.tablebattery.prm_dyn.rc1</P>
+      <P Name="prm_dyn_unit">1</P>
+      <P Name="prm_dyn_conf">compiletime</P>
+      <P Name="R1_mat">R1_mat</P>
+      <P Name="R1_mat_unit">Ohm</P>
+      <P Name="R1_mat_conf">compiletime</P>
+      <P Name="R1_vec">[.0029, .0024, .0026, .0016, .0023, .0018, .0017]</P>
+      <P Name="R1_vec_unit">Ohm</P>
+      <P Name="R1_vec_conf">compiletime</P>
+      <P Name="tau1_mat">tau1_mat</P>
+      <P Name="tau1_mat_unit">s</P>
+      <P Name="tau1_mat_conf">compiletime</P>
+      <P Name="tau1_vec">[36, 45, 105, 29, 77, 33, 39]</P>
+      <P Name="tau1_vec_unit">s</P>
+      <P Name="tau1_vec_conf">compiletime</P>
+      <P Name="R2_mat">[.0109, .0029, .0013; .0069, .0024, .0012; .0047, .0026, .0013; .0034, .0016, .001; .0033, .0023, .0014; .0033, .0018, .0011; .0028, .0017, .0011]</P>
+      <P Name="R2_mat_unit">Ohm</P>
+      <P Name="R2_mat_conf">compiletime</P>
+      <P Name="R2_vec">[.0029, .0024, .0026, .0016, .0023, .0018, .0017]</P>
+      <P Name="R2_vec_unit">Ohm</P>
+      <P Name="R2_vec_conf">compiletime</P>
+      <P Name="tau2_mat">[20, 36, 39; 31, 45, 39; 109, 105, 61; 36, 29, 26; 59, 77, 67; 40, 33, 29; 25, 39, 33]</P>
+      <P Name="tau2_mat_unit">s</P>
+      <P Name="tau2_mat_conf">compiletime</P>
+      <P Name="tau2_vec">[36, 45, 105, 29, 77, 33, 39]</P>
+      <P Name="tau2_vec_unit">s</P>
+      <P Name="tau2_vec_conf">compiletime</P>
+      <P Name="R3_mat">[.0109, .0029, .0013; .0069, .0024, .0012; .0047, .0026, .0013; .0034, .0016, .001; .0033, .0023, .0014; .0033, .0018, .0011; .0028, .0017, .0011]</P>
+      <P Name="R3_mat_unit">Ohm</P>
+      <P Name="R3_mat_conf">compiletime</P>
+      <P Name="R3_vec">[.0029, .0024, .0026, .0016, .0023, .0018, .0017]</P>
+      <P Name="R3_vec_unit">Ohm</P>
+      <P Name="R3_vec_conf">compiletime</P>
+      <P Name="tau3_mat">[20, 36, 39; 31, 45, 39; 109, 105, 61; 36, 29, 26; 59, 77, 67; 40, 33, 29; 25, 39, 33]</P>
+      <P Name="tau3_mat_unit">s</P>
+      <P Name="tau3_mat_conf">compiletime</P>
+      <P Name="tau3_vec">[36, 45, 105, 29, 77, 33, 39]</P>
+      <P Name="tau3_vec_unit">s</P>
+      <P Name="tau3_vec_conf">compiletime</P>
+      <P Name="R4_mat">[.0109, .0029, .0013; .0069, .0024, .0012; .0047, .0026, .0013; .0034, .0016, .001; .0033, .0023, .0014; .0033, .0018, .0011; .0028, .0017, .0011]</P>
+      <P Name="R4_mat_unit">Ohm</P>
+      <P Name="R4_mat_conf">compiletime</P>
+      <P Name="R4_vec">[.0029, .0024, .0026, .0016, .0023, .0018, .0017]</P>
+      <P Name="R4_vec_unit">Ohm</P>
+      <P Name="R4_vec_conf">compiletime</P>
+      <P Name="tau4_mat">[20, 36, 39; 31, 45, 39; 109, 105, 61; 36, 29, 26; 59, 77, 67; 40, 33, 29; 25, 39, 33]</P>
+      <P Name="tau4_mat_unit">s</P>
+      <P Name="tau4_mat_conf">compiletime</P>
+      <P Name="tau4_vec">[36, 45, 105, 29, 77, 33, 39]</P>
+      <P Name="tau4_vec_unit">s</P>
+      <P Name="tau4_vec_conf">compiletime</P>
+      <P Name="R5_mat">[.0109, .0029, .0013; .0069, .0024, .0012; .0047, .0026, .0013; .0034, .0016, .001; .0033, .0023, .0014; .0033, .0018, .0011; .0028, .0017, .0011]</P>
+      <P Name="R5_mat_unit">Ohm</P>
+      <P Name="R5_mat_conf">compiletime</P>
+      <P Name="R5_vec">[.0029, .0024, .0026, .0016, .0023, .0018, .0017]</P>
+      <P Name="R5_vec_unit">Ohm</P>
+      <P Name="R5_vec_conf">compiletime</P>
+      <P Name="tau5_mat">[20, 36, 39; 31, 45, 39; 109, 105, 61; 36, 29, 26; 59, 77, 67; 40, 33, 29; 25, 39, 33]</P>
+      <P Name="tau5_mat_unit">s</P>
+      <P Name="tau5_mat_conf">compiletime</P>
+      <P Name="tau5_vec">[36, 45, 105, 29, 77, 33, 39]</P>
+      <P Name="tau5_vec_unit">s</P>
+      <P Name="tau5_vec_conf">compiletime</P>
+      <P Name="prm_fade">simscape.enum.tablebattery.prm_fade.disabled</P>
+      <P Name="prm_fade_unit">1</P>
+      <P Name="prm_fade_conf">compiletime</P>
+      <P Name="N0">10</P>
+      <P Name="N0_unit">1</P>
+      <P Name="N0_conf">compiletime</P>
+      <P Name="dV0">0</P>
+      <P Name="dV0_unit">1</P>
+      <P Name="dV0_conf">compiletime</P>
+      <P Name="dR0">500</P>
+      <P Name="dR0_unit">1</P>
+      <P Name="dR0_conf">compiletime</P>
+      <P Name="dAH">0</P>
+      <P Name="dAH_unit">1</P>
+      <P Name="dAH_conf">compiletime</P>
+      <P Name="dRleak">0</P>
+      <P Name="dRleak_unit">1</P>
+      <P Name="dRleak_conf">compiletime</P>
+      <P Name="dR1">0</P>
+      <P Name="dR1_unit">1</P>
+      <P Name="dR1_conf">compiletime</P>
+      <P Name="dR2">0</P>
+      <P Name="dR2_unit">1</P>
+      <P Name="dR2_conf">compiletime</P>
+      <P Name="dR3">0</P>
+      <P Name="dR3_unit">1</P>
+      <P Name="dR3_conf">compiletime</P>
+      <P Name="dR4">0</P>
+      <P Name="dR4_unit">1</P>
+      <P Name="dR4_conf">compiletime</P>
+      <P Name="dR5">0</P>
+      <P Name="dR5_unit">1</P>
+      <P Name="dR5_conf">compiletime</P>
+      <P Name="N0vec">[100, 200, 300]</P>
+      <P Name="N0vec_unit">1</P>
+      <P Name="N0vec_conf">compiletime</P>
+      <P Name="Tfadevec">[298.15, 323.15]</P>
+      <P Name="Tfadevec_unit">K</P>
+      <P Name="Tfadevec_conf">compiletime</P>
+      <P Name="dV0vec">[0, 0, 0]</P>
+      <P Name="dV0vec_unit">1</P>
+      <P Name="dV0vec_conf">compiletime</P>
+      <P Name="dR0vec">[0, 0, 0]</P>
+      <P Name="dR0vec_unit">1</P>
+      <P Name="dR0vec_conf">compiletime</P>
+      <P Name="dAHvec">[0, 0, 0]</P>
+      <P Name="dAHvec_unit">1</P>
+      <P Name="dAHvec_conf">compiletime</P>
+      <P Name="dRleakvec">[0, 0, 0]</P>
+      <P Name="dRleakvec_unit">1</P>
+      <P Name="dRleakvec_conf">compiletime</P>
+      <P Name="dR1vec">[0, 0, 0]</P>
+      <P Name="dR1vec_unit">1</P>
+      <P Name="dR1vec_conf">compiletime</P>
+      <P Name="dR2vec">[0, 0, 0]</P>
+      <P Name="dR2vec_unit">1</P>
+      <P Name="dR2vec_conf">compiletime</P>
+      <P Name="dR3vec">[0, 0, 0]</P>
+      <P Name="dR3vec_unit">1</P>
+      <P Name="dR3vec_conf">compiletime</P>
+      <P Name="dR4vec">[0, 0, 0]</P>
+      <P Name="dR4vec_unit">1</P>
+      <P Name="dR4vec_conf">compiletime</P>
+      <P Name="dR5vec">[0, 0, 0]</P>
+      <P Name="dR5vec_unit">1</P>
+      <P Name="dR5vec_conf">compiletime</P>
+      <P Name="dV0mat">[0, 0; 0, 0; 0, 0]</P>
+      <P Name="dV0mat_unit">1</P>
+      <P Name="dV0mat_conf">compiletime</P>
+      <P Name="dR0mat">[0, 0; 0, 0; 0, 0]</P>
+      <P Name="dR0mat_unit">1</P>
+      <P Name="dR0mat_conf">compiletime</P>
+      <P Name="dAHmat">[0, 0; 0, 0; 0, 0]</P>
+      <P Name="dAHmat_unit">1</P>
+      <P Name="dAHmat_conf">compiletime</P>
+      <P Name="dRleakmat">[0, 0; 0, 0; 0, 0]</P>
+      <P Name="dRleakmat_unit">1</P>
+      <P Name="dRleakmat_conf">compiletime</P>
+      <P Name="dR1mat">[0, 0; 0, 0; 0, 0]</P>
+      <P Name="dR1mat_unit">1</P>
+      <P Name="dR1mat_conf">compiletime</P>
+      <P Name="dR2mat">[0, 0; 0, 0; 0, 0]</P>
+      <P Name="dR2mat_unit">1</P>
+      <P Name="dR2mat_conf">compiletime</P>
+      <P Name="dR3mat">[0, 0; 0, 0; 0, 0]</P>
+      <P Name="dR3mat_unit">1</P>
+      <P Name="dR3mat_conf">compiletime</P>
+      <P Name="dR4mat">[0, 0; 0, 0; 0, 0]</P>
+      <P Name="dR4mat_unit">1</P>
+      <P Name="dR4mat_conf">compiletime</P>
+      <P Name="dR5mat">[0, 0; 0, 0; 0, 0]</P>
+      <P Name="dR5mat_unit">1</P>
+      <P Name="dR5mat_conf">compiletime</P>
+      <P Name="prm_age_modeling">simscape.enum.tablebattery.prm_age_modeling.equation</P>
+      <P Name="prm_age_modeling_unit">1</P>
+      <P Name="prm_age_modeling_conf">compiletime</P>
+      <P Name="storage_dt_age_vec">[0]</P>
+      <P Name="storage_dt_age_vec_unit">d</P>
+      <P Name="storage_dt_age_vec_conf">compiletime</P>
+      <P Name="storage_T_age_vec">[273]</P>
+      <P Name="storage_T_age_vec_unit">K</P>
+      <P Name="storage_T_age_vec_conf">compiletime</P>
+      <P Name="prm_age_OCV">simscape.enum.tablebattery.prm_age_OCV.OCV</P>
+      <P Name="prm_age_OCV_unit">1</P>
+      <P Name="prm_age_OCV_conf">compiletime</P>
+      <P Name="OCV_age">0.9</P>
+      <P Name="OCV_age_unit">1</P>
+      <P Name="OCV_age_conf">compiletime</P>
+      <P Name="SOC_age">0.6</P>
+      <P Name="SOC_age_unit">1</P>
+      <P Name="SOC_age_conf">compiletime</P>
+      <P Name="prm_age_resistance">simscape.enum.tablebattery.prm_age.disabled</P>
+      <P Name="prm_age_resistance_unit">1</P>
+      <P Name="prm_age_resistance_conf">compiletime</P>
+      <P Name="OCV_scaling_age_resistance">2.2134e6</P>
+      <P Name="OCV_scaling_age_resistance_unit">1</P>
+      <P Name="OCV_scaling_age_resistance_conf">compiletime</P>
+      <P Name="OCV_offset_age_resistance">1.632e6</P>
+      <P Name="OCV_offset_age_resistance_unit">1</P>
+      <P Name="OCV_offset_age_resistance_conf">compiletime</P>
+      <P Name="temp_exp_age_resistance">0.515833569</P>
+      <P Name="temp_exp_age_resistance_unit">V</P>
+      <P Name="temp_exp_age_resistance_conf">compiletime</P>
+      <P Name="t_exp_age_resistance">0.75</P>
+      <P Name="t_exp_age_resistance_unit">1</P>
+      <P Name="t_exp_age_resistance_conf">compiletime</P>
+      <P Name="T_age_vec_resistance">[273.15, 298.15, 323.15]</P>
+      <P Name="T_age_vec_resistance_unit">K</P>
+      <P Name="T_age_vec_resistance_conf">compiletime</P>
+      <P Name="dt_age_vec_resistance">[90, 180, 270, 360]</P>
+      <P Name="dt_age_vec_resistance_unit">d</P>
+      <P Name="dt_age_vec_resistance_conf">compiletime</P>
+      <P Name="dR0_age_vec">[0, 0, 0]</P>
+      <P Name="dR0_age_vec_unit">1</P>
+      <P Name="dR0_age_vec_conf">compiletime</P>
+      <P Name="t_meas_dR0_age">100</P>
+      <P Name="t_meas_dR0_age_unit">d</P>
+      <P Name="t_meas_dR0_age_conf">compiletime</P>
+      <P Name="dR0_age_mat">[0, 0, 0; 0, 0, 0; 0, 0, 0; 0, 0, 0]</P>
+      <P Name="dR0_age_mat_unit">1</P>
+      <P Name="dR0_age_mat_conf">compiletime</P>
+      <P Name="prm_age_capacity">simscape.enum.tablebattery.prm_age.disabled</P>
+      <P Name="prm_age_capacity_unit">1</P>
+      <P Name="prm_age_capacity_conf">compiletime</P>
+      <P Name="OCV_scaling_age_capacity">1.5097e07</P>
+      <P Name="OCV_scaling_age_capacity_unit">1</P>
+      <P Name="OCV_scaling_age_capacity_conf">compiletime</P>
+      <P Name="OCV_offset_age_capacity">8.3625e06</P>
+      <P Name="OCV_offset_age_capacity_unit">1</P>
+      <P Name="OCV_offset_age_capacity_conf">compiletime</P>
+      <P Name="temp_exp_age_capacity">0.6011</P>
+      <P Name="temp_exp_age_capacity_unit">V</P>
+      <P Name="temp_exp_age_capacity_conf">compiletime</P>
+      <P Name="t_exp_age_capacity">0.75</P>
+      <P Name="t_exp_age_capacity_unit">1</P>
+      <P Name="t_exp_age_capacity_conf">compiletime</P>
+      <P Name="T_age_vec_capacity">[273.15, 298.15, 323.15]</P>
+      <P Name="T_age_vec_capacity_unit">K</P>
+      <P Name="T_age_vec_capacity_conf">compiletime</P>
+      <P Name="dt_age_vec_capacity">[90, 180, 270, 360]</P>
+      <P Name="dt_age_vec_capacity_unit">d</P>
+      <P Name="dt_age_vec_capacity_conf">compiletime</P>
+      <P Name="dAH_age_vec">[0, 0, 0]</P>
+      <P Name="dAH_age_vec_unit">1</P>
+      <P Name="dAH_age_vec_conf">compiletime</P>
+      <P Name="t_meas_dAH_age">100</P>
+      <P Name="t_meas_dAH_age_unit">d</P>
+      <P Name="t_meas_dAH_age_conf">compiletime</P>
+      <P Name="dAH_age_mat">[0, 0, 0; 0, 0, 0; 0, 0, 0; 0, 0, 0]</P>
+      <P Name="dAH_age_mat_unit">1</P>
+      <P Name="dAH_age_mat_conf">compiletime</P>
+      <P Name="thermal_port">simscape.enum.thermaleffects.omit</P>
+      <P Name="thermal_port_unit">1</P>
+      <P Name="thermal_port_conf">compiletime</P>
+      <P Name="temperature">298.15</P>
+      <P Name="temperature_unit">K</P>
+      <P Name="temperature_conf">compiletime</P>
+      <P Name="thermal_mass">100</P>
+      <P Name="thermal_mass_unit">J/K</P>
+      <P Name="thermal_mass_conf">compiletime</P>
+      <P Name="i_specify">off</P>
+      <P Name="i_priority">None</P>
+      <P Name="i">0</P>
+      <P Name="i_unit">A</P>
+      <P Name="i_nominal_specify">off</P>
+      <P Name="i_nominal_value">1</P>
+      <P Name="i_nominal_unit">A</P>
+      <P Name="v_specify">off</P>
+      <P Name="v_priority">None</P>
+      <P Name="v">0</P>
+      <P Name="v_unit">V</P>
+      <P Name="v_nominal_specify">off</P>
+      <P Name="v_nominal_value">1</P>
+      <P Name="v_nominal_unit">V</P>
+      <P Name="stateOfCharge_specify">on</P>
+      <P Name="stateOfCharge_priority">High</P>
+      <P Name="stateOfCharge">initialSOC2</P>
+      <P Name="stateOfCharge_unit">1</P>
+      <P Name="stateOfCharge_nominal_specify">off</P>
+      <P Name="stateOfCharge_nominal_value">1</P>
+      <P Name="stateOfCharge_nominal_unit">1</P>
+      <P Name="num_cycles_specify">off</P>
+      <P Name="num_cycles_priority">High</P>
+      <P Name="num_cycles">0</P>
+      <P Name="num_cycles_unit">1</P>
+      <P Name="num_cycles_nominal_specify">off</P>
+      <P Name="num_cycles_nominal_value">1</P>
+      <P Name="num_cycles_nominal_unit">1</P>
+      <P Name="cell_temperature_specify">off</P>
+      <P Name="cell_temperature_priority">High</P>
+      <P Name="cell_temperature">293.15</P>
+      <P Name="cell_temperature_unit">K</P>
+      <P Name="cell_temperature_nominal_specify">off</P>
+      <P Name="cell_temperature_nominal_value">1</P>
+      <P Name="cell_temperature_nominal_unit">K</P>
+    </InstanceData>
+    <PortProperties>
+      <Port Type="lconn" Index="1">
+        <P Name="PortId">p</P>
+      </Port>
+      <Port Type="lconn" Index="2">
+        <P Name="PortId">soc</P>
+      </Port>
+      <Port Type="rconn" Index="1">
+        <P Name="PortId">n</P>
+      </Port>
+    </PortProperties>
+  </Block>
+  <Block BlockType="Constant" Name="Constant" SID="1438">
+    <P Name="Position">[1285, 170, 1315, 200]</P>
+    <P Name="ZOrder">12017</P>
+    <P Name="BlockMirror">on</P>
+    <P Name="NameLocation">top</P>
+    <P Name="Value">4</P>
+  </Block>
+  <Block BlockType="Reference" Name="Controlled Current&#xA;Source" SID="1440">
+    <PortCounts lconn="1" rconn="2"/>
+    <P Name="Position">[870, 135, 910, 175]</P>
+    <P Name="ZOrder">12008</P>
+    <P Name="BlockRotation">90</P>
+    <P Name="NameLocation">right</P>
+    <P Name="ShowName">off</P>
+    <P Name="HideAutomaticName">off</P>
+    <P Name="LibraryVersion">26001000.2</P>
+    <P Name="SourceBlock">fl_lib/Electrical/Electrical Sources/Controlled Current
+Source</P>
+    <P Name="SourceType">Controlled Current
+Source</P>
+    <InstanceData>
+      <P Name="LogSimulationData">off</P>
+      <P Name="SimscapeInstrumentationLogging">off</P>
+      <P Name="SimscapeInstrumentationVariables" Ref="bdmxdata:SimscapeInstrumentationVariables_1440"/>
+      <P Name="SourceFile">foundation.electrical.sources.controlled_current</P>
+      <P Name="SscBlockScalableBuild">off</P>
+      <P Name="ComponentPath">foundation.electrical.sources.controlled_current</P>
+      <P Name="ComponentVariants">[&quot;foundation.electrical.sources.controlled_current&quot;]</P>
+      <P Name="ComponentVariantNames">[&quot;controlled_current&quot;]</P>
+      <P Name="ClassName">controlled_current</P>
+      <P Name="SchemaVersion">1</P>
+    </InstanceData>
+    <PortProperties>
+      <Port Type="lconn" Index="1">
+        <P Name="PortId">head</P>
+      </Port>
+      <Port Type="rconn" Index="1">
+        <P Name="PortId">iT</P>
+      </Port>
+      <Port Type="rconn" Index="2">
+        <P Name="PortId">tail</P>
+      </Port>
+    </PortProperties>
+  </Block>
+  <Block BlockType="Reference" Name="Electrical Reference" SID="1568">
+    <PortCounts lconn="1"/>
+    <P Name="Position">[380, 1120, 390, 1130]</P>
+    <P Name="ZOrder">12136</P>
+    <P Name="BlockRotation">270</P>
+    <P Name="BlockMirror">on</P>
+    <P Name="BackgroundColor">automatic</P>
+    <P Name="NameLocation">right</P>
+    <P Name="LibraryVersion">26001000.2</P>
+    <P Name="SourceBlock">fl_lib/Electrical/Electrical Elements/Electrical Reference</P>
+    <P Name="SourceType">Electrical Reference</P>
+    <InstanceData>
+      <P Name="LogSimulationData">off</P>
+      <P Name="SimscapeInstrumentationLogging">off</P>
+      <P Name="SimscapeInstrumentationVariables" Ref="bdmxdata:SimscapeInstrumentationVariables_1568"/>
+      <P Name="SourceFile">foundation.electrical.elements.reference</P>
+      <P Name="SscBlockScalableBuild">off</P>
+      <P Name="ComponentPath">foundation.electrical.elements.reference</P>
+      <P Name="ComponentVariants">[&quot;foundation.electrical.elements.reference&quot;]</P>
+      <P Name="ComponentVariantNames">[&quot;reference&quot;]</P>
+      <P Name="ClassName">reference</P>
+      <P Name="SchemaVersion">1</P>
+    </InstanceData>
+    <PortProperties>
+      <Port Type="lconn" Index="1">
+        <P Name="PortId">V</P>
+      </Port>
+    </PortProperties>
+  </Block>
+  <Block BlockType="Gain" Name="Gain" SID="1447">
+    <P Name="Position">[1215, 220, 1245, 250]</P>
+    <P Name="ZOrder">12018</P>
+    <P Name="BlockMirror">on</P>
+    <P Name="NameLocation">top</P>
+    <P Name="Gain">-1</P>
+  </Block>
+  <Block BlockType="MinMax" Name="MinMax" SID="1449">
+    <PortCounts in="1" out="1"/>
+    <P Name="Position">[1169, 285, 1201, 315]</P>
+    <P Name="ZOrder">12020</P>
+    <P Name="BlockRotation">270</P>
+    <P Name="NameLocation">right</P>
+    <P Name="Function">max</P>
+  </Block>
+  <Block BlockType="MinMax" Name="MinMax1" SID="1508">
+    <PortCounts in="1" out="1"/>
+    <P Name="Position">[1115, 44, 1145, 76]</P>
+    <P Name="ZOrder">12076</P>
+    <P Name="Function">max</P>
+  </Block>
+  <Block BlockType="Mux" Name="Mux" SID="1450">
+    <PortCounts in="4" out="1"/>
+    <P Name="Position">[650, 1118, 655, 1177]</P>
+    <P Name="ZOrder">12027</P>
+    <P Name="DisplayOption">bar</P>
+  </Block>
+  <Block BlockType="Mux" Name="Mux1" SID="1507">
+    <PortCounts in="4" out="1"/>
+    <P Name="Position">[945, 23, 950, 97]</P>
+    <P Name="ZOrder">12075</P>
+    <P Name="DisplayOption">bar</P>
+  </Block>
+  <Block BlockType="Reference" Name="PS-Simulink&#xA;Converter" SID="1452">
+    <PortCounts out="1" lconn="1"/>
+    <P Name="Position">[430, 32, 445, 48]</P>
+    <P Name="ZOrder">12004</P>
+    <P Name="BackgroundColor">automatic</P>
+    <P Name="LibraryVersion">11.0</P>
+    <P Name="SourceBlock">nesl_utility/PS-Simulink
+Converter</P>
+    <P Name="SourceType">PS-Simulink
+Converter</P>
+    <InstanceData>
+      <P Name="RTWMemSecFuncInitTerm">Inherit from model</P>
+      <P Name="RTWMemSecFuncExecute">Inherit from model</P>
+      <P Name="RTWMemSecDataConstants">Inherit from model</P>
+      <P Name="RTWMemSecDataInternal">Inherit from model</P>
+      <P Name="RTWMemSecDataParameters">Inherit from model</P>
+      <P Name="ContentPreviewEnabled">on</P>
+      <P Name="PhysicalDomain">network_engine_domain</P>
+      <P Name="SubClassName">ps_output</P>
+      <P Name="LeftPortType">input</P>
+      <P Name="RightPortType">output</P>
+      <P Name="PseudoPeriodic">off</P>
+      <P Name="Frequencies">[]</P>
+      <P Name="VectorFormat">inherit</P>
+      <P Name="Unit">inherit</P>
+      <P Name="AffineConversion">off</P>
+    </InstanceData>
+    <PortProperties>
+      <Port Type="out" Index="1">
+        <P Name="Name">SOC Cell 1</P>
+        <P Name="DataLogging">on</P>
+        <P Name="DataLoggingNameMode">Custom</P>
+        <P Name="DataLoggingName">soc1</P>
+      </Port>
+    </PortProperties>
+  </Block>
+  <Block BlockType="Reference" Name="PS-Simulink&#xA;Converter1" SID="1453">
+    <PortCounts out="1" lconn="1"/>
+    <P Name="Position">[452, 435, 468, 450]</P>
+    <P Name="ZOrder">12024</P>
+    <P Name="BlockRotation">270</P>
+    <P Name="BlockMirror">on</P>
+    <P Name="BackgroundColor">automatic</P>
+    <P Name="NameLocation">left</P>
+    <P Name="LibraryVersion">11.0</P>
+    <P Name="SourceBlock">nesl_utility/PS-Simulink
+Converter</P>
+    <P Name="SourceType">PS-Simulink
+Converter</P>
+    <InstanceData>
+      <P Name="RTWMemSecFuncInitTerm">Inherit from model</P>
+      <P Name="RTWMemSecFuncExecute">Inherit from model</P>
+      <P Name="RTWMemSecDataConstants">Inherit from model</P>
+      <P Name="RTWMemSecDataInternal">Inherit from model</P>
+      <P Name="RTWMemSecDataParameters">Inherit from model</P>
+      <P Name="ContentPreviewEnabled">on</P>
+      <P Name="PhysicalDomain">network_engine_domain</P>
+      <P Name="SubClassName">ps_output</P>
+      <P Name="LeftPortType">input</P>
+      <P Name="RightPortType">output</P>
+      <P Name="PseudoPeriodic">off</P>
+      <P Name="Frequencies">[]</P>
+      <P Name="VectorFormat">inherit</P>
+      <P Name="Unit">inherit</P>
+      <P Name="AffineConversion">off</P>
+    </InstanceData>
+  </Block>
+  <Block BlockType="Reference" Name="PS-Simulink&#xA;Converter2" SID="1454">
+    <PortCounts out="1" lconn="1"/>
+    <P Name="Position">[467, 185, 483, 200]</P>
+    <P Name="ZOrder">12010</P>
+    <P Name="BlockRotation">270</P>
+    <P Name="BlockMirror">on</P>
+    <P Name="BackgroundColor">automatic</P>
+    <P Name="NameLocation">left</P>
+    <P Name="LibraryVersion">11.0</P>
+    <P Name="SourceBlock">nesl_utility/PS-Simulink
+Converter</P>
+    <P Name="SourceType">PS-Simulink
+Converter</P>
+    <InstanceData>
+      <P Name="RTWMemSecFuncInitTerm">Inherit from model</P>
+      <P Name="RTWMemSecFuncExecute">Inherit from model</P>
+      <P Name="RTWMemSecDataConstants">Inherit from model</P>
+      <P Name="RTWMemSecDataInternal">Inherit from model</P>
+      <P Name="RTWMemSecDataParameters">Inherit from model</P>
+      <P Name="ContentPreviewEnabled">on</P>
+      <P Name="PhysicalDomain">network_engine_domain</P>
+      <P Name="SubClassName">ps_output</P>
+      <P Name="LeftPortType">input</P>
+      <P Name="RightPortType">output</P>
+      <P Name="PseudoPeriodic">off</P>
+      <P Name="Frequencies">[]</P>
+      <P Name="VectorFormat">inherit</P>
+      <P Name="Unit">inherit</P>
+      <P Name="AffineConversion">off</P>
+    </InstanceData>
+  </Block>
+  <Block BlockType="Reference" Name="PS-Simulink&#xA;Converter3" SID="1455">
+    <PortCounts out="1" lconn="1"/>
+    <P Name="Position">[430, 67, 445, 83]</P>
+    <P Name="ZOrder">12025</P>
+    <P Name="BackgroundColor">automatic</P>
+    <P Name="LibraryVersion">11.0</P>
+    <P Name="SourceBlock">nesl_utility/PS-Simulink
+Converter</P>
+    <P Name="SourceType">PS-Simulink
+Converter</P>
+    <InstanceData>
+      <P Name="RTWMemSecFuncInitTerm">Inherit from model</P>
+      <P Name="RTWMemSecFuncExecute">Inherit from model</P>
+      <P Name="RTWMemSecDataConstants">Inherit from model</P>
+      <P Name="RTWMemSecDataInternal">Inherit from model</P>
+      <P Name="RTWMemSecDataParameters">Inherit from model</P>
+      <P Name="ContentPreviewEnabled">on</P>
+      <P Name="PhysicalDomain">network_engine_domain</P>
+      <P Name="SubClassName">ps_output</P>
+      <P Name="LeftPortType">input</P>
+      <P Name="RightPortType">output</P>
+      <P Name="PseudoPeriodic">off</P>
+      <P Name="Frequencies">[]</P>
+      <P Name="VectorFormat">inherit</P>
+      <P Name="Unit">inherit</P>
+      <P Name="AffineConversion">off</P>
+    </InstanceData>
+    <PortProperties>
+      <Port Type="out" Index="1">
+        <P Name="Name">SOC Cell 2</P>
+        <P Name="DataLogging">on</P>
+        <P Name="DataLoggingNameMode">Custom</P>
+        <P Name="DataLoggingName">soc2</P>
+      </Port>
+    </PortProperties>
+  </Block>
+  <Block BlockType="Reference" Name="PS-Simulink&#xA;Converter4" SID="1528">
+    <PortCounts out="1" lconn="1"/>
+    <P Name="Position">[430, -3, 445, 13]</P>
+    <P Name="ZOrder">12096</P>
+    <P Name="BackgroundColor">automatic</P>
+    <P Name="LibraryVersion">11.0</P>
+    <P Name="SourceBlock">nesl_utility/PS-Simulink
+Converter</P>
+    <P Name="SourceType">PS-Simulink
+Converter</P>
+    <InstanceData>
+      <P Name="RTWMemSecFuncInitTerm">Inherit from model</P>
+      <P Name="RTWMemSecFuncExecute">Inherit from model</P>
+      <P Name="RTWMemSecDataConstants">Inherit from model</P>
+      <P Name="RTWMemSecDataInternal">Inherit from model</P>
+      <P Name="RTWMemSecDataParameters">Inherit from model</P>
+      <P Name="ContentPreviewEnabled">on</P>
+      <P Name="PhysicalDomain">network_engine_domain</P>
+      <P Name="SubClassName">ps_output</P>
+      <P Name="LeftPortType">input</P>
+      <P Name="RightPortType">output</P>
+      <P Name="PseudoPeriodic">off</P>
+      <P Name="Frequencies">[]</P>
+      <P Name="VectorFormat">inherit</P>
+      <P Name="Unit">inherit</P>
+      <P Name="AffineConversion">off</P>
+    </InstanceData>
+    <PortProperties>
+      <Port Type="out" Index="1">
+        <P Name="Name">SOC Cell 3</P>
+        <P Name="DataLogging">on</P>
+        <P Name="DataLoggingNameMode">Custom</P>
+        <P Name="DataLoggingName">soc2</P>
+      </Port>
+    </PortProperties>
+  </Block>
+  <Block BlockType="Reference" Name="PS-Simulink&#xA;Converter5" SID="1529">
+    <PortCounts out="1" lconn="1"/>
+    <P Name="Position">[430, -38, 445, -22]</P>
+    <P Name="ZOrder">12097</P>
+    <P Name="BackgroundColor">automatic</P>
+    <P Name="LibraryVersion">11.0</P>
+    <P Name="SourceBlock">nesl_utility/PS-Simulink
+Converter</P>
+    <P Name="SourceType">PS-Simulink
+Converter</P>
+    <InstanceData>
+      <P Name="RTWMemSecFuncInitTerm">Inherit from model</P>
+      <P Name="RTWMemSecFuncExecute">Inherit from model</P>
+      <P Name="RTWMemSecDataConstants">Inherit from model</P>
+      <P Name="RTWMemSecDataInternal">Inherit from model</P>
+      <P Name="RTWMemSecDataParameters">Inherit from model</P>
+      <P Name="ContentPreviewEnabled">on</P>
+      <P Name="PhysicalDomain">network_engine_domain</P>
+      <P Name="SubClassName">ps_output</P>
+      <P Name="LeftPortType">input</P>
+      <P Name="RightPortType">output</P>
+      <P Name="PseudoPeriodic">off</P>
+      <P Name="Frequencies">[]</P>
+      <P Name="VectorFormat">inherit</P>
+      <P Name="Unit">inherit</P>
+      <P Name="AffineConversion">off</P>
+    </InstanceData>
+    <PortProperties>
+      <Port Type="out" Index="1">
+        <P Name="Name">SOC Cell 4</P>
+        <P Name="DataLogging">on</P>
+        <P Name="DataLoggingNameMode">Custom</P>
+        <P Name="DataLoggingName">soc2</P>
+      </Port>
+    </PortProperties>
+  </Block>
+  <Block BlockType="Reference" Name="PS-Simulink&#xA;Converter6" SID="1530">
+    <PortCounts out="1" lconn="1"/>
+    <P Name="Position">[487, 705, 503, 720]</P>
+    <P Name="ZOrder">12098</P>
+    <P Name="BlockRotation">270</P>
+    <P Name="BlockMirror">on</P>
+    <P Name="NameLocation">left</P>
+    <P Name="LibraryVersion">11.0</P>
+    <P Name="SourceBlock">nesl_utility/PS-Simulink
+Converter</P>
+    <P Name="SourceType">PS-Simulink
+Converter</P>
+    <InstanceData>
+      <P Name="RTWMemSecFuncInitTerm">Inherit from model</P>
+      <P Name="RTWMemSecFuncExecute">Inherit from model</P>
+      <P Name="RTWMemSecDataConstants">Inherit from model</P>
+      <P Name="RTWMemSecDataInternal">Inherit from model</P>
+      <P Name="RTWMemSecDataParameters">Inherit from model</P>
+      <P Name="ContentPreviewEnabled">on</P>
+      <P Name="PhysicalDomain">network_engine_domain</P>
+      <P Name="SubClassName">ps_output</P>
+      <P Name="LeftPortType">input</P>
+      <P Name="RightPortType">output</P>
+      <P Name="PseudoPeriodic">off</P>
+      <P Name="Frequencies">[]</P>
+      <P Name="VectorFormat">inherit</P>
+      <P Name="Unit">inherit</P>
+      <P Name="AffineConversion">off</P>
+    </InstanceData>
+  </Block>
+  <Block BlockType="Reference" Name="PS-Simulink&#xA;Converter7" SID="1531">
+    <PortCounts out="1" lconn="1"/>
+    <P Name="Position">[467, 940, 483, 955]</P>
+    <P Name="ZOrder">12099</P>
+    <P Name="BlockRotation">270</P>
+    <P Name="BlockMirror">on</P>
+    <P Name="BackgroundColor">automatic</P>
+    <P Name="NameLocation">left</P>
+    <P Name="LibraryVersion">11.0</P>
+    <P Name="SourceBlock">nesl_utility/PS-Simulink
+Converter</P>
+    <P Name="SourceType">PS-Simulink
+Converter</P>
+    <InstanceData>
+      <P Name="RTWMemSecFuncInitTerm">Inherit from model</P>
+      <P Name="RTWMemSecFuncExecute">Inherit from model</P>
+      <P Name="RTWMemSecDataConstants">Inherit from model</P>
+      <P Name="RTWMemSecDataInternal">Inherit from model</P>
+      <P Name="RTWMemSecDataParameters">Inherit from model</P>
+      <P Name="ContentPreviewEnabled">on</P>
+      <P Name="PhysicalDomain">network_engine_domain</P>
+      <P Name="SubClassName">ps_output</P>
+      <P Name="LeftPortType">input</P>
+      <P Name="RightPortType">output</P>
+      <P Name="PseudoPeriodic">off</P>
+      <P Name="Frequencies">[]</P>
+      <P Name="VectorFormat">inherit</P>
+      <P Name="Unit">inherit</P>
+      <P Name="AffineConversion">off</P>
+    </InstanceData>
+  </Block>
+  <Block BlockType="DiscretePulseGenerator" Name="Pulse&#xA;DOWN" SID="1512">
+    <PortCounts out="1"/>
+    <P Name="Position">[795, 219, 825, 251]</P>
+    <P Name="ZOrder">12079</P>
+    <P Name="BlockMirror">on</P>
+    <P Name="PulseType">Time based</P>
+    <P Name="Period">Tper</P>
+    <P Name="PulseWidth">50</P>
+    <P Name="PhaseDelay">Tper/2</P>
+  </Block>
+  <Block BlockType="DiscretePulseGenerator" Name="Pulse&#xA;DOWN1" SID="1544">
+    <PortCounts out="1"/>
+    <P Name="Position">[825, 559, 855, 591]</P>
+    <P Name="ZOrder">12114</P>
+    <P Name="BlockMirror">on</P>
+    <P Name="PulseType">Time based</P>
+    <P Name="Period">Tper</P>
+    <P Name="PulseWidth">50</P>
+    <P Name="PhaseDelay">Tper/2</P>
+  </Block>
+  <Block BlockType="DiscretePulseGenerator" Name="Pulse&#xA;DOWN2" SID="1563">
+    <PortCounts out="1"/>
+    <P Name="Position">[775, 864, 805, 896]</P>
+    <P Name="ZOrder">12131</P>
+    <P Name="BlockMirror">on</P>
+    <P Name="PulseType">Time based</P>
+    <P Name="Period">Tper</P>
+    <P Name="PulseWidth">50</P>
+    <P Name="PhaseDelay">Tper/2</P>
+  </Block>
+  <Block BlockType="DiscretePulseGenerator" Name="Pulse&#xA;UP" SID="1511">
+    <PortCounts out="1"/>
+    <P Name="Position">[785, 144, 815, 176]</P>
+    <P Name="ZOrder">12078</P>
+    <P Name="BlockMirror">on</P>
+    <P Name="PulseType">Time based</P>
+    <P Name="Period">Tper</P>
+    <P Name="PulseWidth">50</P>
+  </Block>
+  <Block BlockType="DiscretePulseGenerator" Name="Pulse&#xA;UP1" SID="1545">
+    <PortCounts out="1"/>
+    <P Name="Position">[815, 484, 845, 516]</P>
+    <P Name="ZOrder">12113</P>
+    <P Name="BlockMirror">on</P>
+    <P Name="PulseType">Time based</P>
+    <P Name="Period">Tper</P>
+    <P Name="PulseWidth">50</P>
+  </Block>
+  <Block BlockType="DiscretePulseGenerator" Name="Pulse&#xA;UP2" SID="1562">
+    <PortCounts out="1"/>
+    <P Name="Position">[775, 779, 805, 811]</P>
+    <P Name="ZOrder">12130</P>
+    <P Name="BlockMirror">on</P>
+    <P Name="PulseType">Time based</P>
+    <P Name="Period">Tper</P>
+    <P Name="PulseWidth">50</P>
+  </Block>
+  <Block BlockType="RateTransition" Name="Rate Transition" SID="1514">
+    <P Name="Position">[1070, 309, 1110, 351]</P>
+    <P Name="ZOrder">12081</P>
+  </Block>
+  <Block BlockType="RateTransition" Name="Rate Transition1" SID="1515">
+    <P Name="Position">[960, 179, 1000, 221]</P>
+    <P Name="ZOrder">12082</P>
+    <P Name="BlockMirror">on</P>
+  </Block>
+  <Block BlockType="RateTransition" Name="Rate Transition2" SID="1516">
+    <P Name="Position">[1040, 39, 1080, 81]</P>
+    <P Name="ZOrder">12083</P>
+  </Block>
+  <Block BlockType="Relay" Name="Relay" SID="1456">
+    <P Name="Position">[1170, 105, 1200, 135]</P>
+    <P Name="ZOrder">12014</P>
+    <P Name="BlockRotation">270</P>
+    <P Name="BlockMirror">on</P>
+    <P Name="NameLocation">left</P>
+    <P Name="OnSwitchValue">0.9</P>
+    <P Name="OffSwitchValue">0.3</P>
+    <P Name="OnOutputValue">0</P>
+    <P Name="OffOutputValue">1</P>
+  </Block>
+  <Block BlockType="Reference" Name="S1" SID="1536">
+    <PortCounts lconn="1" rconn="2"/>
+    <P Name="Position">[540, 220, 575, 255]</P>
+    <P Name="ZOrder">12104</P>
+    <P Name="BlockRotation">90</P>
+    <P Name="NameLocation">left</P>
+    <P Name="LibraryVersion">26001000.2</P>
+    <P Name="SourceBlock">fl_lib/Electrical/Electrical Elements/Switch</P>
+    <P Name="SourceType">Switch</P>
+    <InstanceData>
+      <P Name="LogSimulationData">off</P>
+      <P Name="SimscapeInstrumentationLogging">off</P>
+      <P Name="SimscapeInstrumentationVariables" Ref="bdmxdata:SimscapeInstrumentationVariables_1536"/>
+      <P Name="SourceFile">foundation.electrical.elements.controlled_switch</P>
+      <P Name="SscBlockScalableBuild">off</P>
+      <P Name="ComponentPath">foundation.electrical.elements.controlled_switch</P>
+      <P Name="ComponentVariants">[&quot;foundation.electrical.elements.controlled_switch&quot;]</P>
+      <P Name="ComponentVariantNames">[&quot;controlled_switch&quot;]</P>
+      <P Name="ClassName">controlled_switch</P>
+      <P Name="SchemaVersion">1</P>
+      <P Name="R_closed">0.00734</P>
+      <P Name="R_closed_unit">Ohm</P>
+      <P Name="R_closed_conf">compiletime</P>
+      <P Name="G_open">1e-5</P>
+      <P Name="G_open_unit">1/Ohm</P>
+      <P Name="G_open_conf">compiletime</P>
+      <P Name="Threshold">0.5</P>
+      <P Name="Threshold_unit">1</P>
+      <P Name="Threshold_conf">compiletime</P>
+      <P Name="i_specify">off</P>
+      <P Name="i_priority">None</P>
+      <P Name="i">0</P>
+      <P Name="i_unit">A</P>
+      <P Name="i_nominal_specify">off</P>
+      <P Name="i_nominal_value">1</P>
+      <P Name="i_nominal_unit">A</P>
+      <P Name="v_specify">off</P>
+      <P Name="v_priority">None</P>
+      <P Name="v">0</P>
+      <P Name="v_unit">V</P>
+      <P Name="v_nominal_specify">off</P>
+      <P Name="v_nominal_value">1</P>
+      <P Name="v_nominal_unit">V</P>
+    </InstanceData>
+    <PortProperties>
+      <Port Type="lconn" Index="1">
+        <P Name="PortId">p</P>
+      </Port>
+      <Port Type="rconn" Index="1">
+        <P Name="PortId">vT</P>
+      </Port>
+      <Port Type="rconn" Index="2">
+        <P Name="PortId">n</P>
+      </Port>
+    </PortProperties>
+  </Block>
+  <Block BlockType="Reference" Name="S10" SID="1559">
+    <PortCounts lconn="1" rconn="2"/>
+    <P Name="Position">[560, 765, 595, 800]</P>
+    <P Name="ZOrder">12127</P>
+    <P Name="BlockRotation">90</P>
+    <P Name="NameLocation">left</P>
+    <P Name="LibraryVersion">26001000.2</P>
+    <P Name="SourceBlock">fl_lib/Electrical/Electrical Elements/Switch</P>
+    <P Name="SourceType">Switch</P>
+    <InstanceData>
+      <P Name="LogSimulationData">off</P>
+      <P Name="SimscapeInstrumentationLogging">off</P>
+      <P Name="SimscapeInstrumentationVariables" Ref="bdmxdata:SimscapeInstrumentationVariables_1559"/>
+      <P Name="SourceFile">foundation.electrical.elements.controlled_switch</P>
+      <P Name="SscBlockScalableBuild">off</P>
+      <P Name="ComponentPath">foundation.electrical.elements.controlled_switch</P>
+      <P Name="ComponentVariants">[&quot;foundation.electrical.elements.controlled_switch&quot;]</P>
+      <P Name="ComponentVariantNames">[&quot;controlled_switch&quot;]</P>
+      <P Name="ClassName">controlled_switch</P>
+      <P Name="SchemaVersion">1</P>
+      <P Name="R_closed">0.00734</P>
+      <P Name="R_closed_unit">Ohm</P>
+      <P Name="R_closed_conf">compiletime</P>
+      <P Name="G_open">1e-5</P>
+      <P Name="G_open_unit">1/Ohm</P>
+      <P Name="G_open_conf">compiletime</P>
+      <P Name="Threshold">0.5</P>
+      <P Name="Threshold_unit">1</P>
+      <P Name="Threshold_conf">compiletime</P>
+      <P Name="i_specify">off</P>
+      <P Name="i_priority">None</P>
+      <P Name="i">0</P>
+      <P Name="i_unit">A</P>
+      <P Name="i_nominal_specify">off</P>
+      <P Name="i_nominal_value">1</P>
+      <P Name="i_nominal_unit">A</P>
+      <P Name="v_specify">off</P>
+      <P Name="v_priority">None</P>
+      <P Name="v">0</P>
+      <P Name="v_unit">V</P>
+      <P Name="v_nominal_specify">off</P>
+      <P Name="v_nominal_value">1</P>
+      <P Name="v_nominal_unit">V</P>
+    </InstanceData>
+    <PortProperties>
+      <Port Type="lconn" Index="1">
+        <P Name="PortId">p</P>
+      </Port>
+      <Port Type="rconn" Index="1">
+        <P Name="PortId">vT</P>
+      </Port>
+      <Port Type="rconn" Index="2">
+        <P Name="PortId">n</P>
+      </Port>
+    </PortProperties>
+  </Block>
+  <Block BlockType="Reference" Name="S11" SID="1560">
+    <PortCounts lconn="1" rconn="2"/>
+    <P Name="Position">[565, 875, 600, 910]</P>
+    <P Name="ZOrder">12128</P>
+    <P Name="BlockRotation">90</P>
+    <P Name="NameLocation">left</P>
+    <P Name="LibraryVersion">26001000.2</P>
+    <P Name="SourceBlock">fl_lib/Electrical/Electrical Elements/Switch</P>
+    <P Name="SourceType">Switch</P>
+    <InstanceData>
+      <P Name="LogSimulationData">off</P>
+      <P Name="SimscapeInstrumentationLogging">off</P>
+      <P Name="SimscapeInstrumentationVariables" Ref="bdmxdata:SimscapeInstrumentationVariables_1560"/>
+      <P Name="SourceFile">foundation.electrical.elements.controlled_switch</P>
+      <P Name="SscBlockScalableBuild">off</P>
+      <P Name="ComponentPath">foundation.electrical.elements.controlled_switch</P>
+      <P Name="ComponentVariants">[&quot;foundation.electrical.elements.controlled_switch&quot;]</P>
+      <P Name="ComponentVariantNames">[&quot;controlled_switch&quot;]</P>
+      <P Name="ClassName">controlled_switch</P>
+      <P Name="SchemaVersion">1</P>
+      <P Name="R_closed">0.00734</P>
+      <P Name="R_closed_unit">Ohm</P>
+      <P Name="R_closed_conf">compiletime</P>
+      <P Name="G_open">1e-5</P>
+      <P Name="G_open_unit">1/Ohm</P>
+      <P Name="G_open_conf">compiletime</P>
+      <P Name="Threshold">0.5</P>
+      <P Name="Threshold_unit">1</P>
+      <P Name="Threshold_conf">compiletime</P>
+      <P Name="i_specify">off</P>
+      <P Name="i_priority">None</P>
+      <P Name="i">0</P>
+      <P Name="i_unit">A</P>
+      <P Name="i_nominal_specify">off</P>
+      <P Name="i_nominal_value">1</P>
+      <P Name="i_nominal_unit">A</P>
+      <P Name="v_specify">off</P>
+      <P Name="v_priority">None</P>
+      <P Name="v">0</P>
+      <P Name="v_unit">V</P>
+      <P Name="v_nominal_specify">off</P>
+      <P Name="v_nominal_value">1</P>
+      <P Name="v_nominal_unit">V</P>
+    </InstanceData>
+    <PortProperties>
+      <Port Type="lconn" Index="1">
+        <P Name="PortId">p</P>
+      </Port>
+      <Port Type="rconn" Index="1">
+        <P Name="PortId">vT</P>
+      </Port>
+      <Port Type="rconn" Index="2">
+        <P Name="PortId">n</P>
+      </Port>
+    </PortProperties>
+  </Block>
+  <Block BlockType="Reference" Name="S12" SID="1561">
+    <PortCounts lconn="1" rconn="2"/>
+    <P Name="Position">[635, 875, 670, 910]</P>
+    <P Name="ZOrder">12129</P>
+    <P Name="BlockRotation">90</P>
+    <P Name="NameLocation">left</P>
+    <P Name="LibraryVersion">26001000.2</P>
+    <P Name="SourceBlock">fl_lib/Electrical/Electrical Elements/Switch</P>
+    <P Name="SourceType">Switch</P>
+    <InstanceData>
+      <P Name="LogSimulationData">off</P>
+      <P Name="SimscapeInstrumentationLogging">off</P>
+      <P Name="SimscapeInstrumentationVariables" Ref="bdmxdata:SimscapeInstrumentationVariables_1561"/>
+      <P Name="SourceFile">foundation.electrical.elements.controlled_switch</P>
+      <P Name="SscBlockScalableBuild">off</P>
+      <P Name="ComponentPath">foundation.electrical.elements.controlled_switch</P>
+      <P Name="ComponentVariants">[&quot;foundation.electrical.elements.controlled_switch&quot;]</P>
+      <P Name="ComponentVariantNames">[&quot;controlled_switch&quot;]</P>
+      <P Name="ClassName">controlled_switch</P>
+      <P Name="SchemaVersion">1</P>
+      <P Name="R_closed">0.00734</P>
+      <P Name="R_closed_unit">Ohm</P>
+      <P Name="R_closed_conf">compiletime</P>
+      <P Name="G_open">1e-5</P>
+      <P Name="G_open_unit">1/Ohm</P>
+      <P Name="G_open_conf">compiletime</P>
+      <P Name="Threshold">0.5</P>
+      <P Name="Threshold_unit">1</P>
+      <P Name="Threshold_conf">compiletime</P>
+      <P Name="i_specify">off</P>
+      <P Name="i_priority">None</P>
+      <P Name="i">0</P>
+      <P Name="i_unit">A</P>
+      <P Name="i_nominal_specify">off</P>
+      <P Name="i_nominal_value">1</P>
+      <P Name="i_nominal_unit">A</P>
+      <P Name="v_specify">off</P>
+      <P Name="v_priority">None</P>
+      <P Name="v">0</P>
+      <P Name="v_unit">V</P>
+      <P Name="v_nominal_specify">off</P>
+      <P Name="v_nominal_value">1</P>
+      <P Name="v_nominal_unit">V</P>
+    </InstanceData>
+    <PortProperties>
+      <Port Type="lconn" Index="1">
+        <P Name="PortId">p</P>
+      </Port>
+      <Port Type="rconn" Index="1">
+        <P Name="PortId">vT</P>
+      </Port>
+      <Port Type="rconn" Index="2">
+        <P Name="PortId">n</P>
+      </Port>
+    </PortProperties>
+  </Block>
+  <Block BlockType="Reference" Name="S2" SID="1537">
+    <PortCounts lconn="1" rconn="2"/>
+    <P Name="Position">[635, 140, 670, 175]</P>
+    <P Name="ZOrder">12105</P>
+    <P Name="BlockRotation">90</P>
+    <P Name="NameLocation">left</P>
+    <P Name="LibraryVersion">26001000.2</P>
+    <P Name="SourceBlock">fl_lib/Electrical/Electrical Elements/Switch</P>
+    <P Name="SourceType">Switch</P>
+    <InstanceData>
+      <P Name="LogSimulationData">off</P>
+      <P Name="SimscapeInstrumentationLogging">off</P>
+      <P Name="SimscapeInstrumentationVariables" Ref="bdmxdata:SimscapeInstrumentationVariables_1537"/>
+      <P Name="SourceFile">foundation.electrical.elements.controlled_switch</P>
+      <P Name="SscBlockScalableBuild">off</P>
+      <P Name="ComponentPath">foundation.electrical.elements.controlled_switch</P>
+      <P Name="ComponentVariants">[&quot;foundation.electrical.elements.controlled_switch&quot;]</P>
+      <P Name="ComponentVariantNames">[&quot;controlled_switch&quot;]</P>
+      <P Name="ClassName">controlled_switch</P>
+      <P Name="SchemaVersion">1</P>
+      <P Name="R_closed">0.00734</P>
+      <P Name="R_closed_unit">Ohm</P>
+      <P Name="R_closed_conf">compiletime</P>
+      <P Name="G_open">1e-5</P>
+      <P Name="G_open_unit">1/Ohm</P>
+      <P Name="G_open_conf">compiletime</P>
+      <P Name="Threshold">0.5</P>
+      <P Name="Threshold_unit">1</P>
+      <P Name="Threshold_conf">compiletime</P>
+      <P Name="i_specify">off</P>
+      <P Name="i_priority">None</P>
+      <P Name="i">0</P>
+      <P Name="i_unit">A</P>
+      <P Name="i_nominal_specify">off</P>
+      <P Name="i_nominal_value">1</P>
+      <P Name="i_nominal_unit">A</P>
+      <P Name="v_specify">off</P>
+      <P Name="v_priority">None</P>
+      <P Name="v">0</P>
+      <P Name="v_unit">V</P>
+      <P Name="v_nominal_specify">off</P>
+      <P Name="v_nominal_value">1</P>
+      <P Name="v_nominal_unit">V</P>
+    </InstanceData>
+    <PortProperties>
+      <Port Type="lconn" Index="1">
+        <P Name="PortId">p</P>
+      </Port>
+      <Port Type="rconn" Index="1">
+        <P Name="PortId">vT</P>
+      </Port>
+      <Port Type="rconn" Index="2">
+        <P Name="PortId">n</P>
+      </Port>
+    </PortProperties>
+  </Block>
+  <Block BlockType="Reference" Name="S3" SID="1538">
+    <PortCounts lconn="1" rconn="2"/>
+    <P Name="Position">[625, 220, 660, 255]</P>
+    <P Name="ZOrder">12106</P>
+    <P Name="BlockRotation">90</P>
+    <P Name="NameLocation">left</P>
+    <P Name="LibraryVersion">26001000.2</P>
+    <P Name="SourceBlock">fl_lib/Electrical/Electrical Elements/Switch</P>
+    <P Name="SourceType">Switch</P>
+    <InstanceData>
+      <P Name="LogSimulationData">off</P>
+      <P Name="SimscapeInstrumentationLogging">off</P>
+      <P Name="SimscapeInstrumentationVariables" Ref="bdmxdata:SimscapeInstrumentationVariables_1538"/>
+      <P Name="SourceFile">foundation.electrical.elements.controlled_switch</P>
+      <P Name="SscBlockScalableBuild">off</P>
+      <P Name="ComponentPath">foundation.electrical.elements.controlled_switch</P>
+      <P Name="ComponentVariants">[&quot;foundation.electrical.elements.controlled_switch&quot;]</P>
+      <P Name="ComponentVariantNames">[&quot;controlled_switch&quot;]</P>
+      <P Name="ClassName">controlled_switch</P>
+      <P Name="SchemaVersion">1</P>
+      <P Name="R_closed">0.00734</P>
+      <P Name="R_closed_unit">Ohm</P>
+      <P Name="R_closed_conf">compiletime</P>
+      <P Name="G_open">1e-5</P>
+      <P Name="G_open_unit">1/Ohm</P>
+      <P Name="G_open_conf">compiletime</P>
+      <P Name="Threshold">0.5</P>
+      <P Name="Threshold_unit">1</P>
+      <P Name="Threshold_conf">compiletime</P>
+      <P Name="i_specify">off</P>
+      <P Name="i_priority">None</P>
+      <P Name="i">0</P>
+      <P Name="i_unit">A</P>
+      <P Name="i_nominal_specify">off</P>
+      <P Name="i_nominal_value">1</P>
+      <P Name="i_nominal_unit">A</P>
+      <P Name="v_specify">off</P>
+      <P Name="v_priority">None</P>
+      <P Name="v">0</P>
+      <P Name="v_unit">V</P>
+      <P Name="v_nominal_specify">off</P>
+      <P Name="v_nominal_value">1</P>
+      <P Name="v_nominal_unit">V</P>
+    </InstanceData>
+    <PortProperties>
+      <Port Type="lconn" Index="1">
+        <P Name="PortId">p</P>
+      </Port>
+      <Port Type="rconn" Index="1">
+        <P Name="PortId">vT</P>
+      </Port>
+      <Port Type="rconn" Index="2">
+        <P Name="PortId">n</P>
+      </Port>
+    </PortProperties>
+  </Block>
+  <Block BlockType="Reference" Name="S4" SID="1539">
+    <PortCounts lconn="1" rconn="2"/>
+    <P Name="Position">[550, 455, 585, 490]</P>
+    <P Name="ZOrder">12107</P>
+    <P Name="BlockRotation">90</P>
+    <P Name="NameLocation">left</P>
+    <P Name="LibraryVersion">26001000.2</P>
+    <P Name="SourceBlock">fl_lib/Electrical/Electrical Elements/Switch</P>
+    <P Name="SourceType">Switch</P>
+    <InstanceData>
+      <P Name="LogSimulationData">off</P>
+      <P Name="SimscapeInstrumentationLogging">off</P>
+      <P Name="SimscapeInstrumentationVariables" Ref="bdmxdata:SimscapeInstrumentationVariables_1539"/>
+      <P Name="SourceFile">foundation.electrical.elements.controlled_switch</P>
+      <P Name="SscBlockScalableBuild">off</P>
+      <P Name="ComponentPath">foundation.electrical.elements.controlled_switch</P>
+      <P Name="ComponentVariants">[&quot;foundation.electrical.elements.controlled_switch&quot;]</P>
+      <P Name="ComponentVariantNames">[&quot;controlled_switch&quot;]</P>
+      <P Name="ClassName">controlled_switch</P>
+      <P Name="SchemaVersion">1</P>
+      <P Name="R_closed">0.00734</P>
+      <P Name="R_closed_unit">Ohm</P>
+      <P Name="R_closed_conf">compiletime</P>
+      <P Name="G_open">1e-5</P>
+      <P Name="G_open_unit">1/Ohm</P>
+      <P Name="G_open_conf">compiletime</P>
+      <P Name="Threshold">0.5</P>
+      <P Name="Threshold_unit">1</P>
+      <P Name="Threshold_conf">compiletime</P>
+      <P Name="i_specify">off</P>
+      <P Name="i_priority">None</P>
+      <P Name="i">0</P>
+      <P Name="i_unit">A</P>
+      <P Name="i_nominal_specify">off</P>
+      <P Name="i_nominal_value">1</P>
+      <P Name="i_nominal_unit">A</P>
+      <P Name="v_specify">off</P>
+      <P Name="v_priority">None</P>
+      <P Name="v">0</P>
+      <P Name="v_unit">V</P>
+      <P Name="v_nominal_specify">off</P>
+      <P Name="v_nominal_value">1</P>
+      <P Name="v_nominal_unit">V</P>
+    </InstanceData>
+    <PortProperties>
+      <Port Type="lconn" Index="1">
+        <P Name="PortId">p</P>
+      </Port>
+      <Port Type="rconn" Index="1">
+        <P Name="PortId">vT</P>
+      </Port>
+      <Port Type="rconn" Index="2">
+        <P Name="PortId">n</P>
+      </Port>
+    </PortProperties>
+  </Block>
+  <Block BlockType="Reference" Name="S5" SID="1535">
+    <PortCounts lconn="1" rconn="2"/>
+    <P Name="Position">[540, 130, 575, 165]</P>
+    <P Name="ZOrder">12103</P>
+    <P Name="BlockRotation">90</P>
+    <P Name="NameLocation">left</P>
+    <P Name="LibraryVersion">26001000.2</P>
+    <P Name="SourceBlock">fl_lib/Electrical/Electrical Elements/Switch</P>
+    <P Name="SourceType">Switch</P>
+    <InstanceData>
+      <P Name="LogSimulationData">off</P>
+      <P Name="SimscapeInstrumentationLogging">off</P>
+      <P Name="SimscapeInstrumentationVariables" Ref="bdmxdata:SimscapeInstrumentationVariables_1535"/>
+      <P Name="SourceFile">foundation.electrical.elements.controlled_switch</P>
+      <P Name="SscBlockScalableBuild">off</P>
+      <P Name="ComponentPath">foundation.electrical.elements.controlled_switch</P>
+      <P Name="ComponentVariants">[&quot;foundation.electrical.elements.controlled_switch&quot;]</P>
+      <P Name="ComponentVariantNames">[&quot;controlled_switch&quot;]</P>
+      <P Name="ClassName">controlled_switch</P>
+      <P Name="SchemaVersion">1</P>
+      <P Name="R_closed">0.00734</P>
+      <P Name="R_closed_unit">Ohm</P>
+      <P Name="R_closed_conf">compiletime</P>
+      <P Name="G_open">1e-5</P>
+      <P Name="G_open_unit">1/Ohm</P>
+      <P Name="G_open_conf">compiletime</P>
+      <P Name="Threshold">0.5</P>
+      <P Name="Threshold_unit">1</P>
+      <P Name="Threshold_conf">compiletime</P>
+      <P Name="i_specify">off</P>
+      <P Name="i_priority">None</P>
+      <P Name="i">0</P>
+      <P Name="i_unit">A</P>
+      <P Name="i_nominal_specify">off</P>
+      <P Name="i_nominal_value">1</P>
+      <P Name="i_nominal_unit">A</P>
+      <P Name="v_specify">off</P>
+      <P Name="v_priority">None</P>
+      <P Name="v">0</P>
+      <P Name="v_unit">V</P>
+      <P Name="v_nominal_specify">off</P>
+      <P Name="v_nominal_value">1</P>
+      <P Name="v_nominal_unit">V</P>
+    </InstanceData>
+    <PortProperties>
+      <Port Type="lconn" Index="1">
+        <P Name="PortId">p</P>
+      </Port>
+      <Port Type="rconn" Index="1">
+        <P Name="PortId">vT</P>
+      </Port>
+      <Port Type="rconn" Index="2">
+        <P Name="PortId">n</P>
+      </Port>
+    </PortProperties>
+  </Block>
+  <Block BlockType="Reference" Name="S6" SID="1540">
+    <PortCounts lconn="1" rconn="2"/>
+    <P Name="Position">[650, 455, 685, 490]</P>
+    <P Name="ZOrder">12108</P>
+    <P Name="BlockRotation">90</P>
+    <P Name="NameLocation">left</P>
+    <P Name="LibraryVersion">26001000.2</P>
+    <P Name="SourceBlock">fl_lib/Electrical/Electrical Elements/Switch</P>
+    <P Name="SourceType">Switch</P>
+    <InstanceData>
+      <P Name="LogSimulationData">off</P>
+      <P Name="SimscapeInstrumentationLogging">off</P>
+      <P Name="SimscapeInstrumentationVariables" Ref="bdmxdata:SimscapeInstrumentationVariables_1540"/>
+      <P Name="SourceFile">foundation.electrical.elements.controlled_switch</P>
+      <P Name="SscBlockScalableBuild">off</P>
+      <P Name="ComponentPath">foundation.electrical.elements.controlled_switch</P>
+      <P Name="ComponentVariants">[&quot;foundation.electrical.elements.controlled_switch&quot;]</P>
+      <P Name="ComponentVariantNames">[&quot;controlled_switch&quot;]</P>
+      <P Name="ClassName">controlled_switch</P>
+      <P Name="SchemaVersion">1</P>
+      <P Name="R_closed">0.00734</P>
+      <P Name="R_closed_unit">Ohm</P>
+      <P Name="R_closed_conf">compiletime</P>
+      <P Name="G_open">1e-5</P>
+      <P Name="G_open_unit">1/Ohm</P>
+      <P Name="G_open_conf">compiletime</P>
+      <P Name="Threshold">0.5</P>
+      <P Name="Threshold_unit">1</P>
+      <P Name="Threshold_conf">compiletime</P>
+      <P Name="i_specify">off</P>
+      <P Name="i_priority">None</P>
+      <P Name="i">0</P>
+      <P Name="i_unit">A</P>
+      <P Name="i_nominal_specify">off</P>
+      <P Name="i_nominal_value">1</P>
+      <P Name="i_nominal_unit">A</P>
+      <P Name="v_specify">off</P>
+      <P Name="v_priority">None</P>
+      <P Name="v">0</P>
+      <P Name="v_unit">V</P>
+      <P Name="v_nominal_specify">off</P>
+      <P Name="v_nominal_value">1</P>
+      <P Name="v_nominal_unit">V</P>
+    </InstanceData>
+    <PortProperties>
+      <Port Type="lconn" Index="1">
+        <P Name="PortId">p</P>
+      </Port>
+      <Port Type="rconn" Index="1">
+        <P Name="PortId">vT</P>
+      </Port>
+      <Port Type="rconn" Index="2">
+        <P Name="PortId">n</P>
+      </Port>
+    </PortProperties>
+  </Block>
+  <Block BlockType="Reference" Name="S7" SID="1541">
+    <PortCounts lconn="1" rconn="2"/>
+    <P Name="Position">[545, 550, 580, 585]</P>
+    <P Name="ZOrder">12109</P>
+    <P Name="BlockRotation">90</P>
+    <P Name="NameLocation">left</P>
+    <P Name="LibraryVersion">26001000.2</P>
+    <P Name="SourceBlock">fl_lib/Electrical/Electrical Elements/Switch</P>
+    <P Name="SourceType">Switch</P>
+    <InstanceData>
+      <P Name="LogSimulationData">off</P>
+      <P Name="SimscapeInstrumentationLogging">off</P>
+      <P Name="SimscapeInstrumentationVariables" Ref="bdmxdata:SimscapeInstrumentationVariables_1541"/>
+      <P Name="SourceFile">foundation.electrical.elements.controlled_switch</P>
+      <P Name="SscBlockScalableBuild">off</P>
+      <P Name="ComponentPath">foundation.electrical.elements.controlled_switch</P>
+      <P Name="ComponentVariants">[&quot;foundation.electrical.elements.controlled_switch&quot;]</P>
+      <P Name="ComponentVariantNames">[&quot;controlled_switch&quot;]</P>
+      <P Name="ClassName">controlled_switch</P>
+      <P Name="SchemaVersion">1</P>
+      <P Name="R_closed">0.00734</P>
+      <P Name="R_closed_unit">Ohm</P>
+      <P Name="R_closed_conf">compiletime</P>
+      <P Name="G_open">1e-5</P>
+      <P Name="G_open_unit">1/Ohm</P>
+      <P Name="G_open_conf">compiletime</P>
+      <P Name="Threshold">0.5</P>
+      <P Name="Threshold_unit">1</P>
+      <P Name="Threshold_conf">compiletime</P>
+      <P Name="i_specify">off</P>
+      <P Name="i_priority">None</P>
+      <P Name="i">0</P>
+      <P Name="i_unit">A</P>
+      <P Name="i_nominal_specify">off</P>
+      <P Name="i_nominal_value">1</P>
+      <P Name="i_nominal_unit">A</P>
+      <P Name="v_specify">off</P>
+      <P Name="v_priority">None</P>
+      <P Name="v">0</P>
+      <P Name="v_unit">V</P>
+      <P Name="v_nominal_specify">off</P>
+      <P Name="v_nominal_value">1</P>
+      <P Name="v_nominal_unit">V</P>
+    </InstanceData>
+    <PortProperties>
+      <Port Type="lconn" Index="1">
+        <P Name="PortId">p</P>
+      </Port>
+      <Port Type="rconn" Index="1">
+        <P Name="PortId">vT</P>
+      </Port>
+      <Port Type="rconn" Index="2">
+        <P Name="PortId">n</P>
+      </Port>
+    </PortProperties>
+  </Block>
+  <Block BlockType="Reference" Name="S8" SID="1542">
+    <PortCounts lconn="1" rconn="2"/>
+    <P Name="Position">[640, 550, 675, 585]</P>
+    <P Name="ZOrder">12110</P>
+    <P Name="BlockRotation">90</P>
+    <P Name="NameLocation">left</P>
+    <P Name="LibraryVersion">26001000.2</P>
+    <P Name="SourceBlock">fl_lib/Electrical/Electrical Elements/Switch</P>
+    <P Name="SourceType">Switch</P>
+    <InstanceData>
+      <P Name="LogSimulationData">off</P>
+      <P Name="SimscapeInstrumentationLogging">off</P>
+      <P Name="SimscapeInstrumentationVariables" Ref="bdmxdata:SimscapeInstrumentationVariables_1542"/>
+      <P Name="SourceFile">foundation.electrical.elements.controlled_switch</P>
+      <P Name="SscBlockScalableBuild">off</P>
+      <P Name="ComponentPath">foundation.electrical.elements.controlled_switch</P>
+      <P Name="ComponentVariants">[&quot;foundation.electrical.elements.controlled_switch&quot;]</P>
+      <P Name="ComponentVariantNames">[&quot;controlled_switch&quot;]</P>
+      <P Name="ClassName">controlled_switch</P>
+      <P Name="SchemaVersion">1</P>
+      <P Name="R_closed">0.00734</P>
+      <P Name="R_closed_unit">Ohm</P>
+      <P Name="R_closed_conf">compiletime</P>
+      <P Name="G_open">1e-5</P>
+      <P Name="G_open_unit">1/Ohm</P>
+      <P Name="G_open_conf">compiletime</P>
+      <P Name="Threshold">0.5</P>
+      <P Name="Threshold_unit">1</P>
+      <P Name="Threshold_conf">compiletime</P>
+      <P Name="i_specify">off</P>
+      <P Name="i_priority">None</P>
+      <P Name="i">0</P>
+      <P Name="i_unit">A</P>
+      <P Name="i_nominal_specify">off</P>
+      <P Name="i_nominal_value">1</P>
+      <P Name="i_nominal_unit">A</P>
+      <P Name="v_specify">off</P>
+      <P Name="v_priority">None</P>
+      <P Name="v">0</P>
+      <P Name="v_unit">V</P>
+      <P Name="v_nominal_specify">off</P>
+      <P Name="v_nominal_value">1</P>
+      <P Name="v_nominal_unit">V</P>
+    </InstanceData>
+    <PortProperties>
+      <Port Type="lconn" Index="1">
+        <P Name="PortId">p</P>
+      </Port>
+      <Port Type="rconn" Index="1">
+        <P Name="PortId">vT</P>
+      </Port>
+      <Port Type="rconn" Index="2">
+        <P Name="PortId">n</P>
+      </Port>
+    </PortProperties>
+  </Block>
+  <Block BlockType="Reference" Name="S9" SID="1558">
+    <PortCounts lconn="1" rconn="2"/>
+    <P Name="Position">[645, 765, 680, 800]</P>
+    <P Name="ZOrder">12126</P>
+    <P Name="BlockRotation">90</P>
+    <P Name="NameLocation">left</P>
+    <P Name="LibraryVersion">26001000.2</P>
+    <P Name="SourceBlock">fl_lib/Electrical/Electrical Elements/Switch</P>
+    <P Name="SourceType">Switch</P>
+    <InstanceData>
+      <P Name="LogSimulationData">off</P>
+      <P Name="SimscapeInstrumentationLogging">off</P>
+      <P Name="SimscapeInstrumentationVariables" Ref="bdmxdata:SimscapeInstrumentationVariables_1558"/>
+      <P Name="SourceFile">foundation.electrical.elements.controlled_switch</P>
+      <P Name="SscBlockScalableBuild">off</P>
+      <P Name="ComponentPath">foundation.electrical.elements.controlled_switch</P>
+      <P Name="ComponentVariants">[&quot;foundation.electrical.elements.controlled_switch&quot;]</P>
+      <P Name="ComponentVariantNames">[&quot;controlled_switch&quot;]</P>
+      <P Name="ClassName">controlled_switch</P>
+      <P Name="SchemaVersion">1</P>
+      <P Name="R_closed">0.00734</P>
+      <P Name="R_closed_unit">Ohm</P>
+      <P Name="R_closed_conf">compiletime</P>
+      <P Name="G_open">1e-5</P>
+      <P Name="G_open_unit">1/Ohm</P>
+      <P Name="G_open_conf">compiletime</P>
+      <P Name="Threshold">0.5</P>
+      <P Name="Threshold_unit">1</P>
+      <P Name="Threshold_conf">compiletime</P>
+      <P Name="i_specify">off</P>
+      <P Name="i_priority">None</P>
+      <P Name="i">0</P>
+      <P Name="i_unit">A</P>
+      <P Name="i_nominal_specify">off</P>
+      <P Name="i_nominal_value">1</P>
+      <P Name="i_nominal_unit">A</P>
+      <P Name="v_specify">off</P>
+      <P Name="v_priority">None</P>
+      <P Name="v">0</P>
+      <P Name="v_unit">V</P>
+      <P Name="v_nominal_specify">off</P>
+      <P Name="v_nominal_value">1</P>
+      <P Name="v_nominal_unit">V</P>
+    </InstanceData>
+    <PortProperties>
+      <Port Type="lconn" Index="1">
+        <P Name="PortId">p</P>
+      </Port>
+      <Port Type="rconn" Index="1">
+        <P Name="PortId">vT</P>
+      </Port>
+      <Port Type="rconn" Index="2">
+        <P Name="PortId">n</P>
+      </Port>
+    </PortProperties>
+  </Block>
+  <Block BlockType="Scope" Name="SOC" SID="1509">
+    <PortCounts in="1"/>
+    <P Name="Position">[1000, 89, 1030, 121]</P>
+    <P Name="ZOrder">12077</P>
+    <P Name="GraphicalSettings">{&quot;Style&quot;:{&quot;BackgroundColor&quot;:[0.12941176470588237,0.12941176470588237,0.12941176470588237],&quot;AxesColor&quot;:[0.07058823529411765,0.07058823529411765,0.07058823529411765],&quot;LabelsColor&quot;:[0.8509803921568627,0.8509803921568627,0.8509803921568627],&quot;PreserveColors&quot;:false,&quot;Visible&quot;:[true,true,true,true],&quot;LineStyle&quot;:[&quot;-&quot;,&quot;-&quot;,&quot;-&quot;,&quot;-&quot;],&quot;LineWidth&quot;:[1.5,1.5,1.5,1.5],&quot;BarWidth&quot;:[0.9,0.9,0.9,0.9],&quot;LineColor&quot;:[&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;],&quot;LineFaceAlpha&quot;:[1,1,1,1],&quot;LineEdgeAlpha&quot;:[1,1,1,1],&quot;Marker&quot;:[&quot;none&quot;,&quot;none&quot;,&quot;none&quot;,&quot;none&quot;],&quot;FontSize&quot;:8.5,&quot;LineTrueColor&quot;:[[1,0.9098039215686274,0.39215686274509803],[0.14901960784313725,0.5490196078431373,0.8666666666666667],[0.9607843137254902,0.4666666666666667,0.1607843137254902],[0.28627450980392155,0.8588235294117647,0.25098039215686274]],&quot;ChannelNames&quot;:[&quot;&quot;],&quot;DefaultLegendLabel&quot;:[&quot;SOC Cell 1&quot;,&quot;SOC Cell 2&quot;,&quot;SOC Cell 3&quot;,&quot;SOC Cell 4&quot;],&quot;PlotType&quot;:&quot;Auto&quot;,&quot;NumLinesForDisplays&quot;:[4],&quot;OffsetView&quot;:true,&quot;LineLabels&quot;:[&quot;SOC Cell 1&quot;,&quot;SOC Cell 2&quot;,&quot;SOC Cell 3&quot;,&quot;SOC Cell 4&quot;],&quot;MinimizeControls&quot;:false,&quot;LineCache&quot;:null},&quot;MeasurementChannel&quot;:0,&quot;AxesScalingProperties&quot;:{&quot;AxesScaling&quot;:&quot;Auto&quot;,&quot;ExpandOnly&quot;:true,&quot;AxesScalingNumUpdates&quot;:10,&quot;ScaleAxesLimitsAtStop&quot;:true,&quot;YAxisDataRange&quot;:80,&quot;AlignYAxis&quot;:&quot;Center&quot;,&quot;AutoScaleXAxisLimits&quot;:false,&quot;XAxisDataRange&quot;:100,&quot;AlignXAxis&quot;:&quot;Center&quot;},&quot;DisplayProperties&quot;:{&quot;DisplayLayoutDimensions&quot;:[1,1],&quot;DisplayPropertyDefaults&quot;:{&quot;MaxYLimMag&quot;:10,&quot;MaxYLimReal&quot;:0.7562500000000001,&quot;MinYLimMag&quot;:0,&quot;MinYLimReal&quot;:0.69375,&quot;PlotAsMagnitudePhase&quot;:false,&quot;ShowGrid&quot;:true,&quot;ShowLegend&quot;:true,&quot;Title&quot;:&quot;%&lt;SignalLabel&gt;&quot;,&quot;YLabel&quot;:&quot;&quot;},&quot;DisplayContentCache&quot;:{&quot;Title&quot;:&quot;&quot;,&quot;LinePropertiesCache&quot;:{},&quot;UserDefinedChannelNames&quot;:{},&quot;PlotMagPhase&quot;:0},&quot;SerializedDisplays&quot;:[{&quot;Title&quot;:&quot;%&lt;SignalLabel&gt;&quot;,&quot;LinePropertiesCache&quot;:{},&quot;UserDefinedChannelNames&quot;:{},&quot;PlotMagPhase&quot;:0,&quot;MaxYLimMag&quot;:10,&quot;MaxYLimReal&quot;:0.7562500000000001,&quot;MinYLimMag&quot;:0,&quot;MinYLimReal&quot;:0.69375,&quot;PlotAsMagnitudePhase&quot;:false,&quot;ShowGrid&quot;:true,&quot;ShowLegend&quot;:true,&quot;YLabel&quot;:&quot;&quot;,&quot;NumLines&quot;:4,&quot;ShowContent&quot;:1,&quot;Placement&quot;:0}],&quot;ColorOrder&quot;:[&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;]}}</P>
+    <P Name="Visible">on</P>
+    <P Name="WasSavedAsWebScope">on</P>
+    <P Name="ContainerLayout">{&quot;WindowBounds&quot;:[422,1426.6,869,615],&quot;ToolstripCollapsed&quot;:true}</P>
+    <P Name="Floating">off</P>
+    <P Name="MultipleDisplayCache">[{&quot;MaxYLimMag&quot;:0.75625000000000009,&quot;MaxYLimReal&quot;:0.75625000000000009,&quot;MinYLimMag&quot;:0.69375,&quot;MinYLimReal&quot;:0.69375,&quot;PlotAsMagnitudePhase&quot;:false,&quot;ShowGrid&quot;:true,&quot;ShowLegend&quot;:true,&quot;Title&quot;:&quot;%&lt;SignalLabel&gt;&quot;,&quot;YLabel&quot;:&quot;&quot;}]</P>
+    <P Name="NumInputPorts">1</P>
+    <P Name="AxesScaling">Auto</P>
+    <P Name="ShowLegend">on</P>
+    <P Name="ActiveDisplayYMinimum">0.69375</P>
+    <P Name="ActiveDisplayYMaximum">0.75625000000000009</P>
+    <P Name="DataLoggingVariableName">ScopeData1</P>
+  </Block>
+  <Block BlockType="Reference" Name="Simulink-PS&#xA;Converter" SID="1460">
+    <PortCounts in="1" rconn="1"/>
+    <P Name="Position">[910, 192, 925, 208]</P>
+    <P Name="ZOrder">12009</P>
+    <P Name="BlockMirror">on</P>
+    <P Name="NameLocation">top</P>
+    <P Name="LibraryVersion">11.0</P>
+    <P Name="SourceBlock">nesl_utility/Simulink-PS
+Converter</P>
+    <P Name="SourceType">Simulink-PS
+Converter</P>
+    <InstanceData>
+      <P Name="RTWMemSecFuncInitTerm">Inherit from model</P>
+      <P Name="RTWMemSecFuncExecute">Inherit from model</P>
+      <P Name="RTWMemSecDataConstants">Inherit from model</P>
+      <P Name="RTWMemSecDataInternal">Inherit from model</P>
+      <P Name="RTWMemSecDataParameters">Inherit from model</P>
+      <P Name="ContentPreviewEnabled">on</P>
+      <P Name="PhysicalDomain">network_engine_domain</P>
+      <P Name="SubClassName">ps_input</P>
+      <P Name="LeftPortType">input</P>
+      <P Name="RightPortType">output</P>
+      <P Name="PseudoPeriodic">off</P>
+      <P Name="Frequencies">[]</P>
+      <P Name="NoiseDistribution">none</P>
+      <P Name="NoiseParameters">[]</P>
+      <P Name="Unit">1</P>
+      <P Name="AffineConversion">off</P>
+      <P Name="FilteringAndDerivatives">provide</P>
+      <P Name="SimscapeFilterOrder">1</P>
+      <P Name="InputFilterTimeConstant">0.001</P>
+      <P Name="UdotUserProvided">0</P>
+    </InstanceData>
+  </Block>
+  <Block BlockType="Reference" Name="Simulink-PS&#xA;Converter1" SID="1461">
+    <PortCounts in="1" rconn="1"/>
+    <P Name="Position">[730, 152, 745, 168]</P>
+    <P Name="ZOrder">12028</P>
+    <P Name="BlockMirror">on</P>
+    <P Name="NameLocation">top</P>
+    <P Name="LibraryVersion">11.0</P>
+    <P Name="SourceBlock">nesl_utility/Simulink-PS
+Converter</P>
+    <P Name="SourceType">Simulink-PS
+Converter</P>
+    <InstanceData>
+      <P Name="RTWMemSecFuncInitTerm">Inherit from model</P>
+      <P Name="RTWMemSecFuncExecute">Inherit from model</P>
+      <P Name="RTWMemSecDataConstants">Inherit from model</P>
+      <P Name="RTWMemSecDataInternal">Inherit from model</P>
+      <P Name="RTWMemSecDataParameters">Inherit from model</P>
+      <P Name="ContentPreviewEnabled">on</P>
+      <P Name="PhysicalDomain">network_engine_domain</P>
+      <P Name="SubClassName">ps_input</P>
+      <P Name="LeftPortType">input</P>
+      <P Name="RightPortType">output</P>
+      <P Name="PseudoPeriodic">off</P>
+      <P Name="Frequencies">[]</P>
+      <P Name="NoiseDistribution">none</P>
+      <P Name="NoiseParameters">[]</P>
+      <P Name="Unit">1</P>
+      <P Name="AffineConversion">off</P>
+      <P Name="FilteringAndDerivatives">provide</P>
+      <P Name="SimscapeFilterOrder">1</P>
+      <P Name="InputFilterTimeConstant">0.001</P>
+      <P Name="UdotUserProvided">0</P>
+    </InstanceData>
+  </Block>
+  <Block BlockType="Reference" Name="Simulink-PS&#xA;Converter2" SID="1462">
+    <PortCounts in="1" rconn="1"/>
+    <P Name="Position">[710, 227, 725, 243]</P>
+    <P Name="ZOrder">12029</P>
+    <P Name="BlockMirror">on</P>
+    <P Name="NameLocation">top</P>
+    <P Name="LibraryVersion">11.0</P>
+    <P Name="SourceBlock">nesl_utility/Simulink-PS
+Converter</P>
+    <P Name="SourceType">Simulink-PS
+Converter</P>
+    <InstanceData>
+      <P Name="RTWMemSecFuncInitTerm">Inherit from model</P>
+      <P Name="RTWMemSecFuncExecute">Inherit from model</P>
+      <P Name="RTWMemSecDataConstants">Inherit from model</P>
+      <P Name="RTWMemSecDataInternal">Inherit from model</P>
+      <P Name="RTWMemSecDataParameters">Inherit from model</P>
+      <P Name="ContentPreviewEnabled">on</P>
+      <P Name="PhysicalDomain">network_engine_domain</P>
+      <P Name="SubClassName">ps_input</P>
+      <P Name="LeftPortType">input</P>
+      <P Name="RightPortType">output</P>
+      <P Name="PseudoPeriodic">off</P>
+      <P Name="Frequencies">[]</P>
+      <P Name="NoiseDistribution">none</P>
+      <P Name="NoiseParameters">[]</P>
+      <P Name="Unit">1</P>
+      <P Name="AffineConversion">off</P>
+      <P Name="FilteringAndDerivatives">provide</P>
+      <P Name="SimscapeFilterOrder">1</P>
+      <P Name="InputFilterTimeConstant">0.001</P>
+      <P Name="UdotUserProvided">0</P>
+    </InstanceData>
+  </Block>
+  <Block BlockType="Reference" Name="Simulink-PS&#xA;Converter3" SID="1546">
+    <PortCounts in="1" rconn="1"/>
+    <P Name="Position">[740, 567, 755, 583]</P>
+    <P Name="ZOrder">12112</P>
+    <P Name="BlockMirror">on</P>
+    <P Name="NameLocation">top</P>
+    <P Name="LibraryVersion">11.0</P>
+    <P Name="SourceBlock">nesl_utility/Simulink-PS
+Converter</P>
+    <P Name="SourceType">Simulink-PS
+Converter</P>
+    <InstanceData>
+      <P Name="RTWMemSecFuncInitTerm">Inherit from model</P>
+      <P Name="RTWMemSecFuncExecute">Inherit from model</P>
+      <P Name="RTWMemSecDataConstants">Inherit from model</P>
+      <P Name="RTWMemSecDataInternal">Inherit from model</P>
+      <P Name="RTWMemSecDataParameters">Inherit from model</P>
+      <P Name="ContentPreviewEnabled">on</P>
+      <P Name="PhysicalDomain">network_engine_domain</P>
+      <P Name="SubClassName">ps_input</P>
+      <P Name="LeftPortType">input</P>
+      <P Name="RightPortType">output</P>
+      <P Name="PseudoPeriodic">off</P>
+      <P Name="Frequencies">[]</P>
+      <P Name="NoiseDistribution">none</P>
+      <P Name="NoiseParameters">[]</P>
+      <P Name="Unit">1</P>
+      <P Name="AffineConversion">off</P>
+      <P Name="FilteringAndDerivatives">provide</P>
+      <P Name="SimscapeFilterOrder">1</P>
+      <P Name="InputFilterTimeConstant">0.001</P>
+      <P Name="UdotUserProvided">0</P>
+    </InstanceData>
+  </Block>
+  <Block BlockType="Reference" Name="Simulink-PS&#xA;Converter4" SID="1547">
+    <PortCounts in="1" rconn="1"/>
+    <P Name="Position">[760, 492, 775, 508]</P>
+    <P Name="ZOrder">12115</P>
+    <P Name="BlockMirror">on</P>
+    <P Name="NameLocation">top</P>
+    <P Name="LibraryVersion">11.0</P>
+    <P Name="SourceBlock">nesl_utility/Simulink-PS
+Converter</P>
+    <P Name="SourceType">Simulink-PS
+Converter</P>
+    <InstanceData>
+      <P Name="RTWMemSecFuncInitTerm">Inherit from model</P>
+      <P Name="RTWMemSecFuncExecute">Inherit from model</P>
+      <P Name="RTWMemSecDataConstants">Inherit from model</P>
+      <P Name="RTWMemSecDataInternal">Inherit from model</P>
+      <P Name="RTWMemSecDataParameters">Inherit from model</P>
+      <P Name="ContentPreviewEnabled">on</P>
+      <P Name="PhysicalDomain">network_engine_domain</P>
+      <P Name="SubClassName">ps_input</P>
+      <P Name="LeftPortType">input</P>
+      <P Name="RightPortType">output</P>
+      <P Name="PseudoPeriodic">off</P>
+      <P Name="Frequencies">[]</P>
+      <P Name="NoiseDistribution">none</P>
+      <P Name="NoiseParameters">[]</P>
+      <P Name="Unit">1</P>
+      <P Name="AffineConversion">off</P>
+      <P Name="FilteringAndDerivatives">provide</P>
+      <P Name="SimscapeFilterOrder">1</P>
+      <P Name="InputFilterTimeConstant">0.001</P>
+      <P Name="UdotUserProvided">0</P>
+    </InstanceData>
+  </Block>
+  <Block BlockType="Reference" Name="Simulink-PS&#xA;Converter5" SID="1564">
+    <PortCounts in="1" rconn="1"/>
+    <P Name="Position">[735, 787, 750, 803]</P>
+    <P Name="ZOrder">12132</P>
+    <P Name="BlockMirror">on</P>
+    <P Name="NameLocation">top</P>
+    <P Name="LibraryVersion">11.0</P>
+    <P Name="SourceBlock">nesl_utility/Simulink-PS
+Converter</P>
+    <P Name="SourceType">Simulink-PS
+Converter</P>
+    <InstanceData>
+      <P Name="RTWMemSecFuncInitTerm">Inherit from model</P>
+      <P Name="RTWMemSecFuncExecute">Inherit from model</P>
+      <P Name="RTWMemSecDataConstants">Inherit from model</P>
+      <P Name="RTWMemSecDataInternal">Inherit from model</P>
+      <P Name="RTWMemSecDataParameters">Inherit from model</P>
+      <P Name="ContentPreviewEnabled">on</P>
+      <P Name="PhysicalDomain">network_engine_domain</P>
+      <P Name="SubClassName">ps_input</P>
+      <P Name="LeftPortType">input</P>
+      <P Name="RightPortType">output</P>
+      <P Name="PseudoPeriodic">off</P>
+      <P Name="Frequencies">[]</P>
+      <P Name="NoiseDistribution">none</P>
+      <P Name="NoiseParameters">[]</P>
+      <P Name="Unit">1</P>
+      <P Name="AffineConversion">off</P>
+      <P Name="FilteringAndDerivatives">provide</P>
+      <P Name="SimscapeFilterOrder">1</P>
+      <P Name="InputFilterTimeConstant">0.001</P>
+      <P Name="UdotUserProvided">0</P>
+    </InstanceData>
+  </Block>
+  <Block BlockType="Reference" Name="Simulink-PS&#xA;Converter6" SID="1565">
+    <PortCounts in="1" rconn="1"/>
+    <P Name="Position">[740, 872, 755, 888]</P>
+    <P Name="ZOrder">12133</P>
+    <P Name="BlockMirror">on</P>
+    <P Name="NameLocation">top</P>
+    <P Name="LibraryVersion">11.0</P>
+    <P Name="SourceBlock">nesl_utility/Simulink-PS
+Converter</P>
+    <P Name="SourceType">Simulink-PS
+Converter</P>
+    <InstanceData>
+      <P Name="RTWMemSecFuncInitTerm">Inherit from model</P>
+      <P Name="RTWMemSecFuncExecute">Inherit from model</P>
+      <P Name="RTWMemSecDataConstants">Inherit from model</P>
+      <P Name="RTWMemSecDataInternal">Inherit from model</P>
+      <P Name="RTWMemSecDataParameters">Inherit from model</P>
+      <P Name="ContentPreviewEnabled">on</P>
+      <P Name="PhysicalDomain">network_engine_domain</P>
+      <P Name="SubClassName">ps_input</P>
+      <P Name="LeftPortType">input</P>
+      <P Name="RightPortType">output</P>
+      <P Name="PseudoPeriodic">off</P>
+      <P Name="Frequencies">[]</P>
+      <P Name="NoiseDistribution">none</P>
+      <P Name="NoiseParameters">[]</P>
+      <P Name="Unit">1</P>
+      <P Name="AffineConversion">off</P>
+      <P Name="FilteringAndDerivatives">provide</P>
+      <P Name="SimscapeFilterOrder">1</P>
+      <P Name="InputFilterTimeConstant">0.001</P>
+      <P Name="UdotUserProvided">0</P>
+    </InstanceData>
+  </Block>
+  <Block BlockType="Reference" Name="Solver&#xA;Configuration" SID="1463">
+    <PortCounts rconn="1"/>
+    <P Name="Position">[175, 24, 220, 56]</P>
+    <P Name="ZOrder">12011</P>
+    <P Name="LibraryVersion">11.0</P>
+    <P Name="SourceBlock">nesl_utility/Solver
+Configuration</P>
+    <P Name="SourceType">Solver
+Configuration</P>
+    <InstanceData>
+      <P Name="RTWMemSecFuncInitTerm">Inherit from model</P>
+      <P Name="RTWMemSecFuncExecute">Inherit from model</P>
+      <P Name="RTWMemSecDataConstants">Inherit from model</P>
+      <P Name="RTWMemSecDataInternal">Inherit from model</P>
+      <P Name="RTWMemSecDataParameters">Inherit from model</P>
+      <P Name="ContentPreviewEnabled">on</P>
+      <P Name="PhysicalDomain">network_engine_domain</P>
+      <P Name="SubClassName">solver</P>
+      <P Name="LeftPortType">input</P>
+      <P Name="RightPortType">generic</P>
+      <P Name="Tones">[]</P>
+      <P Name="Harmonics">[]</P>
+      <P Name="SimulateNoise">off</P>
+      <P Name="Profile">off</P>
+      <P Name="UseLocalSampling">off</P>
+      <P Name="EnableSwitchedLinearOptims">on</P>
+      <P Name="FrequencyDomain">off</P>
+      <P Name="UseCCode">off</P>
+      <P Name="RelTol">0.001</P>
+      <P Name="AbsTol">0.001</P>
+      <P Name="MinStep">1e-09</P>
+      <P Name="ToWorkspace">off</P>
+      <P Name="RevertToSquareIcSolve">off</P>
+      <P Name="NumHomotopyIterations">100</P>
+      <P Name="PhasorMode">off</P>
+      <P Name="PhasorModeNumHarmonics">1</P>
+      <P Name="ConsistencySolver">NEWTON_XTOL_AFTER_FTOL</P>
+      <P Name="CanonicalOrdering">UNORDERED</P>
+      <P Name="OptimizeIntermediates">UNOPTIMIZED</P>
+      <P Name="IndexReductionMethod">DerivativeReplacement</P>
+      <P Name="DoDC">off</P>
+      <P Name="ResidualTolerance">1e-09</P>
+      <P Name="ConsistencyTolSource">GLOBAL</P>
+      <P Name="ConsistencyAbsTol">0.001</P>
+      <P Name="ConsistencyRelTol">0.001</P>
+      <P Name="ConsistencyTolFactor">0.001</P>
+      <P Name="UseLocalSolver">off</P>
+      <P Name="LocalSolverChoice">NE_PARTITIONING_ADVANCER</P>
+      <P Name="ResolveIndetEquations">on</P>
+      <P Name="FunctionEvalNumThread">1</P>
+      <P Name="LocalSolverSampleTime">Tper/2</P>
+      <P Name="DoFixedCost">on</P>
+      <P Name="MaxNonlinIter">2</P>
+      <P Name="MaxModeIter">2</P>
+      <P Name="ComputeImpulses">off</P>
+      <P Name="ImpulseIterations">2</P>
+      <P Name="LinearAlgebra">auto</P>
+      <P Name="LinearAlgebraNumThread">0</P>
+      <P Name="EquationFormulation">NE_TIME_EF</P>
+      <P Name="DelaysMemoryBudget">1024</P>
+      <P Name="AutomaticFiltering">on</P>
+      <P Name="FilteringTimeConstant">0.001</P>
+      <P Name="PartitionStorageMethod">AS_NEEDED</P>
+      <P Name="PartitionMemoryBudget">1024</P>
+      <P Name="PartitionMethod">ROBUST</P>
+      <P Name="MultibodyUseLocalSolver">off</P>
+      <P Name="MultibodyLocalSolverChoice">ODE1</P>
+      <P Name="MultibodyLocalSolverSampleTime">0.001</P>
+    </InstanceData>
+  </Block>
+  <Block BlockType="Reference" Name="Voltage Sensor" SID="1466">
+    <PortCounts lconn="1" rconn="2"/>
+    <P Name="Position">[440, 115, 480, 155]</P>
+    <P Name="ZOrder">12007</P>
+    <P Name="BlockRotation">90</P>
+    <P Name="NameLocation">right</P>
+    <P Name="ShowName">off</P>
+    <P Name="HideAutomaticName">off</P>
+    <P Name="LibraryVersion">26001000.2</P>
+    <P Name="SourceBlock">fl_lib/Electrical/Electrical Sensors/Voltage Sensor</P>
+    <P Name="SourceType">Voltage Sensor</P>
+    <InstanceData>
+      <P Name="LogSimulationData">off</P>
+      <P Name="SimscapeInstrumentationLogging">off</P>
+      <P Name="SimscapeInstrumentationVariables" Ref="bdmxdata:SimscapeInstrumentationVariables_1466"/>
+      <P Name="SourceFile">foundation.electrical.sensors.voltage</P>
+      <P Name="SscBlockScalableBuild">off</P>
+      <P Name="ComponentPath">foundation.electrical.sensors.voltage</P>
+      <P Name="ComponentVariants">[&quot;foundation.electrical.sensors.voltage&quot;]</P>
+      <P Name="ComponentVariantNames">[&quot;voltage&quot;]</P>
+      <P Name="ClassName">voltage</P>
+      <P Name="SchemaVersion">1</P>
+    </InstanceData>
+    <PortProperties>
+      <Port Type="lconn" Index="1">
+        <P Name="PortId">p</P>
+      </Port>
+      <Port Type="rconn" Index="1">
+        <P Name="PortId">V</P>
+      </Port>
+      <Port Type="rconn" Index="2">
+        <P Name="PortId">n</P>
+      </Port>
+    </PortProperties>
+  </Block>
+  <Block BlockType="Reference" Name="Voltage Sensor1" SID="1467">
+    <PortCounts lconn="1" rconn="2"/>
+    <P Name="Position">[430, 335, 470, 375]</P>
+    <P Name="ZOrder">12023</P>
+    <P Name="BlockRotation">90</P>
+    <P Name="NameLocation">right</P>
+    <P Name="ShowName">off</P>
+    <P Name="HideAutomaticName">off</P>
+    <P Name="LibraryVersion">26001000.2</P>
+    <P Name="SourceBlock">fl_lib/Electrical/Electrical Sensors/Voltage Sensor</P>
+    <P Name="SourceType">Voltage Sensor</P>
+    <InstanceData>
+      <P Name="LogSimulationData">off</P>
+      <P Name="SimscapeInstrumentationLogging">off</P>
+      <P Name="SimscapeInstrumentationVariables" Ref="bdmxdata:SimscapeInstrumentationVariables_1467"/>
+      <P Name="SourceFile">foundation.electrical.sensors.voltage</P>
+      <P Name="SscBlockScalableBuild">off</P>
+      <P Name="ComponentPath">foundation.electrical.sensors.voltage</P>
+      <P Name="ComponentVariants">[&quot;foundation.electrical.sensors.voltage&quot;]</P>
+      <P Name="ComponentVariantNames">[&quot;voltage&quot;]</P>
+      <P Name="ClassName">voltage</P>
+      <P Name="SchemaVersion">1</P>
+    </InstanceData>
+    <PortProperties>
+      <Port Type="lconn" Index="1">
+        <P Name="PortId">p</P>
+      </Port>
+      <Port Type="rconn" Index="1">
+        <P Name="PortId">V</P>
+      </Port>
+      <Port Type="rconn" Index="2">
+        <P Name="PortId">n</P>
+      </Port>
+    </PortProperties>
+  </Block>
+  <Block BlockType="Reference" Name="Voltage Sensor2" SID="1526">
+    <PortCounts lconn="1" rconn="2"/>
+    <P Name="Position">[415, 595, 455, 635]</P>
+    <P Name="ZOrder">12094</P>
+    <P Name="BlockRotation">90</P>
+    <P Name="NameLocation">right</P>
+    <P Name="ShowName">off</P>
+    <P Name="HideAutomaticName">off</P>
+    <P Name="LibraryVersion">26001000.2</P>
+    <P Name="SourceBlock">fl_lib/Electrical/Electrical Sensors/Voltage Sensor</P>
+    <P Name="SourceType">Voltage Sensor</P>
+    <InstanceData>
+      <P Name="LogSimulationData">off</P>
+      <P Name="SimscapeInstrumentationLogging">off</P>
+      <P Name="SimscapeInstrumentationVariables" Ref="bdmxdata:SimscapeInstrumentationVariables_1526"/>
+      <P Name="SourceFile">foundation.electrical.sensors.voltage</P>
+      <P Name="SscBlockScalableBuild">off</P>
+      <P Name="ComponentPath">foundation.electrical.sensors.voltage</P>
+      <P Name="ComponentVariants">[&quot;foundation.electrical.sensors.voltage&quot;]</P>
+      <P Name="ComponentVariantNames">[&quot;voltage&quot;]</P>
+      <P Name="ClassName">voltage</P>
+      <P Name="SchemaVersion">1</P>
+    </InstanceData>
+    <PortProperties>
+      <Port Type="lconn" Index="1">
+        <P Name="PortId">p</P>
+      </Port>
+      <Port Type="rconn" Index="1">
+        <P Name="PortId">V</P>
+      </Port>
+      <Port Type="rconn" Index="2">
+        <P Name="PortId">n</P>
+      </Port>
+    </PortProperties>
+  </Block>
+  <Block BlockType="Reference" Name="Voltage Sensor3" SID="1527">
+    <PortCounts lconn="1" rconn="2"/>
+    <P Name="Position">[405, 835, 445, 875]</P>
+    <P Name="ZOrder">12095</P>
+    <P Name="BlockRotation">90</P>
+    <P Name="NameLocation">right</P>
+    <P Name="ShowName">off</P>
+    <P Name="HideAutomaticName">off</P>
+    <P Name="LibraryVersion">26001000.2</P>
+    <P Name="SourceBlock">fl_lib/Electrical/Electrical Sensors/Voltage Sensor</P>
+    <P Name="SourceType">Voltage Sensor</P>
+    <InstanceData>
+      <P Name="LogSimulationData">off</P>
+      <P Name="SimscapeInstrumentationLogging">off</P>
+      <P Name="SimscapeInstrumentationVariables" Ref="bdmxdata:SimscapeInstrumentationVariables_1527"/>
+      <P Name="SourceFile">foundation.electrical.sensors.voltage</P>
+      <P Name="SscBlockScalableBuild">off</P>
+      <P Name="ComponentPath">foundation.electrical.sensors.voltage</P>
+      <P Name="ComponentVariants">[&quot;foundation.electrical.sensors.voltage&quot;]</P>
+      <P Name="ComponentVariantNames">[&quot;voltage&quot;]</P>
+      <P Name="ClassName">voltage</P>
+      <P Name="SchemaVersion">1</P>
+    </InstanceData>
+    <PortProperties>
+      <Port Type="lconn" Index="1">
+        <P Name="PortId">p</P>
+      </Port>
+      <Port Type="rconn" Index="1">
+        <P Name="PortId">V</P>
+      </Port>
+      <Port Type="rconn" Index="2">
+        <P Name="PortId">n</P>
+      </Port>
+    </PortProperties>
+  </Block>
+  <Line LineType="Connection">
+    <P Name="ZOrder">76</P>
+    <P Name="Src">1436#lconn:1</P>
+    <P Name="Points">[0, -65; 65, 0]</P>
+    <Branch ConnectType="DEST_DEST">
+      <P Name="Points">[560, 105; -100, 0]</P>
+      <Branch ConnectType="SRC_DEST">
+        <P Name="Points">[655, 105; -95, 0]</P>
+        <Branch ConnectType="SRC_DEST">
+          <P Name="Src">1537#lconn:1</P>
+          <P Name="Points">[0, -20]</P>
+        </Branch>
+        <Branch ConnectType="SRC_DEST">
+          <P Name="Src">1440#lconn:1</P>
+          <P Name="Points">[0, -15; -235, 0]</P>
+        </Branch>
+      </Branch>
+      <Branch ConnectType="SRC_DEST">
+        <P Name="Src">1535#lconn:1</P>
+        <P Name="Points">[0, -10]</P>
+      </Branch>
+    </Branch>
+    <Branch ConnectType="DEST_DEST">
+      <P Name="Src">1466#lconn:1</P>
+      <P Name="Points">[0, 5]</P>
+    </Branch>
+  </Line>
+  <Line LineType="Connection">
+    <P Name="ZOrder">103</P>
+    <P Name="Src">1463#rconn:1</P>
+    <P Name="Points">[140, 0]</P>
+    <Branch ConnectType="DEST_DEST">
+      <P Name="Src">1452#lconn:1</P>
+      <P Name="Points">[-40, 0]</P>
+    </Branch>
+    <Branch ConnectType="DEST_DEST">
+      <P Name="Src">1436#lconn:2</P>
+      <P Name="Points">[0, -130]</P>
+    </Branch>
+  </Line>
+  <Line LineType="Connection">
+    <P Name="ZOrder">1593</P>
+    <P Name="Src">1453#lconn:1</P>
+    <P Name="Dst">1467#rconn:1</P>
+  </Line>
+  <Line LineType="Connection">
+    <P Name="ZOrder">1594</P>
+    <P Name="Src">1437#lconn:2</P>
+    <P Name="Points">[-56, 0; 0, -245]</P>
+    <P Name="Dst">1455#lconn:1</P>
+  </Line>
+  <Line LineType="Connection">
+    <P Name="ZOrder">1598</P>
+    <P Name="Src">1460#rconn:1</P>
+    <P Name="Points">[5, 0]</P>
+    <P Name="Dst">1440#rconn:1</P>
+  </Line>
+  <Line LineType="Connection">
+    <P Name="ZOrder">1599</P>
+    <P Name="Src">1466#rconn:1</P>
+    <P Name="Dst">1454#lconn:1</P>
+  </Line>
+  <Line>
+    <P Name="ZOrder">1604</P>
+    <P Name="Src">1438#out:1</P>
+    <P Name="Points">[-19, 0; 0, 25]</P>
+    <Branch>
+      <P Name="ZOrder">1920</P>
+      <P Name="Points">[24, 0; 0, 25]</P>
+      <P Name="Dst">1447#in:1</P>
+    </Branch>
+    <Branch>
+      <P Name="ZOrder">1602</P>
+      <P Name="Dst">1433#in:3</P>
+    </Branch>
+  </Line>
+  <Line>
+    <P Name="ZOrder">1605</P>
+    <P Name="Src">1456#out:1</P>
+    <P Name="Points">[0, 20]</P>
+    <P Name="Dst">1433#in:1</P>
+  </Line>
+  <Line>
+    <P Name="ZOrder">1608</P>
+    <P Name="Src">1450#out:1</P>
+    <P Name="Points">[383, 0; 0, -820]</P>
+    <P Name="Dst">1514#in:1</P>
+  </Line>
+  <Line>
+    <P Name="Name">SOC Cell 1</P>
+    <P Name="ZOrder">1784</P>
+    <P Name="Labels">[0, 1]</P>
+    <P Name="Src">1452#out:1</P>
+    <P Name="Points">[160, 0; 0, -10]</P>
+    <P Name="Dst">1507#in:1</P>
+  </Line>
+  <Line>
+    <P Name="Name">SOC Cell 2</P>
+    <P Name="ZOrder">1783</P>
+    <P Name="Labels">[0, 1]</P>
+    <P Name="Src">1455#out:1</P>
+    <P Name="Points">[320, 0; 0, -25]</P>
+    <P Name="Dst">1507#in:2</P>
+  </Line>
+  <Line>
+    <P Name="ZOrder">1616</P>
+    <P Name="Src">1449#out:1</P>
+    <P Name="Points">[0, -95]</P>
+    <P Name="Dst">1433#in:2</P>
+  </Line>
+  <Line>
+    <P Name="ZOrder">1617</P>
+    <P Name="Src">1453#out:1</P>
+    <P Name="Points">[0, 63; 53, 0; 0, 622]</P>
+    <P Name="Dst">1450#in:2</P>
+  </Line>
+  <Line>
+    <P Name="ZOrder">1618</P>
+    <P Name="Src">1447#out:1</P>
+    <P Name="Dst">1433#in:4</P>
+  </Line>
+  <Line>
+    <P Name="ZOrder">1621</P>
+    <P Name="Src">1454#out:1</P>
+    <P Name="Points">[0, 560; 49, 0; 0, 360]</P>
+    <P Name="Dst">1450#in:1</P>
+  </Line>
+  <Line LineType="Connection">
+    <P Name="ZOrder">1956</P>
+    <P Name="Src">1532#lconn:1</P>
+    <P Name="Points">[0, 0]</P>
+    <Branch ConnectType="DEST_SRC">
+      <P Name="Points">[-5, 0]</P>
+      <P Name="Dst">1535#rconn:2</P>
+    </Branch>
+    <Branch ConnectType="DEST_DEST">
+      <P Name="Src">1536#lconn:1</P>
+      <P Name="Points">[0, -20; -5, 0]</P>
+    </Branch>
+  </Line>
+  <Line>
+    <P Name="ZOrder">1829</P>
+    <P Name="Src">1511#out:1</P>
+    <P Name="Dst">1461#in:1</P>
+  </Line>
+  <Line>
+    <P Name="ZOrder">1830</P>
+    <P Name="Src">1512#out:1</P>
+    <P Name="Dst">1462#in:1</P>
+  </Line>
+  <Line>
+    <P Name="ZOrder">1836</P>
+    <P Name="Src">1433#out:1</P>
+    <P Name="Dst">1515#in:1</P>
+  </Line>
+  <Line>
+    <P Name="ZOrder">1785</P>
+    <P Name="Src">1507#out:1</P>
+    <P Name="Points">[24, 0]</P>
+    <Branch>
+      <P Name="ZOrder">1788</P>
+      <P Name="Points">[0, 45]</P>
+      <P Name="Dst">1509#in:1</P>
+    </Branch>
+    <Branch>
+      <P Name="ZOrder">1787</P>
+      <P Name="Dst">1516#in:1</P>
+    </Branch>
+  </Line>
+  <Line>
+    <P Name="ZOrder">1786</P>
+    <P Name="Src">1508#out:1</P>
+    <P Name="Points">[35, 0]</P>
+    <P Name="Dst">1456#in:1</P>
+  </Line>
+  <Line>
+    <P Name="ZOrder">1835</P>
+    <P Name="Src">1514#out:1</P>
+    <P Name="Dst">1449#in:1</P>
+  </Line>
+  <Line>
+    <P Name="ZOrder">1837</P>
+    <P Name="Src">1515#out:1</P>
+    <P Name="Dst">1460#in:1</P>
+  </Line>
+  <Line>
+    <P Name="ZOrder">1838</P>
+    <P Name="Src">1516#out:1</P>
+    <P Name="Dst">1508#in:1</P>
+  </Line>
+  <Line LineType="Connection">
+    <P Name="ZOrder">1859</P>
+    <P Name="Src">1524#lconn:2</P>
+    <P Name="Points">[0, -101; -99, 0; 0, -489]</P>
+    <P Name="Dst">1528#lconn:1</P>
+  </Line>
+  <Line>
+    <P Name="Name">SOC Cell 3</P>
+    <P Name="ZOrder">1860</P>
+    <P Name="Labels">[0, 0]</P>
+    <P Name="Src">1528#out:1</P>
+    <P Name="Points">[78, 0; 0, 65]</P>
+    <P Name="Dst">1507#in:3</P>
+  </Line>
+  <Line>
+    <P Name="Name">SOC Cell 4</P>
+    <P Name="ZOrder">1861</P>
+    <P Name="Labels">[0, 0]</P>
+    <P Name="Src">1529#out:1</P>
+    <P Name="Points">[408, 0; 0, 120]</P>
+    <P Name="Dst">1507#in:4</P>
+  </Line>
+  <Line LineType="Connection">
+    <P Name="ZOrder">1864</P>
+    <P Name="Src">1525#lconn:2</P>
+    <P Name="Points">[0, -158; -64, 0; 0, -837]</P>
+    <P Name="Dst">1529#lconn:1</P>
+  </Line>
+  <Line LineType="Connection">
+    <P Name="ZOrder">1866</P>
+    <P Name="Src">1524#rconn:1</P>
+    <P Name="Points">[0, 8]</P>
+    <Branch ConnectType="DEST_SRC">
+      <P Name="Points">[0, 292]</P>
+      <P Name="Dst">1525#lconn:1</P>
+    </Branch>
+    <Branch ConnectType="DEST_DEST">
+      <P Name="Points">[425, 673; -50, 0]</P>
+      <Branch ConnectType="SRC_DEST">
+        <P Name="Src">1526#rconn:2</P>
+        <P Name="Points">[0, 23]</P>
+      </Branch>
+      <Branch ConnectType="SRC_DEST">
+        <P Name="Points">[425, 674; 0, -1]</P>
+        <Branch ConnectType="SRC_DEST">
+          <P Name="Points">[555, 674; -130, 0]</P>
+          <Branch ConnectType="SRC_DEST">
+            <P Name="Points">[580, 674; -25, 0]</P>
+            <Branch ConnectType="SRC_DEST">
+              <P Name="Points">[650, 674; -70, 0]</P>
+              <Branch ConnectType="SRC_DEST">
+                <P Name="Src">1558#lconn:1</P>
+                <P Name="Points">[0, -76; -15, 0]</P>
+              </Branch>
+              <Branch ConnectType="SRC_DEST">
+                <P Name="Src">1542#rconn:2</P>
+                <P Name="Points">[0, 74]</P>
+              </Branch>
+            </Branch>
+            <Branch ConnectType="SRC_DEST">
+              <P Name="Src">1559#lconn:1</P>
+              <P Name="Points">[0, -76]</P>
+            </Branch>
+          </Branch>
+          <Branch ConnectType="SRC_DEST">
+            <P Name="Src">1541#rconn:2</P>
+            <P Name="Points">[0, 74]</P>
+          </Branch>
+        </Branch>
+        <Branch ConnectType="SRC_DEST">
+          <P Name="Src">1527#lconn:1</P>
+          <P Name="Points">[0, -146]</P>
+        </Branch>
+      </Branch>
+    </Branch>
+  </Line>
+  <Line LineType="Connection">
+    <P Name="ZOrder">1871</P>
+    <P Name="Src">1526#rconn:1</P>
+    <P Name="Points">[0, 5; 50, 0]</P>
+    <P Name="Dst">1530#lconn:1</P>
+  </Line>
+  <Line>
+    <P Name="ZOrder">1872</P>
+    <P Name="Src">1530#out:1</P>
+    <P Name="Points">[0, 430]</P>
+    <P Name="Dst">1450#in:3</P>
+  </Line>
+  <Line LineType="Connection">
+    <P Name="ZOrder">1873</P>
+    <P Name="Src">1527#rconn:1</P>
+    <P Name="Points">[0, 25; 40, 0]</P>
+    <P Name="Dst">1531#lconn:1</P>
+  </Line>
+  <Line>
+    <P Name="ZOrder">1874</P>
+    <P Name="Src">1531#out:1</P>
+    <P Name="Points">[0, 210]</P>
+    <P Name="Dst">1450#in:4</P>
+  </Line>
+  <Line LineType="Connection">
+    <P Name="ZOrder">1988</P>
+    <P Name="Src">1525#rconn:1</P>
+    <P Name="Points">[0, 49; 25, 0]</P>
+    <Branch ConnectType="DEST_SRC">
+      <P Name="Points">[69, 0]</P>
+      <Branch ConnectType="DEST_DEST">
+        <P Name="Src">1527#rconn:2</P>
+        <P Name="Points">[0, 66; 39, 0; 0, 128]</P>
+      </Branch>
+      <Branch ConnectType="DEST_SRC">
+        <P Name="Points">[121, 0]</P>
+        <Branch ConnectType="DEST_DEST">
+          <P Name="Src">1560#rconn:2</P>
+          <P Name="Points">[0, 159]</P>
+        </Branch>
+        <Branch ConnectType="DEST_SRC">
+          <P Name="Points">[70, 0]</P>
+          <Branch ConnectType="DEST_DEST">
+            <P Name="Src">1561#rconn:2</P>
+            <P Name="Points">[0, 159]</P>
+          </Branch>
+          <Branch ConnectType="DEST_SRC">
+            <P Name="Points">[235, 0]</P>
+            <P Name="Dst">1440#rconn:2</P>
+          </Branch>
+        </Branch>
+      </Branch>
+    </Branch>
+    <Branch ConnectType="DEST_DEST">
+      <P Name="Src">1568#lconn:1</P>
+      <P Name="Points">[0, -21]</P>
+    </Branch>
+  </Line>
+  <Line LineType="Connection">
+    <P Name="ZOrder">1965</P>
+    <P Name="Src">1532#rconn:1</P>
+    <P Name="Points">[15, 0; 0, 5]</P>
+    <Branch ConnectType="DEST_DEST">
+      <P Name="Src">1538#lconn:1</P>
+      <P Name="Points">[0, -15]</P>
+    </Branch>
+    <Branch ConnectType="DEST_SRC">
+      <P Name="Dst">1537#rconn:2</P>
+    </Branch>
+  </Line>
+  <Line LineType="Connection">
+    <P Name="ZOrder">2001</P>
+    <P Name="Src">1537#rconn:1</P>
+    <P Name="Points">[0, 8]</P>
+    <Branch ConnectType="DEST_DEST">
+      <P Name="Src">1535#rconn:1</P>
+      <P Name="Points">[0, 27; 95, 0; 0, -9]</P>
+    </Branch>
+    <Branch ConnectType="DEST_SRC">
+      <P Name="Points">[39, 0; 0, -38]</P>
+      <P Name="Dst">1461#rconn:1</P>
+    </Branch>
+  </Line>
+  <Line LineType="Connection">
+    <P Name="ZOrder">2002</P>
+    <P Name="Src">1538#rconn:1</P>
+    <P Name="Points">[0, 10]</P>
+    <Branch ConnectType="DEST_DEST">
+      <P Name="Src">1536#rconn:1</P>
+      <P Name="Points">[0, 10; 85, 0]</P>
+    </Branch>
+    <Branch ConnectType="DEST_SRC">
+      <P Name="Points">[34, 0; 0, -45]</P>
+      <P Name="Dst">1462#rconn:1</P>
+    </Branch>
+  </Line>
+  <Line LineType="Connection">
+    <P Name="ZOrder">2017</P>
+    <P Name="Src">1541#lconn:1</P>
+    <P Name="Points">[0, -15]</P>
+    <Branch ConnectType="DEST_DEST">
+      <P Name="Src">1566#lconn:1</P>
+      <P Name="Points">[-10, 0]</P>
+    </Branch>
+    <Branch ConnectType="DEST_SRC">
+      <P Name="Points">[0, -5; -5, 0]</P>
+      <P Name="Dst">1539#rconn:2</P>
+    </Branch>
+  </Line>
+  <Line LineType="Connection">
+    <P Name="ZOrder">2018</P>
+    <P Name="Src">1540#rconn:2</P>
+    <P Name="Points">[0, 15]</P>
+    <Branch ConnectType="DEST_DEST">
+      <P Name="Src">1566#rconn:1</P>
+      <P Name="Points">[15, 0]</P>
+    </Branch>
+    <Branch ConnectType="DEST_SRC">
+      <P Name="Dst">1542#lconn:1</P>
+    </Branch>
+  </Line>
+  <Line>
+    <P Name="ZOrder">2024</P>
+    <P Name="Src">1544#out:1</P>
+    <P Name="Dst">1546#in:1</P>
+  </Line>
+  <Line LineType="Connection">
+    <P Name="ZOrder">2025</P>
+    <P Name="Src">1542#rconn:1</P>
+    <P Name="Points">[0, 2]</P>
+    <Branch ConnectType="DEST_SRC">
+      <P Name="Points">[47, 0; 0, -27]</P>
+      <P Name="Dst">1546#rconn:1</P>
+    </Branch>
+    <Branch ConnectType="DEST_DEST">
+      <P Name="Src">1541#rconn:1</P>
+      <P Name="Points">[0, 2; 95, 0]</P>
+    </Branch>
+  </Line>
+  <Line>
+    <P Name="ZOrder">2029</P>
+    <P Name="Src">1545#out:1</P>
+    <P Name="Dst">1547#in:1</P>
+  </Line>
+  <Line LineType="Connection">
+    <P Name="ZOrder">2030</P>
+    <P Name="Src">1540#rconn:1</P>
+    <P Name="Points">[0, -5]</P>
+    <Branch ConnectType="DEST_SRC">
+      <P Name="Dst">1547#rconn:1</P>
+    </Branch>
+    <Branch ConnectType="DEST_DEST">
+      <P Name="Src">1539#rconn:1</P>
+      <P Name="Points">[0, -5; 100, 0]</P>
+    </Branch>
+  </Line>
+  <Line LineType="Connection">
+    <P Name="ZOrder">2104</P>
+    <P Name="Src">1560#lconn:1</P>
+    <P Name="Points">[0, -10]</P>
+    <Branch ConnectType="DEST_DEST">
+      <P Name="Src">1567#lconn:1</P>
+      <P Name="Points">[0, 0]</P>
+    </Branch>
+    <Branch ConnectType="DEST_SRC">
+      <P Name="Points">[0, -10; -15, 0]</P>
+      <P Name="Dst">1559#rconn:2</P>
+    </Branch>
+  </Line>
+  <Line LineType="Connection">
+    <P Name="ZOrder">2100</P>
+    <P Name="Src">1558#rconn:2</P>
+    <P Name="Points">[0, 35]</P>
+    <Branch ConnectType="DEST_DEST">
+      <P Name="Src">1567#rconn:1</P>
+      <P Name="Points">[0, 0]</P>
+    </Branch>
+    <Branch ConnectType="DEST_SRC">
+      <P Name="Dst">1561#lconn:1</P>
+    </Branch>
+  </Line>
+  <Line>
+    <P Name="ZOrder">2107</P>
+    <P Name="Src">1563#out:1</P>
+    <P Name="Dst">1565#in:1</P>
+  </Line>
+  <Line>
+    <P Name="ZOrder">2108</P>
+    <P Name="Src">1562#out:1</P>
+    <P Name="Dst">1564#in:1</P>
+  </Line>
+  <Line LineType="Connection">
+    <P Name="ZOrder">2109</P>
+    <P Name="Src">1558#rconn:1</P>
+    <P Name="Points">[0, 0]</P>
+    <Branch ConnectType="DEST_SRC">
+      <P Name="Points">[0, 10; 38, 0; 0, -30]</P>
+      <P Name="Dst">1564#rconn:1</P>
+    </Branch>
+    <Branch ConnectType="DEST_DEST">
+      <P Name="Src">1559#rconn:1</P>
+      <P Name="Points">[85, 0]</P>
+    </Branch>
+  </Line>
+  <Line LineType="Connection">
+    <P Name="ZOrder">2113</P>
+    <P Name="Src">1561#rconn:1</P>
+    <P Name="Points">[0, 7]</P>
+    <Branch ConnectType="DEST_DEST">
+      <P Name="Src">1560#rconn:1</P>
+      <P Name="Points">[0, 7; 70, 0]</P>
+    </Branch>
+    <Branch ConnectType="DEST_SRC">
+      <P Name="Points">[0, 3; 64, 0; 0, -55]</P>
+      <P Name="Dst">1565#rconn:1</P>
+    </Branch>
+  </Line>
+  <Line LineType="Connection">
+    <P Name="ZOrder">1992</P>
+    <P Name="Src">1466#rconn:2</P>
+    <P Name="Points">[0, 134]</P>
+    <Branch ConnectType="DEST_SRC">
+      <P Name="Points">[-65, 0]</P>
+      <Branch ConnectType="DEST_DEST">
+        <P Name="Src">1436#rconn:1</P>
+        <P Name="Points">[0, 64]</P>
+      </Branch>
+      <Branch ConnectType="DEST_DEST">
+        <P Name="Src">1437#lconn:1</P>
+        <P Name="Points">[0, -16]</P>
+      </Branch>
+    </Branch>
+    <Branch ConnectType="DEST_DEST">
+      <P Name="Points">[526, 304; -76, 0]</P>
+      <Branch ConnectType="SRC_DEST">
+        <P Name="Src">1536#rconn:2</P>
+        <P Name="Points">[0, 9; -24, 0; 0, 25]</P>
+      </Branch>
+      <Branch ConnectType="SRC_DEST">
+        <P Name="Src">1538#rconn:2</P>
+        <P Name="Points">[0, 34; -109, 0]</P>
+      </Branch>
+    </Branch>
+    <Branch ConnectType="DEST_DEST">
+      <P Name="Src">1467#lconn:1</P>
+      <P Name="Points">[0, -16]</P>
+    </Branch>
+  </Line>
+  <Line LineType="Connection">
+    <P Name="ZOrder">1842</P>
+    <P Name="Src">1437#rconn:1</P>
+    <P Name="Points">[0, 20; 10, 0]</P>
+    <Branch ConnectType="DEST_DEST">
+      <P Name="Points">[435, 410; -50, 0]</P>
+      <Branch ConnectType="SRC_DEST">
+        <P Name="Points">[440, 410; -5, 0]</P>
+        <Branch ConnectType="SRC_DEST">
+          <P Name="Src">1467#rconn:2</P>
+          <P Name="Points">[0, 20]</P>
+        </Branch>
+        <Branch ConnectType="SRC_DEST">
+          <P Name="Points">[570, 410; -130, 0]</P>
+          <Branch ConnectType="SRC_DEST">
+            <P Name="Src">1540#lconn:1</P>
+            <P Name="Points">[0, -30; -100, 0]</P>
+          </Branch>
+          <Branch ConnectType="SRC_DEST">
+            <P Name="Src">1539#lconn:1</P>
+            <P Name="Points">[0, -30]</P>
+          </Branch>
+        </Branch>
+      </Branch>
+      <Branch ConnectType="SRC_DEST">
+        <P Name="Src">1526#lconn:1</P>
+        <P Name="Points">[0, -170]</P>
+      </Branch>
+    </Branch>
+    <Branch ConnectType="DEST_SRC">
+      <P Name="Dst">1524#lconn:1</P>
+    </Branch>
+  </Line>
+</System>

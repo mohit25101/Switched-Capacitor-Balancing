@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<MF0 version="1.1" packageUris="http://schema.mathworks.com/mf0/SlCache/1.0">
+  <slcache.MasterInformation type="slcache.MasterInformation" uuid="cc612d66-0adc-4431-830f-8ed7d162f13f">
+    <entries type="slcache.ReleaseMap" uuid="beddc115-5eae-4d70-a1c1-12d89c80d9df">
+      <platforms>all</platforms>
+      <release>R2026a</release>
+    </entries>
+    <modelName>SwitchedCapacitorBalancing</modelName>
+  </slcache.MasterInformation>
+</MF0>

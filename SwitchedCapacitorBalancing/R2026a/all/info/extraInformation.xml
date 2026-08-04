@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<MF0 version="1.1" packageUris="http://schema.mathworks.com/mf0/SlCache/1.0">
+  <slcache.Information type="slcache.Information" uuid="fd22061d-790c-4c99-a26d-fa9566963a98">
+    <entries type="slcache.TargetChecksum" uuid="6d4fabcd-6158-4a6d-90d4-63af86fbdfe6">
+      <checksum>xY1DDRd8smcWQgGaB5zCneKWkTQODB+EaP/zNxhxkfWSe5fO7u56ScpXRk/+ORApTNpfxcJsyi9cPKH1Vxrd1g==</checksum>
+      <mode>VARCACHE</mode>
+    </entries>
+    <modelName>SwitchedCapacitorBalancing</modelName>
+    <platform>all</platform>
+    <release>R2026a</release>
+    <slprjVersion>26.1_106</slprjVersion>
+  </slcache.Information>
+</MF0>

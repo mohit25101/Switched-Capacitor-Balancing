@@ -1,0 +1,299 @@
+{
+    "GraphicalInterface":{
+        "ExternalFileReferences":[
+            {
+                "Path":"$bdroot\/Battery CC-CV",
+                "Reference":"BatteryCurrentManagement\/Battery CC-CV",
+                "SID":"1433",
+                "Type":"LIBRARY_BLOCK"
+            },
+            {
+                "Path":"$bdroot\/Capacitor",
+                "Reference":"fl_lib\/Electrical\/Electrical Elements\/Capacitor",
+                "SID":"1566",
+                "Type":"LIBRARY_BLOCK"
+            },
+            {
+                "Path":"$bdroot\/Capacitor1",
+                "Reference":"fl_lib\/Electrical\/Electrical Elements\/Capacitor",
+                "SID":"1532",
+                "Type":"LIBRARY_BLOCK"
+            },
+            {
+                "Path":"$bdroot\/Capacitor2",
+                "Reference":"fl_lib\/Electrical\/Electrical Elements\/Capacitor",
+                "SID":"1567",
+                "Type":"LIBRARY_BLOCK"
+            },
+            {
+                "Path":"$bdroot\/Cell 1",
+                "Reference":"batteryecm_lib\/Battery\n(Table-Based)",
+                "SID":"1436",
+                "Type":"LIBRARY_BLOCK"
+            },
+            {
+                "Path":"$bdroot\/Cell 2",
+                "Reference":"batteryecm_lib\/Battery\n(Table-Based)",
+                "SID":"1437",
+                "Type":"LIBRARY_BLOCK"
+            },
+            {
+                "Path":"$bdroot\/Cell 3",
+                "Reference":"batteryecm_lib\/Battery\n(Table-Based)",
+                "SID":"1524",
+                "Type":"LIBRARY_BLOCK"
+            },
+            {
+                "Path":"$bdroot\/Cell 4",
+                "Reference":"batteryecm_lib\/Battery\n(Table-Based)",
+                "SID":"1525",
+                "Type":"LIBRARY_BLOCK"
+            },
+            {
+                "Path":"$bdroot\/Controlled Current Source",
+                "Reference":"fl_lib\/Electrical\/Electrical Sources\/Controlled Current\nSource",
+                "SID":"1440",
+                "Type":"LIBRARY_BLOCK"
+            },
+            {
+                "Path":"$bdroot\/Electrical Reference",
+                "Reference":"fl_lib\/Electrical\/Electrical Elements\/Electrical Reference",
+                "SID":"1568",
+                "Type":"LIBRARY_BLOCK"
+            },
+            {
+                "Path":"$bdroot\/PS-Simulink Converter",
+                "Reference":"nesl_utility\/PS-Simulink\nConverter",
+                "SID":"1452",
+                "Type":"LIBRARY_BLOCK"
+            },
+            {
+                "Path":"$bdroot\/PS-Simulink Converter1",
+                "Reference":"nesl_utility\/PS-Simulink\nConverter",
+                "SID":"1453",
+                "Type":"LIBRARY_BLOCK"
+            },
+            {
+                "Path":"$bdroot\/PS-Simulink Converter2",
+                "Reference":"nesl_utility\/PS-Simulink\nConverter",
+                "SID":"1454",
+                "Type":"LIBRARY_BLOCK"
+            },
+            {
+                "Path":"$bdroot\/PS-Simulink Converter3",
+                "Reference":"nesl_utility\/PS-Simulink\nConverter",
+                "SID":"1455",
+                "Type":"LIBRARY_BLOCK"
+            },
+            {
+                "Path":"$bdroot\/PS-Simulink Converter4",
+                "Reference":"nesl_utility\/PS-Simulink\nConverter",
+                "SID":"1528",
+                "Type":"LIBRARY_BLOCK"
+            },
+            {
+                "Path":"$bdroot\/PS-Simulink Converter5",
+                "Reference":"nesl_utility\/PS-Simulink\nConverter",
+                "SID":"1529",
+                "Type":"LIBRARY_BLOCK"
+            },
+            {
+                "Path":"$bdroot\/PS-Simulink Converter6",
+                "Reference":"nesl_utility\/PS-Simulink\nConverter",
+                "SID":"1530",
+                "Type":"LIBRARY_BLOCK"
+            },
+            {
+                "Path":"$bdroot\/PS-Simulink Converter7",
+                "Reference":"nesl_utility\/PS-Simulink\nConverter",
+                "SID":"1531",
+                "Type":"LIBRARY_BLOCK"
+            },
+            {
+                "Path":"$bdroot\/S1",
+                "Reference":"fl_lib\/Electrical\/Electrical Elements\/Switch",
+                "SID":"1536",
+                "Type":"LIBRARY_BLOCK"
+            },
+            {
+                "Path":"$bdroot\/S10",
+                "Reference":"fl_lib\/Electrical\/Electrical Elements\/Switch",
+                "SID":"1559",
+                "Type":"LIBRARY_BLOCK"
+            },
+            {
+                "Path":"$bdroot\/S11",
+                "Reference":"fl_lib\/Electrical\/Electrical Elements\/Switch",
+                "SID":"1560",
+                "Type":"LIBRARY_BLOCK"
+            },
+            {
+                "Path":"$bdroot\/S12",
+                "Reference":"fl_lib\/Electrical\/Electrical Elements\/Switch",
+                "SID":"1561",
+                "Type":"LIBRARY_BLOCK"
+            },
+            {
+                "Path":"$bdroot\/S2",
+                "Reference":"fl_lib\/Electrical\/Electrical Elements\/Switch",
+                "SID":"1537",
+                "Type":"LIBRARY_BLOCK"
+            },
+            {
+                "Path":"$bdroot\/S3",
+                "Reference":"fl_lib\/Electrical\/Electrical Elements\/Switch",
+                "SID":"1538",
+                "Type":"LIBRARY_BLOCK"
+            },
+            {
+                "Path":"$bdroot\/S4",
+                "Reference":"fl_lib\/Electrical\/Electrical Elements\/Switch",
+                "SID":"1539",
+                "Type":"LIBRARY_BLOCK"
+            },
+            {
+                "Path":"$bdroot\/S5",
+                "Reference":"fl_lib\/Electrical\/Electrical Elements\/Switch",
+                "SID":"1535",
+                "Type":"LIBRARY_BLOCK"
+            },
+            {
+                "Path":"$bdroot\/S6",
+                "Reference":"fl_lib\/Electrical\/Electrical Elements\/Switch",
+                "SID":"1540",
+                "Type":"LIBRARY_BLOCK"
+            },
+            {
+                "Path":"$bdroot\/S7",
+                "Reference":"fl_lib\/Electrical\/Electrical Elements\/Switch",
+                "SID":"1541",
+                "Type":"LIBRARY_BLOCK"
+            },
+            {
+                "Path":"$bdroot\/S8",
+                "Reference":"fl_lib\/Electrical\/Electrical Elements\/Switch",
+                "SID":"1542",
+                "Type":"LIBRARY_BLOCK"
+            },
+            {
+                "Path":"$bdroot\/S9",
+                "Reference":"fl_lib\/Electrical\/Electrical Elements\/Switch",
+                "SID":"1558",
+                "Type":"LIBRARY_BLOCK"
+            },
+            {
+                "Path":"$bdroot\/Simulink-PS Converter",
+                "Reference":"nesl_utility\/Simulink-PS\nConverter",
+                "SID":"1460",
+                "Type":"LIBRARY_BLOCK"
+            },
+            {
+                "Path":"$bdroot\/Simulink-PS Converter1",
+                "Reference":"nesl_utility\/Simulink-PS\nConverter",
+                "SID":"1461",
+                "Type":"LIBRARY_BLOCK"
+            },
+            {
+                "Path":"$bdroot\/Simulink-PS Converter2",
+                "Reference":"nesl_utility\/Simulink-PS\nConverter",
+                "SID":"1462",
+                "Type":"LIBRARY_BLOCK"
+            },
+            {
+                "Path":"$bdroot\/Simulink-PS Converter3",
+                "Reference":"nesl_utility\/Simulink-PS\nConverter",
+                "SID":"1546",
+                "Type":"LIBRARY_BLOCK"
+            },
+            {
+                "Path":"$bdroot\/Simulink-PS Converter4",
+                "Reference":"nesl_utility\/Simulink-PS\nConverter",
+                "SID":"1547",
+                "Type":"LIBRARY_BLOCK"
+            },
+            {
+                "Path":"$bdroot\/Simulink-PS Converter5",
+                "Reference":"nesl_utility\/Simulink-PS\nConverter",
+                "SID":"1564",
+                "Type":"LIBRARY_BLOCK"
+            },
+            {
+                "Path":"$bdroot\/Simulink-PS Converter6",
+                "Reference":"nesl_utility\/Simulink-PS\nConverter",
+                "SID":"1565",
+                "Type":"LIBRARY_BLOCK"
+            },
+            {
+                "Path":"$bdroot\/Solver Configuration",
+                "Reference":"nesl_utility\/Solver\nConfiguration",
+                "SID":"1463",
+                "Type":"LIBRARY_BLOCK"
+            },
+            {
+                "Path":"$bdroot\/Voltage Sensor",
+                "Reference":"fl_lib\/Electrical\/Electrical Sensors\/Voltage Sensor",
+                "SID":"1466",
+                "Type":"LIBRARY_BLOCK"
+            },
+            {
+                "Path":"$bdroot\/Voltage Sensor1",
+                "Reference":"fl_lib\/Electrical\/Electrical Sensors\/Voltage Sensor",
+                "SID":"1467",
+                "Type":"LIBRARY_BLOCK"
+            },
+            {
+                "Path":"$bdroot\/Voltage Sensor2",
+                "Reference":"fl_lib\/Electrical\/Electrical Sensors\/Voltage Sensor",
+                "SID":"1526",
+                "Type":"LIBRARY_BLOCK"
+            },
+            {
+                "Path":"$bdroot\/Voltage Sensor3",
+                "Reference":"fl_lib\/Electrical\/Electrical Sensors\/Voltage Sensor",
+                "SID":"1527",
+                "Type":"LIBRARY_BLOCK"
+            }
+        ],
+        "PreCompExecutionDomainType":"Unset",
+        "SimulinkSubDomainType":"Simulink",
+        "SolverName":"FixedStepAuto",
+        "TestPointedSignals":[
+            {
+                "Decimation":2,
+                "FullBlockPath":"$bdroot\/PS-Simulink Converter",
+                "LogName":"soc1",
+                "LogSignal":true,
+                "MaxPoints":5000,
+                "SignalName":"SOC Cell 1",
+                "UseCustomName":true
+            },
+            {
+                "Decimation":2,
+                "FullBlockPath":"$bdroot\/PS-Simulink Converter3",
+                "LogName":"soc2",
+                "LogSignal":true,
+                "MaxPoints":5000,
+                "SignalName":"SOC Cell 2",
+                "UseCustomName":true
+            },
+            {
+                "Decimation":2,
+                "FullBlockPath":"$bdroot\/PS-Simulink Converter4",
+                "LogName":"soc2",
+                "LogSignal":true,
+                "MaxPoints":5000,
+                "SignalName":"SOC Cell 3",
+                "UseCustomName":true
+            },
+            {
+                "Decimation":2,
+                "FullBlockPath":"$bdroot\/PS-Simulink Converter5",
+                "LogName":"soc2",
+                "LogSignal":true,
+                "MaxPoints":5000,
+                "SignalName":"SOC Cell 4",
+                "UseCustomName":true
+            }
+        ]
+    }
+}
